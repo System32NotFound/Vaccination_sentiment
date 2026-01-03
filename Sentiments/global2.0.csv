@@ -1,0 +1,801 @@
+,id,clean_text,category,hashtags,user_location
+104256,1.40541e+18,560011 age 18 115d1 48d2 slot covaxin 17062021 apollo jayanagarcovaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+135739,1.41716e+18,220330 400026 22072021 100 dose2 breach candi hospit 1 covaxin 60 bhulabhai desai marg breach cand,Neutral,['COVAXIN'],
+83239,1.39841e+18,wouldnt post except someon mention didnt think day 2 moderna pt 1,Neutral,,Thedas
+134365,1.41738e+18,pincod 560043 covaxin dose 1 50 slot age 18 date 20 jul 2021 fee 1350 motherhood hospit ba,Neutral,,"Bengaluru, India"
+39424,1.37597e+18,forb covaxin effect variant inactiv vaccin,Positive,['COVAXIN'],"London, England"
+18215,1.36651e+18,im get moderna vaccin tomorrow,Neutral,['moderna'],the trough of disillusionment 
+62179,1.38493e+18,shot number two done moderna,Positive,['Moderna'],Parts Unknown
+128819,1.41385e+18,धनयवद महमहम रजदत usambnep nepal alway grate american govern amp peopl,Positive,,Nepal
+150108,1.42118e+18,000116 411014 04082021 143 dose2 pmc p apollo clinic vimanngr covaxin 1st floor nyati millenium societ,Positive,['COVAXIN'],
+30446,1.37209e+18,first part oxfordastrazeneca vaccin yesterday today feel like shit cant walk im short,Negative,['OxfordAstraZeneca'],"England, United Kingdom"
+145772,1.42016e+18,045917 400004 30072021 72 dose2 saife hospit covaxin 1517 maharshi karv road mumbaicovaxin,Neutral,"['COVAXIN', 'MumbaiCOVAXIN']",
+129149,1.4134e+18,gevaccineerd new survey infectieradar regist astrazeneca biontechpf,Neutral,"['gevaccineerd', 'AstraZeneca', 'BioNTechpfizer']",
+129313,1.41627e+18,111731 421102 17072021 41 dose2 kdmcp shwaasnx hospit mohon covaxin 1st flr krishna plaza apt bazar,Neutral,['COVAXIN'],
+109763,1.40681e+18,got first dose sinovac im one step closer achiev kuti porcelana look char thank,Positive,,Manila
+43216,1.37985e+18,matthancock athertonnwal moderna_tx translat massiv public stunt unravel daili basi,Neutral,,"Wrexham, North Wales (uk)"
+67883,1.38325e+18,unfortun die take covaxin dunno 2 relat usual vaccin take 2,Negative,,
+32368,1.37266e+18,receiv first jab oxfordastrazeneca tomorrow,Neutral,['OxfordAstraZeneca'],"London, England"
+146282,1.41962e+18,vacinado 1st dose sinopharm,Neutral,['Sinopharm'],"Mar del Plata, Argentina"
+74820,1.39435e+18,sheizhein that amaz bro even slight weak pain hand got covaxin covaxin getvaccinatedasap,Positive,"['covaxin', 'GetVaccinatedASAP']",
+81900,1.39809e+18,sri lankan govern receiv anoth batch sinopharm covid19 vaccin donat chines governm,Neutral,"['Sinopharm', 'COVID19']",Beijing
+26216,1.37002e+18,reopen indoor din restaur gym allow student return school,Neutral,,
+28526,1.37141e+18,covid19 vaccin safe base scientif evid astrazeneca reassur world oxfordastrazeneca,Positive,['oxfordastrazeneca'],India
+103731,1.40555e+18,vaccin district kushinagar pincode274401 centr name women special chc faziln 18 vaccin covaxin 100,Positive,"['Vaccination', 'Kushinagar', 'Pincode274401', 'FAZILN', 'COVAXIN']","Kushinagar, India"
+125965,1.41294e+18,central asia turkmenistan approv chines compani sinopharm covid19 vaccin becom 7th countri,Positive,"['Turkmenistan', 'Sinopharm', 'COVID19', 'vaccine']",Beijing
+79963,1.39733e+18,vedikabhaia major differ term capabl ye covaxin acceptab,Positive,,"Gurgaon, India"
+127294,1.41491e+18,pincod 560092 covaxin dose 1 100 slot age 18 44 date 14 jul 2021 fee 1410 aster cmi hospit c1 ye,Neutral,,"Bengaluru, India"
+10633,1.36239e+18,covid19 healthcar twitter idea find reliabl translat medic inform sh,Neutral,"['COVID19', 'Healthcare']","Newcastle Upon Tyne, England"
+86162,1.39853e+18,final vaccin 1st dose covaxin,Neutral,['Covaxin'],New Orleans 
+34189,1.3734e+18,long wait get modernad beer,Neutral,['Moderna'],"Houston, TX"
+132024,1.41538e+18,235600 400051 15072021 56 dose2 bkc covid center mum suburban covaxin mmrda ground bkc mumbai mumbaicovaxin,Neutral,"['COVAXIN', 'MumbaiCOVAXIN']",
+74584,1.39461e+18,updat occrp covishieldvaccin covaxin,Neutral,"['CovishieldVaccine', 'Covaxin']","Bihar, West Champaran, "
+2612,1.34757e+18,peopl keep die get pfizerbiontech vaccin one us one portug also one norway,Neutral,['PfizerBioNTech'],Mother Earth
+149612,1.4214e+18,45 rural bengaluru covidvaccin avail 3107 0230pm free slot 0 paid slot covaxin dose148 dose246,Positive,"['RURAL', 'Bengaluru', 'CovidVaccine', 'COVAXIN']","Bengaluru, India"
+62863,1.38449e+18,2nd dose moderna vaccin done yah qatar qatariscal,Neutral,"['Moderna', 'Qatar', 'QatarIsCalling']",UK / Qatar / Cyprus
+65818,1.38487e+18,nair_hena ajitsinhjagirda neha62046040 surewrap firefly53647402 kishortrivedi7 shytigress chimnibai,Neutral,,
+111506,1.40557e+18,develop mrna vaccin sureshot way success despit spectacular perform pfizer amp,Positive,"['mRNA', 'Pfizer']","Bijnor,  Uttar Pradesh, India"
+40963,1.37683e+18,secur bag respect hustl zimzam zimbabw covaxin devolut staysaf africa music amapiano,Positive,"['zimzam', 'Zimbabwe', 'covaxin', 'devolution', 'staysafe', 'Africa', 'music', 'amapiano']",Dallas TX
+5173,1.3576e+18,anyon els covidvaccin amp wait longer 43 day 2nd jab,Neutral,['covidvaccine'],"Leeds, UK"
+70842,1.39548e+18,moderna vaccin,Neutral,"['Moderna', 'vaccine']","Bethesda, MD"
+108915,1.40723e+18,123923 400018 22062021 42 dose2 esi hospit worli mumbai covaxin esi hospit gk marg behind podda,Neutral,['COVAXIN'],
+63754,1.38377e+18,11 day postmoderna 2nd shot slight fever briefli last night swollen gland abat occipit neuralg,Neutral,['Moderna'],"Creve Coeur, MO"
+80929,1.39703e+18,pfizer told australian author suppli juli 2022 send mail address presser rai,Neutral,,India
+11597,1.36316e+18,excus eu pretti pathet hurri job ema_new sputnikv,Negative,['SputnikV'],Germany
+144668,1.41863e+18,coronaviru moderna jab safe use adolesc say european medicin agenc daili coronaviru case,Positive,"['Coronavirus', 'Moderna']",Brussels
+28872,1.3715e+18,big bird chimanimani fli full tummy强vaccinatezimbabw vaccinesavel sinopharm sinovac,Neutral,"['VaccinateZimbabwe', 'VaccineSaveLives', 'Sinopharm', 'Sinovac']",
+120498,1.40966e+18,hear ye hear ye line get second vaccin moderna leav get second dose,Positive,['Moderna'],"Toronto, Ontario"
+87046,1.3979e+18,person 1st covaxin dose taken outsid jk regist 2nd jab respect dy cmo offic within,Positive,['Covaxin'],Jammu & Kashmir
+73248,1.39296e+18,final got card like rest oxfordastrazeneca covidvaccin,Positive,"['oxfordastrazeneca', 'CovidVaccine']",Socialist Republic of SthYorks
+86968,1.39794e+18,motleyfool stupid fool suggest buy ocgn reason buy holdcovaxin covid19,Negative,"['MotleyFool', 'OCGN', 'Covaxin', 'COVID19']",Southern Cal
+50488,1.37995e+18,eu drug regul launch investig whether clinic trial russia sputnikv covid_19,Neutral,"['EU', 'Russia', 'SputnikV', 'Covid_19']","London, England"
+24610,1.37157e+18,learn china donat 300000 covid19 vaccin unit nation peacekeep un un sinovac,Positive,"['COVID19', 'UN', 'Sinovac']","Washington, DC"
+76388,1.39486e+18,vacat vaccin tourist site offer shot visitor vaccinetour covid19 covid19india,Neutral,"['VaccineTourism', 'COVID19', 'COVID19India']",New Delhi
+45032,1.37915e+18,peopl love commun teebymahoganymommi moderna vaccin,Positive,"['TeeByMahoganyMommies', 'moderna', 'vaccinated']",Atlanta
+89938,1.39975e+18,good news sinovac,Positive,['SinoVac'],
+48892,1.3803e+18,second stick actor moderna,Neutral,"['actor', 'moderna']","Los Angeles, CA"
+18447,1.36669e+18,opindia_com ppl simpli gone mad like dog frustrat n jealosi narendramodi n unfortuna,Negative,['NarendraModi'],भारत
+92772,1.40189e+18,get vaccin ever vaccineswork vaccin covaxin,Neutral,"['VaccinesWork', 'Vaccination', 'Covaxin']","Udaipur, India"
+139124,1.41736e+18,coronavac sinovac prove poor perform neutral antibodi stake compar,Negative,"['CoronaVac', 'Sinovac']",Thailand
+72194,1.39396e+18,peopl got moderna vaccin feel second shot im get mine 7th june want prepar,Positive,['moderna'],She/Her
+139152,1.41726e+18,great news today rectoruc ignacio sánchez met author chines laboratori sinovac ambassador,Positive,"['RectorUC', 'Sinovac']","Santiago, Chile"
+63543,1.38391e+18,vonderleyen great hope everi eu citizen abl get safe effect mrna vaccin like,Positive,,Italy
+62668,1.38458e+18,moderna part 1 final done 420,Neutral,['Moderna'],"Los Angeles, CA"
+91453,1.40233e+18,need vaccin covaxin,Neutral,['Covaxin'],
+121526,1.40835e+18,worldcoronaviruspandem mrna covid19 vaccin pfizer biontechmoderna covid19vaccin associ enha,Neutral,"['WorldCoronavirusPandemic', 'Pfizer', 'BioNTech', 'Moderna', 'Covid19Vaccine']",
+120883,1.40925e+18,1356 death ukreport mhra astrazeneca reaction 745965 death 904 19 blood clot death 68 3,Negative,"['MHRA', 'ASTRAZENECA']",Alcatraz
+82325,1.39889e+18,got first covid19 sinovac jab mass vaccin centr f9 park profession staff good arrang,Positive,"['Covid19', 'Sinovac']","Jhang / Islamabad, Pakistan"
+148406,1.41937e+18,vaccin advers effect steadili reach number covid death canada safe effect,Negative,,British Columbia Canada
+2056,1.34504e+18,wonder pfizerbiontech think toryscum govt decid give 2nd jab 12wk 3 tha,Neutral,"['PfizerBioNTech', 'Toryscum']",Huddersfield
+3401,1.34934e+18,figur correct unaccept point find someon blame correct,Negative,,"Bofferdange, Luxembourg"
+144606,1.41871e+18,fulli vax 30min ago magnet bio microchip implant moderna fullyvaccin covidvaccin modernavaccin,Neutral,"['Moderna', 'FullyVaccinated', 'CovidVaccine', 'modernavaccine']",South Carolina
+64936,1.38239e+18,posit develop inde justifi go number 1st jab vaccin oxfordastrazeneca,Positive,"['vaccine', 'oxfordastrazeneca']","England, United Kingdom"
+92089,1.40223e+18,taken dose covaxin amp would prefer say take vaccin best better deni,Positive,['Covaxin'],"Kolkata, India"
+134114,1.41473e+18,much stock fauci moderna other cdc nih curiou reason,Positive,"['Fauci', 'Moderna', 'CDC', 'NIH']",
+24410,1.36926e+18,sputnikvaccin canada ask sputnikv,Neutral,['SputnikV'],"Moscow, Russia"
+124606,1.41012e+18,45 urban bengaluru covidvaccin avail 3006 1130am free slot 0 paid slot covishield dose1,Positive,"['URBAN', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+81154,1.39637e+18,iol drzwelimkh push hard get johnson vaccin approv sahpra1 sputnikv dont put,Positive,['SputnikV'],S/AFRICA
+17803,1.36628e+18,vote 2 mondaymotiv covaxin,Neutral,"['MondayMotivation', 'Covaxin']",Pune
+48462,1.38062e+18,team moderna thank scienc thank healthcarework,Positive,"['Moderna', 'science', 'healthcareworkers']","Santa Fe, NM"
+127706,1.41478e+18,pincod 560011 covaxin dose 1 50 slot age 18 44 date 13 jul 2021 fee 1410 unit hospit jayanagar,Positive,,"Bengaluru, India"
+55909,1.38059e+18,reuter grandios putin scam propaganda increas influenc split occupi w,Negative,['Putin'],USA
+18135,1.36673e+18,gna authoris ministri health suppli 4 type covid19vaccin contract compan,Neutral,['COVID19Vaccine'],
+93193,1.40178e+18,protect othersget vaccin ɢᴇᴛᴠᴀᴄᴄɪɴᴀᴛᴇᴅ beatcovid19 weareinthistogeth coronablu,Positive,"['ɢᴇᴛᴠᴀᴄᴄɪɴᴀᴛᴇᴅ', 'beatcovid19', 'weareinthistogether', 'coronablues']",Hyderabad
+134238,1.41458e+18,get 1st dose tomorrow let see pfizer moderna look forward get 2nd one,Neutral,"['Pfizer', 'Moderna']","Granada, Spain"
+79484,1.39647e+18,make sure subscrib guy सरदर प जक मरन स पहल जरर दख ल link go check like sub,Positive,,
+93742,1.40078e+18,take sinovac vaccin get h1 chines sinovac,Neutral,['sinovac'],
+60239,1.38189e+18,rubikaliyaquat zbandadka srinivasiyc atulshri92 dcgi approv russia sputnik v vaccin rollout india,Positive,['Sputnik'],"Hyderabad, India"
+109295,1.40479e+18,shift2015 soleriva sputnikvaccin fact peopl die covid19 argentina even dose th,Neutral,,
+112842,1.40836e+18,560011 age 45 46d1 46d2 slot covaxin 26062021 apollo cradl jayanagar1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+62765,1.38454e+18,kmactwn brag moderna,Neutral,['Moderna'],Toronto
+127834,1.41472e+18,044222 400037 13072021 51 dose1 galaxi multispecialityhospit covaxin galaxi multispeci hospit,Neutral,['COVAXIN'],
+148420,1.41934e+18,dailycal whatev thelos lie saidjanuari 2220that chanc pandemicit 1,Negative,['TheLoser'],undisclosed location
+35940,1.374e+18,ramyakannan rakri1 new norm covishieldvaccin covaxin,Neutral,"['CovishieldVaccine', 'Covaxin']","Morrisville, NC"
+8317,1.36077e+18,peru welcom arriv 2nd batch china sinopharm vaccin 700000 dose vaccin p,Positive,"['Peru', 'China', 'Sinopharm', 'vaccine']","Beijing, China "
+36118,1.374e+18,thierrybreton get sputnikv done eu crumbl anywayi impot piec bureauc,Negative,"['SputnikV', 'EU']",
+49699,1.37984e+18,fli moderna right man,Neutral,['Moderna'],"Boston, MA"
+56316,1.38152e+18,surpris singapor govt approv sinopharm vaccin without due dilig unlik,Positive,['Sinopharm'],"Bengaluru, India"
+16386,1.36577e+18,dê like 2021 top 8 vacina brazil sfe compani novavax inc moderna biontech se,Positive,,"São Paulo, Brasil"
+104480,1.40536e+18,560076 age 18 1d1 16d2 slot covaxin 17062021 forti hospit bg road p31200r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+128170,1.4133e+18,pfizerbiontech covid19 3rd shot fishi satan democrat western world gang plan n,Neutral,"['PfizerBiontech', 'COVID19']",
+138535,1.41684e+18,gg covid wp didnt get biiitch fullyvaccin pfizerbiontech,Positive,"['FullyVaccinated', 'PfizerBioNTech']",
+34733,1.37364e+18,sinopharm vaccin pakistani pm khan receiv inactiv vaccin effect al,Negative,['Sinopharm'],Beijing China 
+144845,1.41843e+18,part moderna seconddos im dead set vaccin reli mainli herd immun ju,Negative,"['Moderna', 'seconddose']","Cape Breton, Nova Scotia"
+67714,1.38337e+18,need 2nd dose covaxin pune pleas see,Positive,"['Covaxin', 'Pune']","Pune, India"
+66238,1.38482e+18,break made india covaxin phase 3 trial result show 100 efficaci sever covid19 icmr studi sh,Negative,"['Covaxin', 'COVID19']",Bharat 🇮🇳 
+39081,1.37563e+18,got first shot moderna vaccin overthemoon,Neutral,"['Moderna', 'vaccinated', 'OverTheMoon']","Concord, CA"
+122410,1.4106e+18,193531 122001 02072021 100 dose1 apollo spectra sheetla ho covaxin sheetla hospit near dronacharya,Neutral,['COVAXIN'],
+141636,1.41878e+18,560076 age 18 136d1 95d2 slot covaxin 25072021 rainbow royal meenakshi mallc11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+88218,1.39832e+18,putin declar sputnikv covid19 vaccin reliabl peopl russia said,Neutral,"['Putin', 'SputnikV', 'Covid19', 'Vaccine', 'Russia']",The Outer Rim
+139966,1.41768e+18,pakapong_report prayutoffici prayutoffici best number 1 thai student stupid want,Positive,,
+118567,1.40919e+18,sinovac covid19 covidvaccin look like ton money made china amp middlemen corrupt,Positive,"['Sinovac', 'COVID19', 'CovidVaccine', 'China', 'CORRUPTION']",Plagued Island 
+1599,1.3428e+18,spain receiv 45 million dose pfizerbiontech coronaviru vaccin next 12 week vaccina,Neutral,"['Spain', 'PfizerBioNTech', 'coronavirus', 'vaccine']",
+149388,1.42146e+18,pincod 560038 covaxin dose 1 100 slot age 18 date 06 aug 2021 fee 1250 motherhood hospit,Neutral,,"Bengaluru, India"
+71904,1.39434e+18,get 2nd moderna shot afternoon jampj multipl yanke infect amp astrazeneca might worth,Negative,['Moderna'],"Santa Clarita,California"
+13191,1.36623e+18,prime minist shri narendramodi ji alway pioneer exampl proceed order honbl,Neutral,,
+149432,1.42145e+18,180731 400706 04082021 40 dose1 nmmcp healthspr nerul covaxin shop no1921 gr floor meredien apar,Neutral,['COVAXIN'],
+125723,1.40843e+18,it_khamenei congratul itali peopl thank holi russia sputnikv,Positive,"['Russia', 'SputnikV']",L'Aquila
+50187,1.3795e+18,ocgn covaxin would better choic greed,Positive,['Covaxin'],Moon
+85172,1.3994e+18,bjpbiplab sirje take first dose covaxin second dosag schedul june 12 see slot,Neutral,['COVAXIN'],"अगरतला, भारत"
+27155,1.37e+18,must read ema_new current think safeti efficaci russia sputnikv covid19 vaccin via,Positive,"['Russia', 'SputnikV', 'Covid19']","Prague, Czech Republic"
+39658,1.37553e+18,china russia conduct polici influenc vaccin even vaccin populatio,Neutral,,
+45706,1.37811e+18,day 2nd dose moderna vax updat chill mild sore amp ha woke ive take tylenolm,Positive,['Moderna'],East Coast baby🌴🌙
+15386,1.36626e+18,leader lead exampl doubt world leader approv send vaccin free cost,Positive,,"London, England"
+84079,1.39733e+18,moderna say covidvaccin trigger immun respons teenag seek us_fda approv covid_19,Positive,"['Moderna', 'CovidVaccine', 'Covid_19']","Chicago, IL"
+72110,1.39403e+18,drkatejmil small town shawvil quebec 2 pharmaci locat book appoint help administ,Positive,,"Quebec, Canada."
+77047,1.39363e+18,new vaccineforal covaxin covishield sputnikv call cowshield zero expens solut,Positive,"['VaccineForAll', 'Covaxin', 'Covishield', 'SputnikV', 'CowShield']",👣 🏕️ 🏖️ 🏜️ 🏝️ 🌎 🚲🚘✈️🚤
+57307,1.38248e+18,data show moderna vaccin continu provid strong protect six month later via bostonglob,Positive,"['Data', 'Moderna']","iPhone: 0.000000,0.000000"
+125730,1.40843e+18,issu jab simpl get bodi manufactur thé spike protein,Neutral,,
+141206,1.41883e+18,pincod 560064 covaxin dose 1 50 slot age 18 date 25 jul 2021 fee 1410 appl hospit c1 yel,Neutral,,"Bengaluru, India"
+127042,1.41502e+18,235954 400710 14072021 95 dose1 relianc hospit navi mumbai covaxin thane belapur road opp kopar,Neutral,['COVAXIN'],
+71735,1.39451e+18,second moderna jab done far side effect includ huge sens relief gratitud let get vax everi,Positive,['Moderna'],Singapore
+100255,1.40252e+18,offer oneway ticket heaven dont ask vaccin get jab vaccinationdr covaxin covishield sputnikv,Positive,"['VaccinationDrive', 'Covaxin', 'COVISHIELD', 'SputnikV']","Bengaluru, India"
+95078,1.40262e+18,final pfizerbiontech vacunacovid19,Neutral,"['PfizerBioNTech', 'VacunaCOVID19']",Barcelona
+11195,1.36281e+18,pedinska 11 peopl ottawa long way go meanwhil hunker continu almost one,Negative,,"Moscow, Russia"
+94256,1.40283e+18,covidvaccin made india covaxin third costliest vaccin global via ndtv,Neutral,"['CovidVaccine', 'Covaxin']",India
+88743,1.39725e+18,tedcruz canada stop politic vaccin toronto ontario ruin lockdown close busi school stay,Negative,"['vaccine', 'lockdown']","Toronto, Canada  and Worldwide"
+126201,1.41288e+18,thank dolli process super easi effici teammixymatchi moderna mlhealthunit western fair district,Positive,"['teammixymatchy', 'moderna']",London Ontario
+122231,1.41063e+18,560001 age 18 41d1 47d2 slot covaxin 02072021 mallig hospit block 11410r bbmp,Negative,"['COVAXIN', 'BBMP']",
+112730,1.40839e+18,honar narendramodi ji pmoindia pl askpush approv covaxin asap look like polit million,Positive,['Covaxin'],Pune
+58613,1.38155e+18,meghupd break news sputnikv approv emerg use india,Positive,['SputnikV'],आर्यावर्त🚩
+49425,1.37996e+18,peopl post experi experiment covid19 vaccin mad end jandj,Negative,"['Covid19', 'Vaccine', 'JandJ']",
+117394,1.4096e+18,560018 age 45 23d1 24d2 slot covaxin 29062021 indian red cross societi uphcfre bbmp,Neutral,"['COVAXIN', 'BBMP']",
+124281,1.41015e+18,brazil suspend bharat biotech covaxin order follow alleg irregular deal,Neutral,"['Brazil', 'Covaxin']",India
+119527,1.4101e+18,india drug regul give nod emerg use moderna vaccin five fact k,Negative,['Moderna'],On your Smartphone & Smart TV 
+23314,1.36823e+18,parent got first covid 19 vaccin shot today proud moment take indian research dev,Positive,,MD-USA
+23576,1.36867e+18,vaccin appoint tomorrow covid19vaccin moderna firstdos,Neutral,"['COVID19Vaccination', 'Moderna', 'firstdose']",
+44233,1.37979e+18,ive heard appar new moderna vaccin alter dna next moderna,Neutral,['Moderna'],Republic of Wales
+37983,1.37532e+18,get vaccin saturday moderna,Neutral,['moderna'],"Orange, CA"
+101983,1.40622e+18,2 fail propaganda 2 day today propaganda congress covaxin use calf serum hide,Negative,['COVAXIN'],"Bhopal, India"
+60747,1.3819e+18,approv 3rd vaccin sputnikv amp roll expect week india vaccinationdr get,Positive,"['SputnikV', 'VaccinationDrive']","New Delhi, India"
+81023,1.39678e+18,rdif panacea biotec launch product sputnik v india produc 100 million dose annual covidvaccin,Neutral,['COVIDvaccine'],Hyderabad
+57172,1.38252e+18,fulli vax let get good night sleep see ward side effectsmoderna,Positive,['moderna'],"Norfolk, VA"
+7900,1.36001e+18,fordnat canada politic vaccin ontario report 945 case covid19 113 new case toronto close,Neutral,"['vaccine', 'COVID19']","Toronto, Canada  and Worldwide"
+148032,1.42003e+18,call schedul appoint today vaccin avail dillon lane holli clinic,Neutral,,"Corpus Christi, TX"
+117414,1.4096e+18,560086 age 18 136d1 24d2 slot covaxin 30062021 pristin hospit covaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+122217,1.41063e+18,214358 400018 02072021 50 dose2 esi hospit worli mumbai covaxin esi hospit gk marg behind podda,Neutral,['COVAXIN'],
+59155,1.38303e+18,sexygaga06 whitestar262 husband 2nd moderna shot yesterday afternoon side effect fir,Negative,['Moderna'],online
+58462,1.38156e+18,outstand step especi time number daili new case corona 150000,Positive,,India
+37452,1.37479e+18,dear mfa_russia ur sputnikv distributor tri sabotag sputnikv vaccin diplomaci pakistan ove,Negative,"['SputnikV', 'SputnikV']",
+79758,1.39612e+18,swipe jone vaccin feat milli mouthpiec stream digit platform applemus spotifi itun,Neutral,"['AppleMusic', 'Spotify', 'iTunes']",Swipesville n.c.
+92835,1.40188e+18,180339 560043 08062021 10 dose1 ovum servic road covaxin servic road hrbr layout bbmpcovaxin,Neutral,"['COVAXIN', 'BBMPCOVAXIN']",India
+92419,1.40212e+18,rachesella teensthack singhak_endo phase 3 result covaxin publish phase 3 trial,Neutral,['Covaxin'],Chennai
+74065,1.39496e+18,vaccin 18 yr tn tomorrow covaxin covid covishieldvaccin tamilnadu vaccin,Neutral,"['Vaccination', 'Tomorrow', 'Covaxin', 'Covid', 'CovishieldVaccine', 'TamilNadu', 'vaccines']","India, Tamil Nadu"
+5083,1.35696e+18,best friend nurs receiv first inject pfizerbiontech vaccin one month ago te,Positive,['PfizerBiontech'],
+134200,1.41464e+18,massiv stress communitypharmaci day beg vaccin month de,Negative,['CommunityPharmacy'],Bruce County
+44530,1.37961e+18,date 15yr appar lunch 2nd vaccin dose ill take getvaccin moderna,Negative,"['getvaccinated', 'Moderna']","Virginia Beach, VA"
+73077,1.39292e+18,result said dont see evid damag placenta done vaccin j,Negative,['placenta'],"Chicago, IL"
+137771,1.41553e+18,covidvaccin serum institut start product sputnikv vaccin septemb bsindia,Neutral,"['CovidVaccine', 'SputnikV']",Estados Unidos
+83495,1.39804e+18,get nervou vaccin hive facial swell bit hypochondriac also h1n1,Negative,,Ontario
+19623,1.36681e+18,ap india sent vaccin 47 countri 27 other pipelin vaccinemaitri covishield,Neutral,"['Vaccine', 'VaccineMaitri', 'Covishield']",Right behind you
+82552,1.39755e+18,got first dose sinovac today pictur show still work covidvaccin pakistan,Negative,"['Sinovac', 'COVIDVaccination', 'Pakistan']",Pakistan
+68340,1.38455e+18,covishield vs covaxin vs sputnikv vs modernapf scienc behind covid19 vaccin career vaccin,Neutral,"['Covishield', 'Covaxin', 'SputnikV']",India
+87258,1.39777e+18,tamilnadu covid19vaccin detail 27th may total vaccin dose 7923458 5948920 dose 1 1974538,Neutral,"['TamilNadu', 'COVID19Vaccine', 'doses']","Bengaluru, India"
+140594,1.41651e+18,immun complet covid covid19 seconddos moderna pfizer getvaccin,Neutral,"['Covid', 'covid19', 'SecondDose', 'Moderna', 'Pfizer', 'GetVaccinated']","Toronto, Canada"
+131961,1.4154e+18,011907 400037 15072021 19 dose2 galaxi multispecialityhospit covaxin galaxi multispeci hospit,Neutral,['COVAXIN'],
+73545,1.3954e+18,vaccin bharatbiotech rais covaxin product 200 millionyear capac boost 1,Positive,"['Vaccine', 'COVAXIN']",India
+131146,1.41572e+18,yesterday got 2nd jab covaxin hour lip got swollen small hive bodi itchin,Neutral,,
+41831,1.37698e+18,2nd shot complet protect covid19 moderna vaccin,Positive,"['COVID19', 'Moderna', 'vaccinated']",New Jersey
+21019,1.36709e+18,russia plan boost product covid19 vaccin sputnikv increas distribut around,Positive,"['Russia', 'Covid19', 'SputnikV']","Paris, France"
+81494,1.39769e+18,jab covid19vaccin pfizerbiontech pfizervaccin rollupyoursleev,Neutral,"['COVID19Vaccination', 'PfizerBioNTech', 'PfizerVaccine', 'RollUpYourSleeves']",
+55823,1.38085e+18,slovakia told return sputnik v vaccin amid row qualiti slovakia sputnikv,Neutral,"['Slovakia', 'SputnikV']",
+104823,1.40442e+18,btcnasia qz yet southafrica still sputnikv russia cyrilramaphosa healthza sputnikvaccin,Negative,"['SouthAfrica', 'SputnikV', 'Russia']",South Africa
+96047,1.40324e+18,part wearethecontrol vaccinesafetyadvoc lockdownlif rhetoricrush quot poetri,Neutral,"['wearethecontrol', 'vaccinesafetyadvocate', 'lockdownlife', 'rhetoricrush', 'Quotes', 'Poetry']","Berlin, Germany"
+45573,1.37835e+18,1st shot moderna,Neutral,['moderna'],
+36404,1.37425e+18,vaccin nation public health awar coronaviru govern learn trend topic ar,Neutral,"['Vaccine', 'nationalism', 'coronavirus']",Hong Kong
+78935,1.39838e+18,campmattfield vaccin moderna,Neutral,['Moderna'],"Seattle, WA"
+44691,1.37951e+18,1st dose moderna vaccin today feel grate gentl healthcar worker help dr,Positive,['Moderna'],"Washington, DC"
+113505,1.40822e+18,060050 122001 29062021 233 dose1 cloudnin sec 14 covaxin plot 94 4 mg road sec 14 gurgaoncovaxin,Negative,"['COVAXIN', 'GurgaonCOVAXIN']",
+7101,1.35956e+18,took mom receiv second moderna shot dodgersstadium lafd gododg,Neutral,"['Moderna', 'LAFD', 'GoDodgers']","Beverly Hills, CA"
+27148,1.37001e+18,ema christa wirthumerhoch issu public privat apolog word sputnikv vaccin,Neutral,['SputnikV'],1996 BrExodus 2020
+92961,1.40185e+18,vaccin 2nd dose covaxin itsme_aiswarya yajnasenisamal1 subhalaxmisam time process wa,Neutral,"['vaccinated', 'COVAXIN']","Bhubaneshwar, India"
+25477,1.37182e+18,theyr inject babi good major realli noth els say moderna,Positive,['Moderna'],
+98725,1.40339e+18,mr mr tiwari taken covaxin 2nd do also feel better better thank,Positive,['covaxin'],छोरा सरयु किनारे वाला
+138395,1.4145e+18,first dose complet sputnikv,Neutral,['SputnikV'],"Kolkata, India"
+5149,1.35705e+18,78 resid nurs home central spain test posit covid_19 covid19 given,Positive,"['Spain', 'Covid_19', 'COVID19']",
+139450,1.41603e+18,nmra give green light sinovac jab lka srilanka covid19sl covid19vaccin sinovac nmra chinaembsl,Neutral,"['lka', 'Srilanka', 'COVID19SL', 'COVID19Vaccine', 'Sinovac', 'NMRA']",Sri Lanka
+143508,1.4184e+18,082458 411048 23072021 39 dose1 pmc p apollo clinic kondhwa covaxin amba vatica slot b1 survey 1,Negative,['COVAXIN'],
+24790,1.36999e+18,2 goodalarm elderli woman die receiv sinovac vaccin march 11 2021 1648 hkt,Neutral,,Hong Kong
+39533,1.37535e+18,bharatretold aartitva ye pl take govern done fantast job well organis vaccin,Positive,['vaccinated'],
+127031,1.41502e+18,000255 400602 16072021 65 dose2 highway hospit tmc thane covaxin devashish appart marathon circl,Neutral,['COVAXIN'],
+62267,1.38491e+18,43915559 total dose 33139742 1st dose 629 10775817 2nd dose 205 uk vaccin vaccin,Neutral,"['vaccine', 'vaccination']","Huddersfield, England"
+100798,1.40442e+18,bangladesh sign deal china buy sinopharm covid19 vaccin,Neutral,"['Bangladesh', 'Sinopharm', 'Covid19']",India
+136336,1.41708e+18,560066 age 18 90d1 84d2 slot covaxin 19072021 columbia asia wf covaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+73030,1.39296e+18,famili like neapolitan ice cream vaccin visit wellrun vaccin clinic get older,Positive,"['ON', 'vaccine']","Hamilton, Ontario"
+49236,1.38014e+18,got shot 2 moderna tailgat back brewer game,Neutral,"['Moderna', 'Tailgating', 'Brewers']","Milwaukee, Wisconsin"
+50049,1.37979e+18,mexico health regul cofepri author emerg use india covid19 vaccin covaxin mexican f,Negative,['COVAXIN'],"Pune, India"
+25198,1.36952e+18,photo 2nd phase covid19 vaccin across india 10032021 covid covid19,Neutral,"['COVID', 'COVID19']",India
+100724,1.40136e+18,firm malta want suppli 60 million dose sputnikv say haryana,Neutral,['SputnikV'],India
+130571,1.41598e+18,154214 421201 17072021 100 dose1 kdmcp citi care multisp hosp covaxin 101102 mana solitar grea,Positive,['COVAXIN'],
+101039,1.40388e+18,lol sinovac want make vaccin three dose regimen two dose isnt enough sinovac covid fail,Positive,"['Sinovac', 'vaccine', 'Sinovac', 'COVID', 'Fail']",
+68962,1.38311e+18,good overview russia vaccin diplomaci sputnikv divid amp rule sow mistrust europ,Positive,"['Russia', 'vaccine', 'SputnikV', 'mistrust', 'Europe']","Prague, Czechia"
+117103,1.40971e+18,45 rural bengaluru covidvaccin avail 2906 0830am free slot covishield dose10 dose22,Positive,"['RURAL', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+80983,1.3968e+18,dhscgovuk mhragovuk drnighatarif im still wait sputnikv becom avail englandhow long,Neutral,"['SputnikV', 'England']",West Yorkshire
+45386,1.37853e+18,son got corona viru vaxeen yesterday split headach ever sinc go,Neutral,,
+22989,1.36855e+18,vaccin better other pfizer moderna astrazeneca johnson johnson eff,Positive,"['Pfizer', 'Moderna', 'AstraZeneca', 'Johnson']",Frankfurt
+53109,1.38169e+18,got first vaccin covidvaccin moderna besaf,Neutral,"['CovidVaccine', 'Moderna', 'BeSafe']","Porter County, Indiana, USA"
+75009,1.39426e+18,trump reaction coronaviru throwback book covid19 covaxin coronaviru mondaythought naradascam,Neutral,"['books', 'COVID19', 'Covaxin', 'coronavirus', 'mondaythoughts', 'NaradaScam']",
+55089,1.38005e+18,mexico fm marcelo ebrard announc countri health regul cofepri authoris emerg use,Negative,,
+40484,1.37659e+18,moderna pfizerbiontech vaccin effect report say new york time,Positive,"['Moderna', 'Pfizer', 'Effective']",Somewhere
+146841,1.41994e+18,fulli vaccin sinovac,Neutral,['Sinovac'],ILO | PH.
+27484,1.37045e+18,offici second moderna 2 week safer past year,Positive,,Sunshine State
+139653,1.41826e+18,make clear unless physic unabl get johnsonandjohnson moderna,Positive,"['johnsonandjohnson', 'Moderna']","Las Vegas, NV"
+48191,1.38088e+18,updat 24hour first shot moderna arm sore 5g super fast figur ou,Positive,"['Update', 'Moderna']","Toronto, Ont"
+95694,1.40249e+18,sinovac vaccin side effect fever advis,Neutral,"['sinovac', 'vaccine', 'fever']","New Jersey, USA"
+97627,1.40395e+18,question vaccin take covishield covaxin answer best vaccin one,Positive,,"New Delhi, India"
+18793,1.36641e+18,good see polit leader choos covaxin,Positive,['Covaxin'],Bharat
+107892,1.40738e+18,560102 age 45 94d1 100d2 slot covaxin 23062021 agara uphc c1free bbmp,Neutral,"['COVAXIN', 'BBMP']",
+84556,1.39709e+18,world illus freedom pervas amp engrain willingli hasten demis,Positive,['Freedom'],Centre Left
+20501,1.36714e+18,final result covaxin efficaci amp expect higher covishield efficaci tig,Neutral,"['Covaxin', 'Covishield']",Bharatvarsh
+79449,1.39648e+18,pmsale pmsale botta ysjagan moderna puma ferrari ajith lewi khansir modiagainstn pm,Negative,"['PMSales', 'PMSales', 'Bottas', 'Moderna', 'Puma', 'Ferrari', 'Ajith', 'Lewis', 'Khansir', 'ModiAgainstNation']",
+70046,1.39504e+18,clarewenham mugecevik exactli find bit ridicul took bold step approv sinopharm,Positive,['Sinopharm'],"Paris, France"
+72392,1.39364e+18,bet jnjcare vaccin johnsonandjohnsonvaccin pfizer moderna vaccin covid19 fakenew,Neutral,"['JohnsonAndJohnsonVaccine', 'Pfizer', 'Moderna', 'vaccinated', 'COVID19', 'fakenews']","Dallas, TX"
+68184,1.38483e+18,break gamaleya center russia moh analysi 38 mn vaccin show sputnikv efficaci 976 prev,Neutral,['SputnikV'],
+67482,1.38386e+18,happen covaxin septemb product would rang serum institut current product,Neutral,['Covaxin'],India in my Soul !!
+116362,1.40987e+18,560035 age 18 18d1 6d2 slot covaxin 29062021 sakra premium clinic p31260r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+35409,1.37353e+18,want sputnikv,Positive,['SputnikV'],Italia
+114976,1.40766e+18,alhamdullilah 1st dose done post vaccin effect far super hungryyyyi sinovac stadiumbukitjalil,Positive,"['Sinovac', 'stadiumbukitjalil']","Kuala Lumpur City, Kuala Lumpur Federal Territory"
+51146,1.38044e+18,earlier pakistan grant emerg use author eua china twodos sinopharm amp singledos,Negative,"['Pakistan', 'EUA', 'China', 'Sinopharm']",Global Footprint
+34721,1.3737e+18,china vaccin donat arab african countri egypt receiv anoth 300000 dose china gift,Neutral,"['vaccine', 'Egypt', 'China']",
+63368,1.38411e+18,final got appoint friday werewolf moderna,Neutral,"['Werewolf', 'Moderna']",San Antonio Texas
+15773,1.36547e+18,matter covid19 vaccin get maricopahealth recent address question coronaviru,Positive,"['COVID19', 'vaccine', 'coronavirus']","Phoenix, AZ"
+20709,1.3671e+18,congratul bharatbiotech covaxin 81 efficaci phase 111 trial way took vaccin without k,Positive,"['BharatBiotech', 'Covaxin']",India
+187,1.33828e+18,excel news great presid trump administr push get vaccin readi qui,Positive,,"Saturnalia Town, USA"
+13761,1.36478e+18,bharatbiotech ktrtr bioasiaoffici suchitraella drkrishnaella jayesh_ranjan shakthinagappan think ne,Neutral,,"California, United States"
+63553,1.3839e+18,awesom lil bonu get vaccin cv thank pfizer moderna vaccin getvaccin,Positive,"['CVS', 'Pfizer', 'Moderna', 'vaccinated', 'GetVaccinated']",Cali
+76791,1.39398e+18,indian govt authoris local firm take foreign order amp deal produc covishield known abroad,Neutral,['Covishield'],"Nairobi, Kenya"
+32425,1.37259e+18,review eu medicin regul conclud oxfordastrazeneca covid19 vaccin safe effecti,Positive,,United Kingdom
+102516,1.40605e+18,060140 122001 23062021 264 dose1 cloudnin sec 14 covaxin plot 94 4 mg road sec 14 gurgaoncovaxin,Negative,"['COVAXIN', 'GurgaonCOVAXIN']",
+79008,1.39682e+18,swipe jone vaccin feat milli mouthpiec stream digit platform applemus spotifi itun,Neutral,"['AppleMusic', 'Spotify', 'iTunes']",Swipesville n.c.
+23302,1.36829e+18,globedeb scrutini covaxincovishield present india world name medicin,Neutral,"['WHO', 'Covaxin', 'Covishield', 'India', 'World']","Bokaro Steel City, India"
+124456,1.41013e+18,india covaxin highli efficaci jab effect neutralis alpha b117 amp deltavari b1617,Positive,"['COVAXIN', 'Alpha', 'DeltaVariant']",Turn on Notifications 🔔
+63546,1.38391e+18,go marin wife cafeduck seager jersey charliefurbush jersey get second dose,Neutral,,"Eugene, Oregon, USA"
+46835,1.37862e+18,decis go sputnikv also underscor austria willing deviat western european lin,Positive,['SputnikV'],
+32972,1.37307e+18,batch china sinopharm vaccin deliv kyrgyzstan friday donat ceremoni held,Neutral,"['China', 'Sinopharm', 'Kyrgyzstan']",New Delhi
+58106,1.38159e+18,shamikaravi tvmohandaspai lobbi sputnikv rsprasad claim someon lobbi foreign vaccin,Negative,['SputnikV'],
+14422,1.36625e+18,primeminist narendramodi monday took first dose coronavirusvaccin india institut,Neutral,"['PrimeMinister', 'NarendraModi', 'coronavirusvaccine']",India
+66137,1.38483e+18,icmrdelhi suchitraella mohfw_india depthealthr narendramodi ji keep save nation crisi belief,Negative,,
+22429,1.36782e+18,ontario adult age get first dose covidvaccin sooner origin plan provinci announc,Positive,['CovidVaccine'],"Toronto, ON"
+11258,1.36327e+18,goodnew bopanc amp dovlieb pfizerbiontech covid vaccin highli effect 1 dose amp,Positive,"['GoodNews', 'PfizerBioNTech', 'COVID', 'vaccine']","Zurich, Switzerland"
+13566,1.3655e+18,brazilian prosecutor seek immedi suspens purchas india covid19 vaccin covaxin accord,Neutral,"['India', 'COVID19', 'COVAXIN']",Dubai
+36813,1.37449e+18,moderna vaccin kick ass hard like,Positive,['moderna'],"Ohio, USA"
+38719,1.37539e+18,second dose done fulli vaccin parirenyatwa open public 60 encourag parent,Positive,,
+108103,1.40735e+18,560003 age 45 47d1 47d2 slot covaxin 23062021 p g halli uphcfre bbmp,Neutral,"['COVAXIN', 'BBMP']",
+66800,1.38477e+18,icmr studi show covaxin neutralis multipl variant sarscov2 effect neutralis doub,Positive,"['ICMR', 'COVAXIN']","Bhubaneswar, India"
+81772,1.39856e+18,much discrimin vaccin plan travel n got vaccin sinopharm,Neutral,['Sinopharm'],"Orlando, FL / Karachi "
+94721,1.4026e+18,bharatbiotech say covaxin phase 3 data juli trash studi gave covishield advantag,Positive,"['BharatBiotech', 'Covaxin', 'Covishield']",New Delhi
+25715,1.36963e+18,poetri moderna set motion your host take mani differ vital sign bodi,Positive,['ModernA'],Florida
+130277,1.41609e+18,pincod 560085 covaxin dose 1 30 slot age 18 date 17 jul 2021 fee 1410 miracl health bsk,Positive,,"Bengaluru, India"
+97987,1.4037e+18,560070 age 45 40d1 23d2 slot covaxin 14062021 nu hospit padmanabhanagar 1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+12963,1.36697e+18,evid littl still approv covaxin ginipig there valu live govt,Positive,['Covaxin'],Diamond Harbour
+71564,1.39469e+18,tell elderli rel peopl dont transport uber lyft covid covid_19 covid19,Neutral,"['Uber', 'Lyft', 'covid', 'covid_19', 'covid19']",United States
+122882,1.41051e+18,45 bbmp bengaluru covidvaccin avail 0107 0130pm free slot covishield dose13432 dose225,Positive,"['BBMP', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+4655,1.35407e+18,2nd dose thisisourshot pfizerbiontech,Neutral,"['ThisIsOurShot', 'PfizerBioNTech']",Venezuela
+126826,1.41513e+18,pincod 560011 covaxin dose 1 200 slot age 18 date 19 jul 2021 fee 1410 apollo jayanagarcova,Neutral,,"Bengaluru, India"
+134975,1.41731e+18,560085 age 18 83d1 79d2 slot covaxin 20072021 motherhood bsk1200r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+99776,1.40298e+18,togeth india defeat narendramodi covid19 covaxin vaccin,Negative,"['COVID19', 'Covaxin', 'vaccinated']",India
+17382,1.36632e+18,rahulgandhi assum urself pm candid one replypubl want frm u r u take covaxin,Positive,['Covaxin'],"Bengaluru, India"
+144319,1.41852e+18,estim effect pfizerbiontech vaccin studi chile voc circul,Neutral,['PfizerBioNTech'],"Kota Kinabalu, Sabah"
+45918,1.3779e+18,moderna get nod speed vaccin output bigger vial sharjah24,Neutral,"['Moderna', 'Sharjah24']",دولة الإمارات العربية المتحدة
+37034,1.37485e+18,coronaviru india halt oxfordastrazeneca vaccin export coronavirusuk covid19,Neutral,"['Coronavirus', 'India', 'OxfordAstraZeneca', 'coronavirusuk', 'COVID19']","London, England"
+52539,1.38202e+18,last month borisjohnson said jab scientif cavalri reinforc arriv form moderna,Neutral,['moderna'],london
+132936,1.41521e+18,24 hour sinc took first jab sinovac vaccin reaction whatsoev,Negative,['Sinovac'],
+147136,1.42152e+18,got 2nd dose moderna fulli vaccin thank singapor,Positive,['moderna'],新加坡
+28354,1.37143e+18,get vaccin idiot 2021 vaccin pfizer moderna johnsonandjohnsonvaccin youdecid,Neutral,"['vaccine', 'Pfizer', 'Moderna', 'JohnsonAndJohnsonVaccine', 'youdecide']",The Börtholë of America
+52383,1.38206e+18,one dose strategi across age group probabl logicalfastest solut especi effi,Positive,,Limerick
+56467,1.38145e+18,second dose delay 2wk sinovac efficaci rise 623 covidvaccin effica,Negative,"['sinovac', 'CovidVaccine']",
+111128,1.40616e+18,find peerreview literatur cellular tissu local pfizer moderna,Neutral,"['pfizer', 'moderna']",
+19184,1.36691e+18,dongguanboy hk becom test pool ccp sinovac,Neutral,"['CCP', 'Sinovac']",Tokyo
+55011,1.38006e+18,tehseenp timesnow u deni covaxin u mf u decid use congressrul slave state use covaxin,Positive,['covaxin'],Mumbai
+46361,1.37838e+18,biggest covid play come vote best vaccin ocgn covaxin btt,Positive,"['ocgn', 'covaxin', 'BTT']",
+43056,1.37738e+18,second shot thank moderna amp meijer,Positive,"['Moderna', 'Meijer']","Ada, Michigan USA"
+139577,1.41847e+18,lack choic root vaccin hesit australia well lack suppli covid covid19,Negative,"['Covid', 'covid19']",
+144872,1.42058e+18,mansukhmandviya sir lot foreign worker fix bcz vaccin bharatbiotech covaxin abl,Neutral,['COVAXIN'],"West Bengal, Kolkata"
+73320,1.3956e+18,102125 562129 41 dose1 100 dose2 slot 21052021 aster medic centr covaxin kial road devanah,Neutral,['COVAXIN'],India
+51317,1.38051e+18,cde news updat egypt produc 80 million sinovac vaccin dose annual read,Neutral,,Malta
+137627,1.4159e+18,45 urban bengaluru covidvaccin avail 1607 1030am free slot 0 paid slot covishield dose1,Positive,"['URBAN', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+55489,1.38155e+18,dr reddi alreadi made quantiti sputnik dispatch look like collect cash one goe,Positive,,"Chennai, India"
+48143,1.3809e+18,home get 1st covidvaccin jab moderna,Neutral,"['CovidVaccine', 'Moderna']",Earth
+84175,1.39726e+18,part tri get back somewhat normal life pleas help take strain healthcar syst,Positive,,
+91961,1.40226e+18,tradewithalert ocgn bharatbiotech ocgn ocugen covaxin vaccin relat biolog product advisori,Neutral,"['BharatBiotech', 'OCGN', 'Ocugen', 'COVAXIN']","Michigan, USA"
+10712,1.36276e+18,vaccin develop deni west russian foreign ministri rtnew mariazakharova sputnikv,Negative,"['RTNews', 'MariaZakharova', 'SputnikV']",E
+48062,1.38093e+18,post shot day 1 side effect moderna bodi temp warmer chill arm sore muscl,Positive,['moderna'],Anywhere but sitting
+140020,1.41758e+18,hey manassaspark manasass look 1st dose 2nd dose moderna pfizer covid19,Neutral,"['ManassasPark', 'Manasass', 'Moderna', 'Pfizer']",
+84455,1.39717e+18,moderna trial evalu vaccin 3732 adolesc age 12 17 two third got vaccin,Neutral,,India
+37428,1.37483e+18,cbctoronto eat alon today doug ford trudeau toronto ontario canada forc stay home,Negative,,"Toronto, Canada  and Worldwide"
+96036,1.40326e+18,goldman gs say us banker must reveal vaccin statu return offic ft pfizer moderna astrazeneca,Neutral,"['Pfizer', 'Moderna', 'AstraZeneca']","Almost Junk country, Eurozone"
+33293,1.3729e+18,vaccin moderna covid19vaccin happi elat get first dose moderna vaccin,Positive,"['vaccinated', 'Moderna', 'COVID19Vaccine']",Indianapolis
+31142,1.37237e+18,dominican republ receiv shipment two chines vaccin wednesday one million dose sinovac,Neutral,['Sinovac'],"Beijing, China"
+62021,1.38499e+18,lot needl week second shot moderna fresh tattoo,Positive,['Moderna'],"College Station, TX"
+77759,1.39312e+18,sputnikvaccin drreddi none vendor produc vaccin singl dose bottl russia,Neutral,,
+72382,1.39365e+18,pleas get covid19vaccin today amaz see big vaccin centr brighton mani,Positive,['COVID19Vaccination'],London
+81661,1.39923e+18,second dose sinopharm vaccin administ 08th june armi command lka covid19lk sinopharm,Neutral,"['Lka', 'COVID19LK', 'Sinopharm']",Sri Lanka
+94065,1.40337e+18,nviswam swamy39 8y8zq ramyabhat26 swamybhakt pradeepplann colkt shawshanko karma6x vishalnautaml,Neutral,,
+150935,1.42087e+18,034948 400071 30072021 9 dose1 sushrut hospit 1 covaxin swastik park chembur east mumbaicovaxin,Neutral,"['COVAXIN', 'MumbaiCOVAXIN']",
+69291,1.38273e+18,add moderna pfizer list vaccin wsuspect blood clot risk risk small that tr,Negative,,Null
+116356,1.40987e+18,560076 age 18 377d1 3d2 slot covaxin 29062021 rainbow hospit bg road c11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+123574,1.41029e+18,gabbbarsingh professor sarah gilbert develop astra zeneca vaccin given stand ovati,Neutral,,
+77081,1.39359e+18,delhi govt written dr reddi laboratori suppli 67 lakh dose coronaviru vaccin sputnikv cm arvind kejriwalpti,Neutral,"['coronavirus', 'SputnikV']",Chandigarh
+77903,1.39311e+18,import sputnikv covidvaccin cost rs 99540 per shot made india dose cheaper,Neutral,"['SputnikV', 'CovidVaccine']",New Delhi
+145766,1.42016e+18,050036 400706 28072021 30 dose2 nmmcp healthspr nerul covaxin shop no1921 gr floor meredien apar,Neutral,['COVAXIN'],
+105272,1.40553e+18,first dose sinovac vaccin pain start forearm dont till mani day,Negative,['sinovac'],🏴‍☠️
+30648,1.37178e+18,canaryandi tconnellyrt rtenew suspens oxfordastrazeneca vaccin cost live,Neutral,['OxfordAstraZeneca'],"Belfast, Northern Ireland, UK"
+62721,1.38456e+18,round two moderna wait provax vaccin vaccin vaccinessavel antivaxxerskillchildren,Neutral,"['Moderna', 'ProVax', 'vaccine', 'vaccines', 'vaccinessavelives', 'antivaxxerskillchildren']",Ohio or Minnesota.
+45326,1.37871e+18,neighbor street toronto taken covid19 vaccin yesterday sever reaction amp pass,Negative,"['COVID19', 'vaccine']",Canada the landmass 
+84619,1.397e+18,peopl got moderna covid19 vaccin long arm pain swell last im week 3,Negative,"['Moderna', 'COVID19']",norvrandt
+18616,1.36647e+18,trust earn ndtv inde covaxin,Positive,['Covaxin'],
+115980,1.40991e+18,560055 age 45 94d1 109d2 slot covaxin 05072021 cloudnin hospitalkid clinic1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+13642,1.36528e+18,today possibl press confer covaxin ocgn,Neutral,['COVAXIN'],
+109837,1.40651e+18,took 1st dose sinovac vaccin easter weekend 2nd dose first week may didnt exper,Neutral,['Sinovac'],Earth 
+33305,1.37286e+18,allnew richardchees vaccin daddi music video youtub vaccin vaccin vax coronaviru,Neutral,"['Vaccine', 'Vaccination', 'Vax', 'Coronavirus']",Los Angeles🇺🇸
+119120,1.41054e+18,look profession graphic design logo design youv got right place hire,Neutral,"['professional', 'Graphic', 'Logo', 'design']",
+84757,1.39684e+18,excit first covid jab ladi love best bit appar,Positive,,"Herts, UK. Land of Sparkles"
+18567,1.36659e+18,dna pm narendramodi instil confid citizen take madeinindia covaxin shot polit around,Positive,"['DNA', 'NarendraModi', 'COVAXIN']",India
+128055,1.41306e+18,looong wait final got jab sputnikv kiranhospit surat sputnik vaccin vaccin,Neutral,"['SputnikV', 'KiranHospital', 'vaccinated']","Surat, India"
+141719,1.41877e+18,560100 age 18 481d1 461d2 slot covaxin 24072021 blossom hospit c11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+105521,1.40552e+18,know one person who moderna mod buddi vaccin vaccin covid_19,Neutral,"['moderna', 'vaccine', 'vaccinated', 'Covid_19']",
+74973,1.39427e+18,take jab vaccin win battl covid19 got oursit turn,Positive,,National Capital Region
+87545,1.39751e+18,cnnnews18 maryashakil first dose covishieldvaccin second covaxin rambharos narendra sideki,Neutral,"['CovishieldVaccine', 'Covaxin', 'RamBharose']",
+97873,1.40374e+18,govern start atleast deliber free health care medic mafia liter,Positive,,
+99293,1.40326e+18,got dose covidvaccin covaxin famili thank bharatbiotech suchitraella narendramodi,Positive,"['CovidVaccine', 'Covaxin']",Delhi
+2214,1.34561e+18,mexican author said studi case 32yearold femal doctor hospit recei,Neutral,,Bangladesh
+86913,1.39797e+18,could someth could noth india major trade partner though ocgn ocugen ocgn,Neutral,['ocgn'],
+108089,1.40735e+18,560011 age 18 96d1 100d2 slot covaxin 23062021 apollo cradl jayanagar1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+27168,1.36996e+18,eu2021 could imagin luxembourg prime minist bettel und russian presid putin speak po,Negative,['EU2021'],
+150355,1.42109e+18,180058 411014 04082021 28 dose2 pmc p columbia asia hosp pvt covaxin 22 2anear nyati empir kharadi punecovaxin,Neutral,"['COVAXIN', 'PuneCOVAXIN']",
+39638,1.37567e+18,compani approv ship sell sputnikv covid19 vaccin russia hefti price own indiv,Positive,['SputnikV'],Kenya
+9179,1.36158e+18,sumisukanya iffathfathima6 xpressbengaluru xpresstn sunday_standard unitune6 xpresskerala donitajos,Neutral,,Chennai
+29851,1.37175e+18,love scene chimanimani home lot love china vaccinatezimbabw vaccinesavel,Positive,"['VaccinateZimbabwe', 'VaccineSaveLives']","Harare, Zimbabwe"
+57937,1.38162e+18,u measur success mentalhealth growthmindset motiv quot quoteoftheday power money,Positive,"['Success', 'MentalHealth', 'GrowthMindset', 'motivation', 'quotes', 'quoteoftheday', 'power', 'Money']",Mumbai
+41907,1.37694e+18,hub got 1st shot moderna yesterday hasnt side effect arm feel like hit,Positive,['Moderna'],"Houston, TX"
+58036,1.3816e+18,approv al perfect time sputnikv,Positive,['SputnikV'],San Jose
+131043,1.41576e+18,madurai மதர july16 type covishield covaxin 2nd dose time 9am4pm 1 45 2 18 p,Neutral,"['Madurai', 'மதுரை', 'JULY16', 'COVISHIELD', 'COVAXIN']",
+139251,1.41682e+18,vjukovski 7000 2000 new_casesday last month chile sure colelct alignm,Positive,,"Recoleta, Chile"
+117803,1.40886e+18,delight receiv first covid19 vaccin get call get jab borisjohnson nadhimzahawi,Positive,['COVID19'],Essex
+110719,1.40697e+18,ontarian receiv moderna pfizer 1st dose may 9th elig book 2nd,Neutral,,"Listowel, Ontario"
+3608,1.35019e+18,joemartin66 first dose pfizerbiontech last friday,Neutral,['PfizerBioNTech'],
+53153,1.38166e+18,alright let see feel covidvacccin moderna cv pharmaci,Positive,"['covidvacccine', 'moderna']","Dallas, TX"
+83394,1.39823e+18,chosen first rule moderna club talk moderna club second rule,Neutral,,(Hitchin 'The Shire'/ London)
+43140,1.37735e+18,two 2nd dose arm feel bless convinc went didnt feel thing,Positive,,
+123548,1.4103e+18,coronavaccin wont recognis vaccin certif dont clear covaxin covishield india,Negative,"['CoronaVaccine', 'Covaxin', 'Covishield', 'India']",
+142060,1.41867e+18,560078 age 18 26d1 0d2 slot covaxin 24072021 apollo cm fertil jp nagar1410r bbmp,Positive,"['COVAXIN', 'BBMP']",
+115549,1.4075e+18,2nd dose book fullyvacinn moderna covidvacccin doyourpart endthelockdown rbc convent cen,Neutral,"['fullyvacinnated', 'moderna', 'covidvacccine', 'doyourpart', 'endthelockdown']","WINNIPEG,MANITOBA, CANADA"
+65419,1.38498e+18,bharatbiotech covaxin demonstr 78 efficaci mild moder covid19 diseas phase3 interim anal,Neutral,"['BharatBiotech', 'Covaxin', 'COVID19', 'Phase3']",Delhi/Meerut
+64771,1.38312e+18,here digit infrastructur help moderna_tx speed covid19 vaccin market,Neutral,,"Boston, MA"
+67176,1.38433e+18,icmr readi launch covaxin septemb 2020 opposit q urgenc peopl blame export,Positive,['covaxin'],
+39670,1.3755e+18,china russia conduct polici influenc vaccin even vaccin populatio,Neutral,,Lisbon
+5613,1.35856e+18,dear bharatbiotech icmrdelhi drharshvardhan would amaz could publish prnt50 data covaxin,Positive,['covaxin'],
+85013,1.3996e+18,devudi daya tho prajala deevenala tho got first shot covaxin,Neutral,['Covaxin'],India
+78810,1.39639e+18,chronicle_cr farrukh_rai faheemyounu sinovac still phase lll trial yet prove got first,Neutral,['Sinovac'],"Lahore, Pakistan"
+54382,1.38046e+18,chowkidarlaxmi mgnayak5 bribe vaccin vaccinemaitri rattl big compani ca,Neutral,['VaccineMaitri'],TWITTER
+101301,1.40442e+18,moderna ink partnership deal tabuk pharmaceut moderna tabuk pharmaceut healthcar,Neutral,"['Moderna', 'tabuk', 'Pharmaceutical', 'healthcare']","Dubai, United Arab Emirates"
+120226,1.40983e+18,realli exit moderna come india feel wait vaccin worth cipla,Positive,"['Moderna', 'vaccination', 'Cipla']","Malad West, Mumbai"
+109016,1.40721e+18,560097 age 45 0d1 50d2 slot covaxin 22062021 thindlu uphc c1free bbmp,Neutral,"['COVAXIN', 'BBMP']",
+103302,1.40575e+18,check latest news curat written simpl format news dailynew india covid19 covishield,Neutral,"['news', 'dailynews', 'india', 'covid19', 'covishield']",
+133188,1.41461e+18,550 million covid19 vaccin covax programm new deal includ 170 million,Neutral,"['COVID19', 'COVAX']",Shanghai SanFrancisco HongKong
+144088,1.41792e+18,pincod 560085 sputnik v dose 1 98 slot age 18 date 28 jul 2021 fee 1145 rakshobhyasputnik,Neutral,,"Bengaluru, India"
+33439,1.37294e+18,almost parti atmospher aviemor vaccin clinic morn astrazeneca nh nhscovidvaccin oxfordastrazeneca,Positive,"['AstraZeneca', 'NHS', 'NHSCovidVaccine', 'OxfordAstraZeneca']","Kincraig, Scotland"
+132793,1.41561e+18,tell us mfa_china allow intstud mean sinovac sinopharm worth,Negative,"['Sinovac', 'Sinopharm']",
+113786,1.40812e+18,ocgn decent portion portfolio may doubl level bullish stock ocgn covaxin fdaapprov,Neutral,"['OCGN', 'COVAXIN', 'FDAAPPROVAL']",South Jersey
+36385,1.37443e+18,cansino sinovac bharat gamaleya vectorinstitut pfizer biontech pfizerbiontech oxfordastrazeneca,Neutral,"['CanSino', 'Sinovac', 'Bharat', 'Gamaleya', 'VectorInstitute', 'Pfizer', 'BioNTech', 'Pfizer', 'Oxford']",
+8995,1.36164e+18,china_amb_zim mavhur edmnangagwa mohcczim mofa_zw infominzw excel zim head vaccin pr,Positive,['Zim'],
+25366,1.36941e+18,cathyraat andrey_fanin sputnikvaccin dont think fact touch nerv awar,Negative,,Toda Latinoamérica
+80029,1.39723e+18,complet dose covaxin realli work amp request take vaccin soo,Neutral,['Covaxin'],"Kolkata, India"
+131951,1.41541e+18,015529 122003 15072021 167 dose1 cloudnin hospit covaxin plot a2 msj hous vika marg besid,Negative,['COVAXIN'],
+124640,1.41011e+18,indiamad covaxin effect delta variant covid19 us nih studi covid19vaccin deltavari,Positive,"['Covaxin', 'COVID19Vaccine', 'DeltaVariant']","New Delhi, India"
+13573,1.36544e+18,indian state ask govt stop send covaxin vaccin dose wont use efficaci data publish,Negative,['Covaxin'],
+100167,1.4027e+18,blaubaron vaccin equal substandard vaccin includ sinovac sinopharm produc 1,Neutral,"['Sinovac', 'Sinopharm']",
+94236,1.40284e+18,free vaccin credit unknown covid19 vaccineshortag coviddeath covaxin sptunik covisheild,Positive,"['COVID19', 'VaccineShortage', 'coviddeaths', 'covaxin', 'sptunik', 'covisheild']",
+114767,1.40583e+18,slovakia purchas 200000 dose russian vaccin 5898 ppl presign 2 week countri,Neutral,"['Slovakia', 'Russia', 'vaccine']",
+7814,1.35991e+18,great news covaxin covid ocgn ocgn,Positive,"['COVAXIN', 'covid', 'OCGN']",
+103280,1.40576e+18,560069 age 18 365d1 280d2 slot covaxin 19062021 dr malathi manip hospit 11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+52753,1.38198e+18,1948 nh offer vaccin 2 infecti diseas today 21 valuingvaccinesorguk,Neutral,"['NHS', 'Vaccinations']",Wales - Cymru + Global
+92859,1.40188e+18,thank narendramodi got jab 2nd dose covaxin smooth implement vaccin program covidvaccin,Positive,"['NarendraModi', 'Covaxin', 'COVIDVaccination']",India
+63608,1.38386e+18,happen day 1stdose moderna crew,Neutral,"['1stDOSE', 'Moderna']","San Diego, CA"
+138895,1.41601e+18,zimbabw hit covid19 vaccin mileston million peopl inocul zimbabw,Neutral,['zimbabwe'],"London, England"
+52029,1.38221e+18,moderna say protect covid19vaccin still strong six month,Positive,"['Moderna', 'Covid19vaccine']","Dhaka, Bangladesh"
+76475,1.39458e+18,surpris survey conduct american agenc efficaci american vaccin,Negative,"['American', 'vaccines']",
+78616,1.39658e+18,hkvittinghu axtonsalim rudyroedyanto jokowi indofood indofood_cbp hkvittinghus_id kompascom hariankompa,Neutral,,
+150335,1.42109e+18,fight deltavari dose covishield covaxin requir ashokgehlot51 sec,Negative,"['DeltaVariant', 'covishield', 'covaxin']",
+49820,1.37981e+18,covidー19 ema_new dont ask contracept pill danger astrazeneca ask c,Negative,"['COVIDー19', 'AstraZeneca']",France
+33709,1.37309e+18,cp24 eat alon today doug ford mr trudeau toronto ontario canada forc stay home,Negative,,"Toronto, Canada  and Worldwide"
+24872,1.36938e+18,global coronaviru death toll rise 2613822 coronaviru worldomet astrazeneca sinovac,Negative,"['coronavirus', 'AstraZeneca', 'Sinovac']",Türkiye
+128250,1.41382e+18,alhamdulilah vaccin today sinopharm covid,Neutral,"['Sinopharm', 'Covid']",Islamabad
+100576,1.4019e+18,go happen time gov understand antivaccin self preserv,Neutral,,"Wales, United Kingdom"
+40253,1.37675e+18,us studi found covid19 vaccin develop pfizer moderna highli effect two,Positive,"['COVID19', 'Moderna']",India
+58868,1.38312e+18,horrif reaction moderna covid19,Negative,"['Moderna', 'Covid19']",Global Citizen!🌐💃🏾💥
+93045,1.40182e+18,ndtv pl clarifi stanc travel vaccin dose taken secondli covaxin clear,Positive,,"Mumbai, India"
+23234,1.36859e+18,nytim amp sameeryasir almost sound disappoint india indigen vaccin work surpris nyt,Negative,,"New Delhi, India"
+51615,1.38241e+18,final book first covid vaccin appoint get sweet moderna shot next week moderna covidvaccin vaccin,Positive,"['Moderna', 'CovidVaccine', 'vaccination']","Los Angeles, CA"
+23052,1.36835e+18,advers incid report show 966 death follow vaccin covid19 death evenli split pfizer,Negative,"['Deaths', 'Vaccination', 'COVID19', 'Pfizer']",Seattle area
+7806,1.35994e+18,suchitraella efficaci data releas date covaxin bharatbiotech ocugen,Neutral,"['covaxin', 'bharatbiotech', 'Ocugen']","Virgin Islands, USA"
+18672,1.36644e+18,exclus opposit question modi opt take covaxin jab narendramodi covaxin watch aajkibaat,Positive,"['NarendraModi', 'Covaxin', 'AajKiBaat']",India
+54800,1.38013e+18,9cr covid19 vaccin dose administ mohfw covidvaccin covaxin covishield mohfw_india,Neutral,"['COVIDVaccination', 'Covaxin', 'Covishield']","New Delhi, India"
+17560,1.3663e+18,vaccin current use covishield covaxin indiaar twodos vaccin ie two dose given four,Neutral,"['Covishield', 'Covaxin']",India
+63160,1.38421e+18,tri cancel schedul amp lose voucher 2nd dose im realli regret click,Negative,,Venmo @three-years-18
+63588,1.38388e+18,heb ik ook een mazzel roflol bloodclot ill pvt 30x preval moderna pfizer covid19 recipi,Negative,"['roflol', 'Moderna', 'Pfizer']",
+115782,1.41006e+18,hey bull need one tee covaxin ocugen ocgn,Neutral,"['Covaxin', 'Ocugen']",
+140225,1.41724e+18,joshros32312141 prettygonzo dfromthebx jeff_ostach ah law provid recours driver wha,Neutral,,United States
+22480,1.36799e+18,bwildemtl hope get sort soon brian first jab today oxfordastrazeneca uk 22m 1st jab,Positive,['OxfordAstraZeneca'],"Kent, United Kingdom"
+30130,1.3719e+18,moderna begin test vaccin kid young 6 month moderna covid19 analysisnytim,Neutral,"['moderna', 'covid19', 'analysisNyTimes']",Los Angeles
+81331,1.39591e+18,hope india 8 vaccin yearend 1 covaxin 2 covishield 3 sputnikv 4 becov2a 5,Positive,"['Covaxin', 'Covishield', 'SputnikV', 'BECOV2A']",Nagpur
+6322,1.35898e+18,russia turkey talk joint product sputnikv covid19vaccin ambassador say sputnikvaccin,Neutral,"['SputnikV', 'COVID19Vaccine']",
+146704,1.42035e+18,set day uganda receiv consign sinovac vaccin help minofhealthug fig,Positive,['Sinovac'],
+138047,1.41492e+18,twitter verifi small number fake account suspend later twitterindia twitterverifi fakeaccount,Negative,"['TwitterIndia', 'TwitterVerified', 'FakeAccounts']",Bhopal
+26203,1.37017e+18,batch chinadon sinopharm vaccin arriv brazzavil capit republ congo wednesday,Neutral,"['Sinopharm', 'Congo']",
+112482,1.40844e+18,tax exempt made employe india tamilnadunew tamilnadu covid19,Neutral,"['tax', 'employees', 'India', 'TamilnaduNews', 'tamilnadu', 'COVID19']",India
+8553,1.3609e+18,russia report 14185 new coronaviru case 430 death last 24 hour russia marr moscow sputnikv,Neutral,"['Russia', 'Marr', 'Moscow', 'SputnikV']",Türkiye
+136589,1.41705e+18,560076 age 18 144d1 104d2 slot covaxin 24072021 rainbow royal meenakshi mallc11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+105179,1.40543e+18,earn money onlin legit simpl way site easi earn 2 5 per day,Positive,,"California, USA"
+97295,1.40413e+18,final second covaxin dose slot book im go fulli vaccin tomorrow covaxin2nddos,Neutral,"['COVAXIN', 'covaxin2nddose']",India
+26002,1.36972e+18,sputnikvaccin inject navalni fact sputnikv russian roulett whith full barrel,Neutral,"['Navalny', 'sputnikV']",
+132969,1.41516e+18,done 1st dose vaccin vaccinationcovid sinovac,Neutral,"['VaccinationCovid', 'Sinovac']",
+104259,1.40541e+18,get second dose yet covid19vaccin covidvaccin covidvaccin seconddos covid19,Neutral,"['COVID19vaccine', 'CovidVaccine', 'COVIDVaccination', 'SecondDose', 'COVID19']","Chennai, India"
+136044,1.41712e+18,190939 400602 20072021 193 dose1 highway hospit tmc thane covaxin devashish appart marathon circ,Neutral,['COVAXIN'],
+83115,1.39868e+18,problem anxieti covid vaccin mind magnifi side effect deep breath,Negative,,
+116681,1.40979e+18,140037 411038 29062021 30 dose2 jayabai sutar hospit pmcg covaxin kothrud pune punecovaxin,Neutral,"['COVAXIN', 'PuneCOVAXIN']",
+127180,1.41495e+18,bharat biotech said submit document requir emerg use list eul covid19 va,Negative,,"New Delhi, India"
+49270,1.38011e+18,india need pfizer moderna peopl 45 covidー19 india astrazeneca pfizer moderna,Neutral,"['COVIDー19', 'India', 'AstraZeneca', 'Pfizer', 'Moderna']",
+121043,1.40902e+18,us_fda add warn rare heart inflamm pfizer moderna covid shot,Negative,"['Pfizer', 'Moderna', 'COVID']","Paris, France"
+108183,1.40734e+18,great news covaxin 778 effect per phase 3 trial data kudo bharatbiotech covaxin 778 effect,Positive,"['Covaxin', 'Bharatbiotech']",
+42490,1.37721e+18,complet vaccin thank lord pfizerbiontech,Positive,['PfizerBioNtech'],
+116943,1.40973e+18,560086 age 18 100d1 20d2 slot covaxin 30062021 forti intern hospital1200r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+25247,1.36947e+18,thank narendramodi pmoindia covidshield covaxin appreci got leader,Positive,"['COVIDSHIELD', 'covaxin']",India
+19656,1.36678e+18,live privat hospit permit give covid vaccin say govt india covishield covaxin,Neutral,"['India', 'Covishield', 'Covaxin']",India
+56477,1.38143e+18,effect sinovac vaccin prevent symptomat infect found low 504 re,Negative,['Sinovac'],Delhi
+149659,1.42137e+18,45 bbmp bengaluru covidvaccin avail 3107 1230pm free slot covishield dose1368 dose2269,Positive,"['BBMP', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+71151,1.39514e+18,rnbreakfast your total wrong track socal vaccin hesit hesit astrazeneca n,Negative,['RNBreakfast'],
+8145,1.3603e+18,promis im smile underneath mask vaccinateni vaccin moderna alldon,Positive,"['VaccinateNY', 'vaccinated', 'Moderna', 'AllDone']","New York, USA"
+57315,1.38248e+18,finebc there plenti pfizer moderna vaccin everyon usa thank potu,Positive,"['Pfizer', 'Moderna', 'Vaccines']",
+88603,1.39753e+18,knew heart happend sputnikv dose differ vaccin peopl wi,Neutral,['SputnikV'],"New Delhi, India"
+107141,1.40758e+18,560092 age 18 28d1 79d2 slot covaxin 24062021 rainbow children hebbal c11350r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+47182,1.37801e+18,maharashtra cm say announc strict curb across citi day two covid19 corona coronaviru,Neutral,"['COVID19', 'Corona', 'coronavirus']",
+4643,1.3541e+18,first dose pfizer vaccin receiv morn reluct mean lower,Negative,,United States
+17838,1.3663e+18,2 visual summari data approv covid19 vaccin around world happi read novavax sputnikv,Positive,"['COVID19', 'Novavax', 'SputnikV']",الرياض
+122952,1.4105e+18,2nd dose covaxin complet yee,Neutral,['Covaxin'],Dil hai Hindustani
+42435,1.37729e+18,great pfizerbiontech vaccin,Positive,"['PfizerBioNTech', 'vaccine']",
+78573,1.39672e+18,pakistan receiv 2m dose sinovac vaccin pia plane carri two million dose sinovac vacci,Neutral,,
+124600,1.41012e+18,june 30 intern asteroid day everyon look toward sky follow jhakaasman,Neutral,,Ateli 
+108863,1.40725e+18,560011 age 45 42d1 39d2 slot covaxin 24062021 apollo jayanagarcovaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+17273,1.36634e+18,timesnow asadowaisi owaisi challeng scienc biolog global bio india 2021 oneindiaonedomain,Positive,['oneindiaonedomain'],New Delhi
+40976,1.37681e+18,ocgn covaxin trademark file unit state ocugen covaxin bharatbiotech,Positive,"['Ocugen', 'Covaxin', 'BharatBiotech']",Puerto Rico
+81592,1.39946e+18,children palestin netanyahu shafqatmahmood freepalestin ghazaunderattack hblpsl6,Neutral,"['Palestine', 'Netanyahu', 'ShafqatMahmood', 'FreePalestine', 'GhazaUnderAttack', 'HBLPSL6']","Islamabad, Pakistan"
+113913,1.40809e+18,jamessmd1 dr fauci said 4282021 said data show covaxin bharatbiotech covid19 vaccin found,Neutral,"['Covaxin', 'BharatBiotech', 'COVID19', 'Vaccine']","Michigan, USA"
+142937,1.4185e+18,pincod 560037 covaxin dose 1 250 slot age 18 44 date 26 jul 2021 fee 1410 rainbowhospit marathaha,Neutral,,"Bengaluru, India"
+52969,1.3818e+18,ian484848 pattyarquett open elig last monday troubl get appoint f,Negative,,"Illinois, US"
+29773,1.37185e+18,vaccin coronaviru underway pakistan current pakistan vaccin countri healthc,Neutral,"['coronavirus', 'Pakistan']",
+26338,1.37031e+18,fever headach 2nddose covidvaccin moderna,Neutral,"['2ndDose', 'CovidVaccine', 'Moderna']",Metro Iloilo
+10936,1.3628e+18,first batch china sinovac vaccin arriv hk airport hongkong china sinovac vaccin hkairport,Neutral,"['HongKong', 'China', 'Sinovac', 'vaccine', 'HKairport']","دبي, الامارات العربية المتحدة"
+14514,1.36624e+18,prime minist narendra modi take 1st dose covid19 vaccin aiim delhi vaccin covid19vaccin,Neutral,"['vaccine', 'COVID19Vaccination']",New Delhi
+2417,1.34797e+18,khamenei red crescent announc ban import 150000 pfizerbiontech vaccin,Negative,"['PfizerBioNTech', 'vaccines']",
+145932,1.42175e+18,fulli vaccin day ago enough lucki get pfizerbiontech vaccin,Positive,"['vaccinated', 'PfizerBiontech']",
+118056,1.40831e+18,cane1906 ijzcg cours one keep mind measur ab level give full pictur,Neutral,,"Paris, France"
+36417,1.37629e+18,thank cvspharmaci make possibl schedul appt vaccin receiv moderna,Positive,['Moderna'],"Arlington, TX"
+56352,1.38132e+18,consign sinopharm covid19 vaccin offload aircraft transport,Neutral,"['Sinopharm', 'COVID19']",Cameroun
+91850,1.40227e+18,centr place order 44 cr dose covishield covaxin pm take vaccin procur state,Neutral,"['Covishield', 'Covaxin']",New Delhi
+18498,1.36664e+18,wanaparthyform municip chairman arajayaamp wife vaccin 1st time peddap,Neutral,,"HYDERABAD,TELANGANA"
+116732,1.40978e+18,560037 age 18 31d1 0d2 slot covaxin 29062021 apollo cradl brookefield1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+137075,1.41699e+18,pincod 560035 covaxin dose 2 100 slot age 18 date 23 jul 2021 fee 1410 apollo clinic sarjapu,Neutral,,"Bengaluru, India"
+9762,1.36191e+18,russia sputnikv vaccin favourit pandem fight author 26 countri medtwitt,Negative,"['SputnikV', 'MedTwitter']","Bengaluru, India"
+99985,1.40413e+18,hemantrajora_ sputnikvaccin singl dose vaccin india 2nd dose requir sputnikv sputnikvaccin,Neutral,"['SputnikV', 'SputnikVaccine']","New Delhi, India"
+59075,1.38307e+18,second dose moderna,Neutral,['Moderna'],"Knoxville, TN"
+140384,1.41699e+18,alhamdulillahgot 1st dose todaywait next dose 1stdosevaccinedon moderna staysaf thank,Positive,"['1stdosevaccinedone', 'moderna', 'staysafe', 'thanks']","Dhaka, Bangladesh"
+142704,1.41853e+18,560026 age 18 28d1 31d2 slot covaxin 24072021 bhagwan mahav jain girinagr1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+90105,1.40059e+18,im sure peopl die suffer sever advers reaction covid19 vaccin dont agre,Negative,"['COVID19', 'vaccine']",
+62745,1.38455e+18,vaccin gave three inch dong herp thank moderna,Positive,"['herpes', 'Moderna']",kansas city
+151067,1.4208e+18,230354 400602 02082021 298 dose1 tmc p highway hospit covaxin devashish appart marathon circl n,Neutral,['COVAXIN'],
+138683,1.41775e+18,info sinopharm vaccin getvaccin sinopharm immun,Neutral,"['GetVaccinated', 'Sinopharm', 'Immunity']",Outapi - Windhoek - Namibia -
+136520,1.41705e+18,560011 age 45 97d1 45d2 slot covaxin 19072021 unit hospit jayanagar1410r bbmp,Positive,"['COVAXIN', 'BBMP']",
+108104,1.40735e+18,covaxin show 778 efficaci phase 3 trial data need know covid19,Neutral,"['Covaxin', 'COVID19']",India
+104246,1.40541e+18,vaccin safe got covid vaccin shot yet covidvaccin stopthespread,Positive,"['COVIDVaccination', 'StopTheSpread']",
+123670,1.41027e+18,suchitraella proud team bharatbiotech covaxin jaihind,Positive,"['Covaxin', 'JaiHind']",In the moment
+29469,1.37166e+18,vaccineforal covaxin covishield tri understand first last viru virolog laboratori w,Neutral,"['VaccineForAll', 'Covaxin', 'Covishield']",
+134254,1.41456e+18,studio moderna group appoint new chief digit offic acceler compani digit transform,Neutral,,Italia
+147870,1.42033e+18,foxtop nontick wall clock 10inch silent quartz round batteri oper wall clock moderna simpl style,Neutral,"['10inch', 'Clock', 'Moderna']",US
+121808,1.40803e+18,messeng rna pfizer moderna vaccin enter cell nucleu cell,Neutral,"['Pfizer', 'Moderna']","Greenwood Village, CO"
+83073,1.39872e+18,mission accomplish fullyvaccin moderna gotmysecondshot,Positive,"['fullyvaccinated', 'moderna', 'gotmysecondshot']","The Nashville, TN area"
+42692,1.3777e+18,got 2nd vaccin dose feel great moderna covid19,Positive,"['Moderna', 'COVID19']",Founded 1965 - ® 2016
+151621,1.42059e+18,ocgn go excit august knock door covaxin bharatbiotech ocgn ocugen,Positive,"['Covaxin', 'BharatBiotech', 'OCGN', 'Ocugen']",
+46691,1.37982e+18,turnbullwhitbi ask russia sputnikv,Neutral,['SputnikV'],"Moscow, Russia"
+98013,1.40369e+18,data efficaci safeti followup covaxin phase iii trial analyz compil comp,Positive,['COVAXIN'],"Jamshedpur, Miami, Florida "
+70942,1.39541e+18,got second vaccin im readi go home tweak moderna covidvaccin,Positive,"['Moderna', 'CovidVaccine']",
+78401,1.39669e+18,pakistan say privat program could make free shot avail lowincom peopl purchas,Positive,['Pakistan'],Islamabad-Pakistan
+102904,1.40586e+18,covaxin emerg approv bharat biotech presubmiss meet june 23 covaxin bharatbiotech,Positive,"['Covaxin', 'BharatBiotech']",India
+60696,1.38193e+18,vaccin expect basket india may recent approv dcgi covid19vaccin,Neutral,['COVID19Vaccination'],Reality
+45308,1.37874e+18,mediafrendze pedantismthey inde vaccin clear pfizer moderna covid19 mrna vacci,Positive,"['Pfizer', 'Moderna']",Canada
+120970,1.40916e+18,thank ttchelp offer free ride covid19 vaccin appoint today,Positive,['COVID19'],Toronto ON Canada
+132998,1.41509e+18,nypost doesnt know copi past correctli amount healthcar worker infect vaccin,Negative,,My ivory tower
+27920,1.37103e+18,pfizerbiontech mission possibl race vaccin,Neutral,['PfizerBioNTech'],Miskolc
+2077,1.34498e+18,emerg use list eul allow countri paceup regulatori approv process im,Positive,['WHO'],
+76155,1.39549e+18,sputnikv batch arriv guatemala llega el lote sputnik v guatemala,Neutral,"['SputnikV', 'Guatemala']","Moscow, Russia "
+84738,1.39686e+18,self dissemin vaccin say covid vaccin passsanitair pfizer vaccin vaccineswork moderna,Neutral,"['Covid', 'Vaccine', 'PassSanitaire', 'Pfizer', 'vaccine', 'VaccinesWork', 'moderna']","London, England"
+57296,1.38248e+18,okay second moderna covid shot yesterday share experi thread import thing,Positive,['Moderna'],"Washington, DC"
+73351,1.39559e+18,great initi covaxin,Positive,['Covaxin'],"Ankleshwar, India"
+44956,1.37921e+18,bill gate okt 2020 vaccin tegen hiv eventu well get mayb use one new platform,Positive,,Omgeving Rotterdam
+92038,1.40224e+18,new preprint say covishield produc better antibodi respons covaxin limit st,Positive,"['Covishield', 'Covaxin']","Noida, India"
+16849,1.36601e+18,someon excit airport welcom sinovac deliveri today wouldnt want inocul haaay,Positive,['Sinovac'],"Cagayan de Oro City, PHILS"
+7256,1.35956e+18,cosmicblink tejasvi_surya dayanidhi_maran mkstalin udhaystalin arivalayam cunningli twist matt,Neutral,,india
+68522,1.38419e+18,rdif amp vaccin manufactur hualanbio agre produc 100 mln sputnikv dose per year china,Positive,"['RDIF', 'SputnikV', 'China']",London
+112919,1.40835e+18,560038 age 45 42d1 45d2 slot covaxin 25062021 sir c v raman hospit c1free bbmp,Neutral,"['COVAXIN', 'BBMP']",
+87455,1.39754e+18,atishiaap maam peopl receiv first shot covaxin place go get second dose pleas help,Positive,['COVAXIN'],
+94616,1.40263e+18,560076 age 45 38d1 95d2 slot covaxin 10062021 apollo hospit 1,Neutral,['COVAXIN'],
+114137,1.40805e+18,560003 age 45 50d1 50d2 slot covaxin 25062021 kcgc1free bbmp,Neutral,"['COVAXIN', 'BBMP']",
+81610,1.39934e+18,got mother sinopharm 2nd dose far side effect low low,Negative,['Sinopharm'],"Lahore, Pakistan, London"
+144221,1.41771e+18,guy new websit fit life health mentalhealthmatt,Positive,"['health', 'MentalHealthMatters']",भारत
+82703,1.39686e+18,final first dose sinovac vaccin alhamdulilah sinovac covid19 vaccin,Neutral,"['Sinovac', 'COVID19', 'Vaccinated']","Islamabad, Pakistan"
+64057,1.38351e+18,coupl hour left vaccin site 10new moderna,Neutral,['Moderna'],"San Diego, CA"
+127990,1.41464e+18,pincod 560038 covaxin dose 1 50 slot age 18 date 13 jul 2021 fee 1250 motherhood hospit,Neutral,,"Bengaluru, India"
+138886,1.41604e+18,2nd dose 382564 seconddos 2nddose vaccin covid19 sinopharm ราชวทยาลยจฬาภรณ,Neutral,"['seconddose', '2nddose', 'vaccinated', 'covid19', 'Sinopharm', 'ราชวิทยาลัยจุฬาภรณ์']",
+149355,1.4215e+18,pincod 560070 covaxin dose 2 100 slot age 18 date 02 aug 2021 fee 1410 nu hospit padmanab,Neutral,,"Bengaluru, India"
+37349,1.3743e+18,april 1 covid vaccin made avail age 45 year union minist prakash,Neutral,,
+76553,1.3944e+18,go sputnikv go,Neutral,['SputnikV'],London
+82839,1.39937e+18,importantpleas go check share vaccinati vaccinati vaccin moderna,Positive,"['vaccinaties', 'Vaccinatie', 'vaccin', 'Moderna']",
+148926,1.4217e+18,102908 411007 04082021 197 dose1 pmc p apollo clinic aundh covaxin aundh pune punecovaxin,Neutral,"['COVAXIN', 'PuneCOVAXIN']",
+108989,1.40722e+18,560086 age 18 91d1 36d2 slot covaxin 22062021 pristin hospit covaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+80312,1.39707e+18,covaxin apollo cradl brookefield 560037 age 18capac 14 dose 1 0 dose 2 14 slot 25052021,Neutral,['COVAXIN'],
+68944,1.38314e+18,citycynthia citynew moscow russia everyth open busi ontario report 4736 case covid19 11,Neutral,['COVID19'],"Toronto, Canada  and Worldwide"
+119989,1.40988e+18,moderna covid19 vaccin get emerg use approv india mohfw_india nitiaayog drharshvardhan,Positive,"['Moderna', 'COVID19', 'India']",Guwahati
+75933,1.39376e+18,anoth reason choos covaxin wonder costliest vaccin india vaccineforal,Negative,"['Covaxin', 'VaccineForAll']",Cochin
+11521,1.36319e+18,ocgn ocugen covaxin effect covid19 variant phase 3 data come soon ocugen covaxin bharatbiotech,Positive,"['Ocugen', 'covaxin', 'BharatBiotech']",
+136577,1.41705e+18,560103 age 18 43d1 42d2 slot covaxin 22072021 apollo clinic bellandur p31410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+60341,1.38219e+18,april 11 bt_india 5 covid19 vaccin like end q3 sputnik v novavax jampj line rdif_press,Neutral,,"Delhi~Gurgaon, India🇮🇳🌍🌏🌎"
+39689,1.37546e+18,cp24 moscow russia everyth open busi usual ontario canada report 2169 case covid19 682 ne,Neutral,['COVID19'],"Toronto, Canada  and Worldwide"
+61495,1.38493e+18,look facebook_market instagram_market digital_market paid_campaign facebook_ad,Neutral,"['Facebook_Marketing', 'Instagram_Marketing', 'Digital_Marketing', 'Paid_Campaign', 'Facebook_ads']","Rangpur, Bangladesh"
+72511,1.39356e+18,moderna prevent one sever covid ill 1370 individu must vaccin ot,Negative,"['Moderna', 'covid']",Wien 
+53041,1.38173e+18,thank receiv first dose moderna covid19 vaccin recent fast safe amp easi ill co,Positive,"['Moderna', 'Covid19']","Orlando, Florida"
+92785,1.40189e+18,timesofindia stop throw useless statement alreadi peopl fulli confid vaccin,Negative,,"Hyderabad, India"
+59879,1.38269e+18,swamy39 jainisin dr swamy39 jee singleshot covaxin instead two dose game changer bharat,Neutral,,
+90730,1.39977e+18,cant help feel decis polit expedi extend expiri date,Negative,,In The Machine
+146688,1.4204e+18,betobarros85 hey thank share thread guty2370 read whole version sinovac,Positive,['Sinovac'],Author? You can opt-out with the keyword “pause”
+110373,1.40731e+18,realli grate get second shot moderna yesterday slightli bum didnt get 5g wifi im,Positive,['Moderna'],Danmark
+87994,1.39919e+18,updat expect 35 increas vaccinesuppli june almost 12c come includ 1c sputnikv soon ca,Positive,"['VaccineSupply', 'SputnikV']",Coimbatore
+79871,1.39645e+18,pfizer astrazeneca effect indianvari covid19 pfizer astrazeneca pfizerbiontech,Positive,"['Indianvariant', 'Covid', 'PfizerBioNTech']","Muscat, Oman"
+59772,1.3829e+18,roguelost addit fund rs 3000 crore build facil want aid softloan,Neutral,,India-at-large
+125406,1.40941e+18,153 tgt achiev drreddi sputnikv,Neutral,"['DRREDDY', 'SputnikV']","Dhanbad, India"
+30139,1.3719e+18,kind world would accept inject 6 month old babi experiment vaccin disea,Positive,['vaccine'],"Lichfield, England"
+81916,1.39798e+18,sinopharm arriv midnight 5 mp attend soutnikv arriv nobodi know corrupt srilanka,Neutral,"['Sinopharm', 'SoutnikV', 'Corruption', 'srilanka']",🇱🇰🇦🇪🇲🇻 🇴🇲
+113067,1.40831e+18,560021 age 45 25d1 25d2 slot covaxin 25062021 nagappablock uphcfre bbmp,Neutral,"['COVAXIN', 'BBMP']",
+43316,1.37755e+18,2nd dose covidvaccin may administ 48 week 1st dose case covishield 46 week,Neutral,"['CovidVaccine', 'Covishield']",India
+132986,1.41513e+18,global allianc vaccin immun gavi sign two advanc purchas agreement chines dr,Positive,,Guangzhou
+45178,1.37901e+18,vaccin death good thing wtf covid19 vaccin moderna pfizer astrazeneca call,Negative,"['COVID19', 'vaccine', 'Moderna', 'Pfizer', 'AstraZeneca']",
+86112,1.39855e+18,blorevaccin next open covaxin slot,Neutral,['Covaxin'],"Bengaluru, INDIA"
+64058,1.38351e+18,mask get vaccin vax covidvaccin pfizer moderna check afrohousetechno video tiktok,Neutral,"['vax', 'CovidVaccine', 'Pfizer', 'moderna', 'Check', 'TikTok']",
+145480,1.42027e+18,bharatbiotech speed eua process covaxin thousand fix bcz covaxin abl travel abr,Neutral,"['COVAXIN', 'COVAXIN']","West Bengal, Kolkata"
+32179,1.37258e+18,2nd day vaxma moderna gave dose immun merryvaxma vaccin vaccin,Neutral,"['Vaxmas', 'Moderna', 'MerryVaxmas', 'vaccine', 'vaccinated']",
+11823,1.36374e+18,start today monday februari 22 primari health care corpor phcc commenc administ moderna cov,Positive,,Qatar
+46592,1.37785e+18,vaccin got jab covaxin atmanirbharbharat,Neutral,"['vaccination', 'Covaxin', 'AtmaNirbharBharat']","Bengaluru, India"
+101026,1.40398e+18,number covid19 case today 13 june 2021 rememb observ safeti protect measur your,Positive,,Petaling Jaya
+136187,1.4171e+18,560024 age 18 500d1 499d2 slot covaxin 21072021 columbia asia hosp hebbalc11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+131877,1.41545e+18,044631 400072 17072021 89 dose2 axon hospit covaxin pranik chamber build 5 th floor wing sakiv,Neutral,['COVAXIN'],
+108552,1.40729e+18,560078 age 45 18d1 19d2 slot covaxin 23062021 gvg invivo hospital1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+112306,1.40847e+18,deltaplu variant coronaviru rais concern around world inida health ministri far mai,Neutral,"['DeltaPlus', 'Coronavirus']",India
+103826,1.40552e+18,bharatbiotech taken dose covaxin pleas dont make repent decis,Positive,['Covaxin'],
+67960,1.38519e+18,initi russia signific state premier saxoni putin use work kretschmer,Positive,,"Berlin, Germany"
+78526,1.39682e+18,egypt receiv raw materi produc sinovac covid19 vaccin,Neutral,"['Egypt', 'Sinovac', 'COVID19', 'vaccine']",
+31878,1.37273e+18,pakistani prime minist imran khan thursday receiv covid19 jab sinopharm vaccin day paki,Neutral,"['Pakistani', 'COVID19', 'Sinopharm']","Beijing, China"
+21691,1.36747e+18,narendramodi ji post covaxin messag probabl creat bia among section public wait pr,Positive,['covaxin'],"payyanur, kerala"
+98681,1.4034e+18,indiadevelopmentdeb usfda reject eua covaxin given rise multipl concern,Negative,"['IndiaDevelopmentDebate', 'COVAXIN']",India
+136582,1.41705e+18,560011 age 18 189d1 143d2 slot covaxin 21072021 apollo jayanagarcovaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+47422,1.37911e+18,receiv 1st dose covid19vaccin thank pfizerbiontech quick painless amp 4 day n,Positive,"['COVID19Vaccine', 'PfizerBiontech']",
+94588,1.40264e+18,bhagyashree321 neerav1234 bmcbbsr cmo_odisha ipr_odisha hfwodisha madam vaccin lipstick colo,Neutral,,"Bhubaneshwar, India"
+87172,1.39783e+18,got jab took first dose covaxin covidindia stayhomestaysaf wearmask would like take oppor,Positive,"['covaxin', 'covidindia', 'stayhomestaysafe', 'wearmasks']","Bengaluru, India"
+67081,1.38445e+18,bharat biotech announc covaxin capac expans capac expans implement across multipl fa,Neutral,"['covaxin', 'Expansion']",
+24259,1.36922e+18,latest covaxin indian made hyderabadbas bharat biotech intern limit declar safe immu,Positive,['Covaxin'],Jaipur
+32685,1.37502e+18,belaru join team sputnikv produc covid19 erad matter time,Positive,"['Belarus', 'SputnikV', 'COVID19']",
+76979,1.39379e+18,telangana second consign sputnikv arriv hyderabad agenc,Neutral,"['Telangana', 'SputnikV', 'Hyderabad']",India
+140180,1.41732e+18,southeast asia region director world health organis 20 juli said india offer 7,Neutral,,
+3682,1.35008e+18,got first round covid19 vaccin today great day covidvaccin pfizerbiontech,Positive,"['CovidVaccine', 'PfizerBioNTech']","Colorado, USA"
+17944,1.3667e+18,healthcar worker baghdad medic citi start receiv covid19 vaccin iraq sinopharm,Neutral,"['Baghdad', 'COVID19', 'Iraq', 'Sinopharm']",
+111702,1.40867e+18,560086 age 18 140d1 48d2 slot covaxin 28062021 pristin hospit covaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+44324,1.37975e+18,great see moderna covid19 vaccin roll 17 million dose order,Positive,"['Moderna', 'Covid19']",Royal Tunbridge Wells
+48290,1.38074e+18,peopl got moderna covidvaccin report side effect pfizer recipi receiv moderna,Neutral,"['Moderna', 'COVIDvaccine']",561-501-8528
+58647,1.38155e+18,mani peopl would know reason covishield said shortag could reaso,Negative,,"Patna, India"
+1276,1.34179e+18,pfizer suppli us addit 100 million dose covid19 vaccin new agreement,Positive,,"Bethesda, MD."
+114714,1.40615e+18,sputnik v avail vaccin gknm hospit 28th jun 2021 covidvaccin sputnikv coimbator,Neutral,"['COVIDVaccination', 'SputnikV', 'Coimbatore']",
+131021,1.41577e+18,niaidnew nih covaxin save us pleas pm modi help us,Positive,['COVAXIN'],"Naval Base Kitsap, WA"
+71466,1.39476e+18,2nda dosi load moderna,Neutral,['Moderna'],Space
+58162,1.38159e+18,medica schedul travel russia week valid whether sputnikv vaccin approv,Positive,"['Russia', 'SputnikV']",Paris / Bruxelles / Moscou
+70756,1.39557e+18,first second dose moderna start today two week im fulli vaccin babi,Neutral,,"Los Angeles, CA"
+137535,1.41614e+18,new space jam came today spacejammovi laker kingjam spacejammovi spacejam2 sputnikv dunkinonsport oneyoungsta,Neutral,"['SpaceJamMovie', 'SpaceJam2', 'SputnikV']",
+91728,1.40229e+18,optionsprovol ocgn bharatbiotech ocgn ocugen covaxin vaccin relat biolog product advisori,Neutral,"['BharatBiotech', 'OCGN', 'Ocugen', 'COVAXIN']","Michigan, USA"
+108137,1.40735e+18,560011 age 18 21d1 77d2 slot covaxin 23062021 apollo jayanagarcovaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+134016,1.41492e+18,excit pregnant women receiv moderna covidvaccin clinic trial cdcgov acog reprodm sartivf,Positive,"['Moderna', 'CovidVaccine']","Orlando, FL"
+29678,1.37144e+18,among eu govern remark chang tack russian vaccin sputnikv eu eureut fraguarascio,Positive,"['SputnikV', 'EU']","Brussels, Belgium"
+137616,1.41591e+18,45 urban bengaluru covidvaccin avail 1607 1130am free slot 0 paid slot covishield dose1,Positive,"['URBAN', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+15819,1.36541e+18,got first round moderna,Neutral,['moderna'],Oklalalahoma
+148254,1.41967e+18,daili usa covid vaccin stat juli 26 2021 568 usa popul receiv least one toxic mrna ja,Neutral,, 
+62383,1.38486e+18,clearli show startup market opportun seem pfizer big pharma becom distributor like,Positive,['Pfizer'],San Francisco
+67856,1.38327e+18,artilarylov bbchindi dont blame 50 care denatur activ agent better zero vaccin ava,Positive,,India
+15226,1.36627e+18,hate want fact wait senior citizen vaccin program began amp got v,Negative,,Jamnagar 
+127935,1.41466e+18,002533 401107 13072021 75 dose2 mbmc wochardt hospit covaxin near rassaz mira road east thanecovaxin,Neutral,"['COVAXIN', 'ThaneCOVAXIN']",
+94957,1.40104e+18,spoke rdif_press chief plan sputnikv russian vaccin india market look huge spe,Positive,['SputnikV'],"Moscow, Russia"
+103883,1.4055e+18,vaccin 2nd dose covaxin uphc samantapuri bb free cost thank bharatbiotech,Positive,['Covaxin'],"Bhubaneshwar, India"
+60698,1.38193e+18,boi take sputnikv vaccin,Neutral,['SputnikV'],
+19409,1.36684e+18,last week moderna announc modifi vaccin meant target worri variant first found south afr,Negative,['Moderna'],
+88143,1.39859e+18,covid 19 vaccin effect vaccin sputnikv sinopharm,Neutral,"['vaccine', 'SputnikV', 'Sinopharm']",
+7788,1.36008e+18,unfound without basi harshvardhan chhattisgarh cm concern covaxin via bt_india,Neutral,"['HarshVardhan', 'Chhattisgarh', 'Covaxin']",India
+31627,1.37218e+18,oxfordastrazeneca benefit astrazeneca covid19 vaccin outweigh risk vaccin continu say,Positive,"['WHO', 'OxfordAstraZeneca', 'WHO']",London
+115799,1.41005e+18,coronaviru vaccin covaxin cross second stage approv final decis taken juli,Positive,,India
+108057,1.40736e+18,560087 age 45 29d1 30d2 slot covaxin 23062021 varthuru uphc covaxinfre bbmp,Neutral,"['COVAXIN', 'BBMP']",
+151397,1.42064e+18,124813 421201 29072021 92 dose1 kdmcp citi care multisp hosp covaxin 101102 mana solitar great,Positive,['COVAXIN'],
+127867,1.41471e+18,035523 400026 14072021 99 dose2 breach candi hospit 1 covaxin 60 bhulabhai desai marg breach candi,Neutral,['COVAXIN'],
+33372,1.37302e+18,here big boy amp astrazenecavaccin feel chuf amp great full govern,Positive,['astrazenecavaccine'],
+138731,1.41739e+18,resid victoria fall zimbabw began receiv china sinopharm vaccin march far vaccinatio,Neutral,"['China', 'Sinopharm']",Beijing
+25809,1.36989e+18,great news come regard covaxin,Positive,['covaxin'],
+78435,1.39639e+18,appoint book sinopharm 3 day astrazeneca 31 day bahrain,Neutral,['Bahrain'],
+11675,1.36384e+18,control control maskup nhai whatsapp sinopharm,Neutral,"['MaskUp', 'nhai', 'WhatsApp', 'Sinopharm']",Harare Zimbabwe
+101466,1.40385e+18,moderna request eua use covid19 vaccin adolesc moderna_tx,Neutral,"['Moderna', 'requests', 'EUA', 'COVID', 'vaccine', 'adolescents']","Sarasota, Florida"
+31391,1.37224e+18,24 hour 2nd moderna far side effect sore inject site vaccin,Negative,"['Moderna', 'vaccine']",
+22865,1.36785e+18,sputnikv world second popular covidvaccin term regulatori approv thank,Positive,"['SputnikV', 'CovidVaccine']","Moscow, Russia "
+135967,1.41713e+18,560001 age 18 293d1 283d2 slot covaxin 20072021 sparsh hospit vasanth nagar1200r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+28009,1.37092e+18,roughli half day sinc last check amp report im take 1st moderna,Neutral,['Moderna'],Miami
+53828,1.37993e+18,astrazeneca covid vaccin know risk via bbcnewsnight,Negative,,Everywhere
+110980,1.40642e+18,physiqu updat 29 1986lb activ zero allergiesmedscondit 6 week recoveri mayocard,Positive,,"Austin, TX"
+66513,1.3848e+18,covaxin effect neutralis multipl variant sarscov2 effect work doubl mutant str,Positive,,India
+136603,1.41705e+18,560078 age 18 14d1 0d2 slot covaxin 21072021 gvg invivo hospital1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+51581,1.38242e+18,upper left arm fingertip size scar smallpox got mine give insid,Positive,,
+90590,1.39995e+18,lil na x old town road cover donald trump via youtub moderna mrnvektor nazi,Neutral,"['Moderna', 'mRN', 'Nazi']",
+128815,1.41386e+18,heart inflamm may come pfizer moderna vaccin newsmedianest pfizer moderna covid19 coronaviru,Neutral,"['NewsMediaNest', 'pfizer', 'moderna', 'covid19', 'coronavirus']",
+83041,1.39878e+18,yeay got second dose moderna today earlier expect thank seconddos moderna covidvaccin covidvaccin,Positive,"['seconddose', 'moderna', 'CovidVaccine', 'COVIDVaccination']","Vancouver, British Columbia"
+27886,1.3704e+18,propos run trial first dose jampj give az dose 3 wk later primeboost similar sputnikv predic,Neutral,"['PrimeBoost', 'SputnikV']","Washington, DC"
+107536,1.40752e+18,560066 age 45 46d1 49d2 slot covaxin 23062021 manip whitefield covaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+11853,1.36363e+18,3031 hour second moderna covidvaccin shot feel slightli sluggish mayb hint,Negative,"['Moderna', 'COVIDVaccine']",Arkansas
+35004,1.3735e+18,melissaamour72 1st shot good till week aftercovidarm 2nd shot slight fatigu sleepi 10 hour,Positive,['CovidArm'],United States
+149970,1.42125e+18,050512 400602 02082021 186 dose2 tmc p highway hospit covaxin devashish appart marathon circl n,Neutral,['COVAXIN'],
+49138,1.38018e+18,vaccin peopl elit pfizer moderna novavax johnsonandjohnson,Neutral,"['Pfizer', 'Moderna', 'NovaVax', 'Johnsonandjohnson']","Rochester, NY "
+150218,1.42114e+18,213939 400026 02082021 41 dose1 breach candi hospit 1 covaxin 60 bhulabhai desai marg breach candi,Neutral,['COVAXIN'],
+150409,1.42107e+18,170434 400602 02082021 190 dose2 tmc p highway hospit covaxin devashish appart marathon circl n,Neutral,['COVAXIN'],
+7186,1.35953e+18,great news round covid vaccin oxfordastrazeneca uk govern,Positive,"['Covid', 'vaccination', 'oxfordastrazeneca', 'UK', 'government', 'WHO']",UK
+101557,1.4037e+18,go get viru refus get vaccin would like say yugo reliabl,Positive,,"New Jersey, USA"
+54502,1.38038e+18,the_hindu covid19vaccin covaxin shouldnt 1st prioriti vaccin given tax payer,Neutral,"['COVID19Vaccine', 'Covaxin']","Chennai, India"
+128124,1.41378e+18,pfizerbiontech 2nd dose,Neutral,['PfizerBiontech'],Kingdom of Saudi Arabia
+115725,1.41007e+18,ocgn covax covaxin ocgn highest make histori proven data amp safeti deliv,Positive,"['covax', 'covaxin', 'OCGN']","Toronto, Ontario"
+8290,1.36086e+18,best gift valentinesday2021 gift valentinesdaygift covid19 coronavaccin,Positive,"['valentinesday2021', 'valentinesdaygift', 'COVID19', 'CoronaVaccine']",New Delhi
+119751,1.40995e+18,2nd dose hour thank nshealth healthn hard work novascotia covidvaccin moderna,Positive,"['NovaScotia', 'COVIDVaccination', 'Moderna']",Toronto 
+117898,1.41046e+18,sinopharm amp aztrazeneca one better,Positive,"['sinopharm', 'aztrazeneca']",
+81961,1.39784e+18,chines vaccin manufactur sinopharm say 2 covid19 vaccin 70 efficaci base phase thre,Neutral,"['vaccine', 'Sinopharm', 'COVID19']",
+150006,1.42123e+18,035105 122018 03082021 53 dose2 park hospit 1 covaxin sector 47 gurgaoncovaxin,Neutral,"['COVAXIN', 'GurgaonCOVAXIN']",
+129616,1.41623e+18,560092 age 18 135d1 108d2 slot covaxin 17072021 rainbow children hebbal c11350r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+105072,1.40342e+18,bird eye view last episod dive deep case studi happen prime minist,Neutral,,Europe
+121478,1.40842e+18,jokowi kemenkesri drtedro kiyai_marufamin mohmahfudmd muhadjir_ef kemendagri fadjroel kemlu_ri,Neutral,,
+88907,1.39692e+18,aparanjap good news come sputnikv manufactur rdif russia amp panacea biotec launch sputnikv vaccin,Positive,"['SputnikV', 'SputnikV']","Dilli , UK, India "
+23347,1.3685e+18,dear minist gulya could also provid us deliveri schedul sputnikv sinopharm well,Positive,"['SputnikV', 'Sinopharm']",Brussels
+54379,1.38046e+18,put polit peopl incindia govt led bhupeshbaghel refus accept covaxin vaccin amp n,Positive,['Covaxin'],
+129571,1.41623e+18,560076 age 18 147d1 136d2 slot covaxin 20072021 rainbow hospit bg road c11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+3068,1.34839e+18,lebanes govern keep postpos promis sign pfizerbiontech vaccin agreement peopl,Positive,"['PfizerBioNTech', 'vaccine']",
+46947,1.37837e+18,vaccin better vaccin vaccin equal effect prevent sever covid19 illn,Positive,['Covid19'],Karachi - Toronto
+40014,1.37615e+18,danger move allow china influenc uae china sinopharm unit arab emir star,Positive,"['UAE', 'China', 'Sinopharm']",Tokyo - London
+40718,1.37628e+18,dê like 2021 top 8 vacina brazil sfe compani novavax inc moderna biontech se,Positive,,"São Paulo, Brasil"
+51788,1.38235e+18,moderna covidvaccin shot 2 updat 16 hour later im nauseou unless get lot wors far,Negative,"['Moderna', 'CovidVaccine']","Oregon, USA"
+35892,1.37414e+18,azn blood clot vaccin go real deal ocgn wait get bump astrazeneca covaxin,Neutral,"['AstraZeneca', 'Covaxin']",
+48362,1.38067e+18,avestige1 sanesophisticat bleutsuni aprylsmitht gheetar gomeschantel bandieran robertvosfrer,Neutral,,"Iowa, USA"
+30715,1.37173e+18,oxford vaccin suspens eu countri lot countri around world urgent need vacci,Neutral,,Suffolk
+52195,1.38212e+18,man apart complex offer give covid vaccin back car,Neutral,,
+33011,1.37314e+18,nmra approv emerg use sinopharm vaccin lka srilanka chinesevaccin covid19 covid_19,Positive,"['lka', 'SriLanka', 'Chinesevaccine', 'Covid19', 'Covid_19']",Sri Lanka
+131298,1.41565e+18,180330 400602 17072021 143 dose1 highway hospit tmc thane covaxin devashish appart marathon circ,Positive,['COVAXIN'],
+129169,1.41335e+18,drleanawen anyth moderna chose cuz gd irb,Neutral,['Moderna'],"Naperville, IL"
+147898,1.42028e+18,u look virtual assist expert contact dataentri copypast type,Neutral,"['dataentry', 'copypaste', 'typing']",
+99434,1.40322e+18,560076 age 45 145d1 84d2 slot covaxin 11062021 apollo hospit 11250r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+64900,1.38268e+18,lucy_worsley 1st jab worri 2nd one knock 36 hr took 2wk,Negative,,
+142254,1.41863e+18,560001 age 18 23d1 20d2 slot covaxin 24072021 forti block 21200r bbmp,Negative,"['COVAXIN', 'BBMP']",
+52930,1.38186e+18,daili news brief uk moderna rollout europ death toll top 1m report releas fatal crash moderna,Negative,['moderna'],"London, Manchester, Leeds & Birmingham"
+89942,1.39975e+18,world health organ approv covid19 vaccin made drugmak sinovac biotech emerg use l,Positive,,"Colombo, Sri Lanka"
+3203,1.34865e+18,cubanosconbiden 75 year old asthmat mother got first covid vaccin shot couldnt happier vaccin pfizerbiontech,Negative,"['vaccine', 'PfizerBioNTech']",NJ
+141748,1.41877e+18,560078 age 18 20d1 19d2 slot covaxin 24072021 miracl health jp nagar1200r bbmp,Positive,"['COVAXIN', 'BBMP']",
+121533,1.40834e+18,covid19 usfda add warn rare heart inflamm pfizer moderna vaccin pfizer moderna,Negative,"['pfizer', 'moderna']","New Delhi, Delhi"
+34929,1.37369e+18,got guvid vaccin moderna vaccin bless,Positive,"['Moderna', 'vaccine', 'blessed']",London
+148312,1.41959e+18,second consign moderna covid19 vaccin batch chinesemad cansino vaccin arriv,Neutral,"['Moderna', 'COVID19', 'CanSino']",Pakistan
+20423,1.36716e+18,phase 3 clinic trial covaxin show 81 efficaci india ramp covidvaccin drive mou franc,Neutral,"['COVAXIN', 'COVIDVaccination']","New Delhi, India"
+97228,1.40422e+18,560096 age 45 0d1 45d2 slot covaxin 14062021 shankar nagar uphcfre bbmp,Neutral,"['COVAXIN', 'BBMP']",
+29245,1.37159e+18,higher risk blood clot oxfordastrazeneca vaccin takethevaccin,Negative,"['OxfordAstraZeneca', 'TakeTheVaccine']",England
+136048,1.41712e+18,560016 age 18 46d1 48d2 slot covaxin 20072021 koshi hospit p31410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+41875,1.37696e+18,yay yay yay moderna 1 check,Positive,['Moderna'],312➡️404➡️513➡️412
+100861,1.40383e+18,hello want ask someon suffer second dose sinopharmsinopharm,Negative,['Sinopharm'],🇯🇴
+71490,1.39474e+18,attorney say employ cant requir covid19 vaccin eua pfizer moderna,Neutral,"['Pfizer', 'Moderna']",Alabama transplant
+58703,1.38194e+18,sign vsafe never report side effect took today even realiz,Neutral,['vsafe'],Philadelphia 
+131185,1.41571e+18,220112 122001 17072021 165 dose1 cloudnin sec 14 covaxin plot 94 4 mg road sec 14 gurgaoncovaxin,Negative,"['COVAXIN', 'GurgaonCOVAXIN']",
+142371,1.41861e+18,221011 400020 26072021 288 dose2 bombay hospit pvt mumbai covaxin 12 vitthalda thackersey marg ne,Neutral,['COVAXIN'],
+31669,1.3724e+18,first dose covaxin saishre hospit aundh problem fever headach bodi ach weak etc excel,Negative,['COVAXIN'],"Pune, India"
+31676,1.37238e+18,defi naysay formid competitor bharatbiotech covaxin emerg frontrunn covid,Neutral,['COVAXIN'],india
+2490,1.3468e+18,gift better pass first donkey see threemagi vaccin pfizerbiontech moderna,Positive,"['ThreeMagi', 'vaccine', 'PfizerBioNTech', 'Moderna']","Hamburg, Germany"
+13465,1.366e+18,director public health selvavinayagam said guidelin accord polici decis th,Neutral,,India
+99541,1.40318e+18,560057 age 45 0d1 37d2 slot covaxin 11062021 nel covaxinfre bbmp,Neutral,"['COVAXIN', 'BBMP']",
+26267,1.37252e+18,malaysia start inocul china sinovac covid19 vaccin thursday malaysia scienc technolog,Neutral,"['Malaysia', 'Sinovac', 'COVID19']","Beijing, China"
+133933,1.41499e+18,period show morn took moderna shot month ago didnt get bad cramp good far moderna,Positive,['Moderna'],"Eastvale, CA"
+107096,1.40759e+18,560068 age 45 77d1 79d2 slot covaxin 23062021 roopena agrahara uphc c1free bbmp,Neutral,"['COVAXIN', 'BBMP']",
+92885,1.40187e+18,keshab_mahanta himantabiswa covaxin 2nd dose paam ne sir,Neutral,['Covaxin'],Dibrugarh & Bengaluru 😀
+145533,1.42026e+18,113423 411014 28072021 84 dose2 pmc p apollo clinic kharadi covaxin floor cool space oppo relianc mar,Positive,['COVAXIN'],
+38433,1.37498e+18,done covaxin vaccin,Neutral,"['Covaxin', 'Vaccinated']","19.0760° N, 72.8777° E"
+94786,1.40258e+18,got second dose covaxin today delhigovern school studi year ago nostalg visit sch,Neutral,"['Covaxin', 'delhigovernment']",New Delhi
+108011,1.40736e+18,560011 age 18 73d1 2d2 slot covaxin 24062021 apollo jayanagarcovaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+30658,1.37177e+18,vaccin safeti expert meet today review oxfordastrazeneca jab sever euro,Positive,"['Vaccine', 'safety', 'experts', 'OxfordAstraZeneca']","Riverside, California."
+135383,1.41723e+18,560066 age 18 295d1 179d2 slot covaxin 21072021 rxdx white field s1 p31410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+107179,1.40757e+18,world first vaccin name print next word scandal covaxin bharatbiotech,Negative,['Covaxin'],Pochinki & Painan 
+87554,1.39751e+18,got first dose covaxin fortis_hospit mohali sasnagar book second dose sinc past 3 da,Neutral,"['covaxin', 'Mohali', 'sasnagar']","New Delhi, India"
+3949,1.35147e+18,emir group launch covid19 vaccin programm covid19vaccinationprogramm dubai emiratesgroup,Neutral,"['COVID19VaccinationProgramme', 'Dubai', 'EmiratesGroup']",India
+44724,1.37949e+18,2nd vaccin moderna yeah,Positive,"['vaccine', 'Moderna']",south Detroit
+20328,1.36725e+18,covaxin 81 effect,Positive,['Covaxin'],
+123687,1.41026e+18,india offer reciproc exempt eu digit covid certif inclus covishield covaxin read,Neutral,,"Jaipur, India"
+88432,1.39792e+18,cbcalert embarrass ontario report 1135 case covid19 316 new case toronto canada politic,Negative,['COVID19'],"Toronto, Canada  and Worldwide"
+111916,1.40862e+18,560066 age 18 69d1 35d2 slot covaxin 28062021 vydehi hospit s2 p31410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+25036,1.36936e+18,vaccin 1st dose moderna final vaccin educ state,Neutral,['Moderna'],United States
+44096,1.37837e+18,done 1 round sinovac,Neutral,['sinovac'],"Manila City, National Capital "
+144745,1.41858e+18,moderna previous announc posit result phase 23 teencov studi involv 3732 adolesc sh,Positive,,"Bennettsville, SC"
+20985,1.36717e+18,sputnikvaccin live stake need sputnikv leben stehen auf dem spiel wir brauchen sputnik unit,Neutral,"['SputnikV', 'Sputnik']",
+72212,1.39393e+18,ahoy weigh anchoril sail moderna nurs kind thank herboost plan fear fever,Positive,"['Moderna', 'nurse']","Bellancourt, France"
+149702,1.42136e+18,120156 411048 04082021 65 dose2 pmc p apollo clinic kondhwa covaxin amba vatica slot b1 survey 1,Negative,['COVAXIN'],
+150789,1.42094e+18,wplglocal10 stori best covid19 vaccin avail covaxin sit,Positive,['covaxin'],
+34346,1.37326e+18,sooo what best way eas intoler arm pain covid vaccin 8am right covidshot,Positive,['covidshot'],"Manor, TX"
+147060,1.42172e+18,reallyamerican1 peopl read manufactur possibl side effect pfizer astrazeneca moderna,Neutral,"['pfizer', 'AstraZeneca', 'Moderna']",40 Arces & 1 Mule
+32720,1.37282e+18,russia sputnik v vaccin approv use philippin russianvaccin sputnikv baaghitv moscow phillipin,Positive,"['RussianVaccine', 'SputnikV', 'BaaghiTV', 'moscow', 'Phillipines']",Pakistan
+100435,1.40229e+18,mohfw_india cap charg administr covishield covaxin sputnikv privat hospit base,Negative,"['Covishield', 'Covaxin', 'SputnikV']",India
+67212,1.38421e+18,indian covid vaccin covaxin grant eua philippin bharatbiotech shambhukumaran fdaphilippin,Positive,"['Covid', 'vaccine', 'Covaxin', 'EUA', 'Philippines']",Delhi
+112684,1.4084e+18,spend 1 cent dismiss brazilian prez bolsonaro irregular covaxin deal jairbolsonaro covaxin,Neutral,"['JairBolsonaro', 'Covaxin']",New Delhi
+106519,1.40768e+18,560077 age 18 56d1 16d2 slot covaxin 24062021 aster manyata clinic c11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+137365,1.41699e+18,45 urban bengaluru covidvaccin avail 1907 1030am free slot 0 paid slot covishield dose1,Positive,"['URBAN', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+100882,1.40372e+18,got vaccin expocenterlahor coronaupd coronavaccin sinopharm,Neutral,"['ExpocenterLahore', 'CoronaUpdate', 'CoronaVaccine', 'Sinopharm']","لاہور, پاکستان"
+66364,1.38481e+18,watch rrr ramaraju bheem review harishbhai youtub channel digitalmovies07 open,Neutral,,Nagpur Maharastra
+43332,1.37753e+18,pl get vaccin covishield covaxin,Positive,"['vaccinated', 'Covishield', 'Covaxin']",In thin air
+117515,1.40957e+18,tri india well covaxin develop prais politician,Positive,"['India', 'covaxin']","दिल्ली, भारत"
+101409,1.40403e+18,california woman got moderna vaccin shot die covid19 napa counti public health offic dr ka,Neutral,"['Moderna', 'COVID19']",
+83010,1.3989e+18,flex 941 chanc get covid moderna,Positive,['moderna'],heaven
+119741,1.40996e+18,book vaccin look like im gonna moderna gang,Positive,['Moderna'],Denmark
+11285,1.36335e+18,china aid covid19 vaccin arriv belaru central eastern europ vaccin develop,Neutral,"['China', 'COVID19', 'Belarus', 'vaccine']","Beijing, China "
+336,1.33895e+18,talk human live let repeat mistak past dengvaxia jeopard mani live,Positive,['Dengvaxia'],Philippines 🇵🇭
+119050,1.41062e+18,sinc sante_qc doesnt updat stat holiday dont actual know suppli situat yesterday w,Positive,,Montreal
+90482,1.40008e+18,jhasanjay iatulb israel see probabl link pfizer mrna vaccin myocard case mrna pfizer,Neutral,"['mRNA', 'Pfizer']",Right behind you
+150923,1.42088e+18,040935 401107 30072021 18 dose2 mbmc bhaktivedanta healthcar covaxin b 1 st floor garden plaza near r,Neutral,['COVAXIN'],
+149986,1.42124e+18,042754 411007 02082021 197 dose2 pmc p apollo clinic aundh covaxin aundh pune punecovaxin,Neutral,"['COVAXIN', 'PuneCOVAXIN']",
+142591,1.41857e+18,191638 400607 24072021 64 dose2 isha netralaya hospit thane covaxin dosti imperia shop 2 manpada,Negative,['COVAXIN'],
+60466,1.38203e+18,french lawyer get sputnikv shot moscow cite lack trust home vaccin follow us telegram,Positive,['SputnikV'],
+126263,1.41311e+18,vaxzevria oxfordastra zeneca vaccin safe astrazeneca astrazenecavaccin,Positive,"['AstraZeneca', 'astrazenecavaccine']",
+44906,1.37927e+18,mrsa_marshal must part moderna,Neutral,['moderna'],United States
+17868,1.36604e+18,czech pm babi chang mind use russia sputnikv vaccin littl encourag z,Positive,"['Czech', 'Russia', 'SputnikV']","Prague, Czech Republic"
+4464,1.35366e+18,andrewbowie_mp borisjohnson 10downingstreet conserv inevit uturn occur regard,Neutral,,
+15054,1.36494e+18,43000 new dose moderna vaccin covid19 arriv yukon nwt nunavut,Neutral,"['Moderna', 'vaccine', 'COVID19', 'Yukon', 'NWT', 'Nunavut']","Winnipeg, Manitoba, Canada"
+113109,1.40831e+18,120106 122003 29062021 222 dose1 cloudnin hospit covaxin plot a2 msj hous vika marg besid,Negative,['COVAXIN'],
+148091,1.41993e+18,safeway northgat 399 36 st ne calgari dropin moderna vaccin ab_vax vaxhunterscan,Neutral,"['dropin', 'Moderna', 'vaccine']",Canada
+7032,1.35962e+18,feel final get moderna booster shot moderna vaccin covidvaccin,Positive,"['moderna', 'vaccine', 'COVIDVaccine']",The Moon🚀
+116426,1.40986e+18,560086 age 18 92d1 12d2 slot covaxin 30062021 forti intern hospital1200r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+116478,1.40983e+18,ani effici report covaxin approv happen peopl fulli vaccin covaxin,Positive,"['COVAXIN', 'COVAXIN']","Thane, India"
+151299,1.42069e+18,pincod 560078 covaxin dose 1 50 slot age 18 44 date 30 jul 2021 fee 1410 aster clinic covaxin,Neutral,,"Bengaluru, India"
+137553,1.41605e+18,everyon complet stage well closer leav pandem behind go get vaccin,Positive,,Mumbai
+75589,1.39392e+18,ramp manufactur covaxin bharat biotech transfer technolog two ahmedabadbas compani,Neutral,['Covaxin'],India
+66646,1.38478e+18,covaxin neutralis corona mutant icmr studi show covidvaccin effect multipl variant,Positive,"['Covaxin', 'CovidVaccine']",New Delhi
+58609,1.38155e+18,india get 3rd vaccin russian sputnikv vaccin approv coronavirusindia vaccinationdr,Positive,"['India', 'vaccine', 'SputnikV', 'vaccine', 'CoronavirusIndia', 'VaccinationDrive']","Hyderabad, India"
+149604,1.4214e+18,144545 400072 03082021 62 dose2 axon hospit covaxin pranik chamber build 5 th floor wing sakiv,Neutral,['COVAXIN'],
+100631,1.40172e+18,covidupd 173 lakh peopl recov last 24 hour 2444 death report covid19,Neutral,"['Covidupdate', 'COVID19']",
+120514,1.40964e+18,2nd dose done dust moderna covidvaccin,Neutral,"['Moderna', 'CovidVaccine']",Ireland
+58226,1.38158e+18,indian take sputnikv sputnik,Neutral,"['SputnikV', 'Sputnik']",
+77744,1.39312e+18,russia sputnik v may avail indian market next week dr reddi launch sputnik v india,Neutral,,Pune
+66211,1.38483e+18,sumisukanya xpresskerala xpresshyderabad donitajos bharatbiotech amp icmr announc result phase 3 eff,Neutral,"['BharatBiotech', 'ICMR']",Chennai
+33226,1.37296e+18,clinic trial pfizerbiontech moderna covid19 vaccin show similar demograph across boar,Neutral,"['Pfizer', 'Moderna', 'COVID19']","Chicago, Illinois"
+106536,1.40768e+18,560066 age 18 163d1 58d2 slot covaxin 24062021 vydehi hospit s2 p31410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+85379,1.39928e+18,covid vaccin updat primari health centr thanjavur vaccin 18these camp vaccin 45 amp 18,Neutral,,
+11594,1.36316e+18,russia approv third covid19 vaccin domest use label covivac produc chumakov centr r,Positive,"['Russia', 'CoviVac']","Jodhpur / Delhi NCR, India"
+145811,1.41875e+18,1844 bbmp bengaluru covidvaccin avail 2407 0700am free slot 0 paid slot covishield dose1,Positive,"['BBMP', 'Bengaluru', 'CovidVaccine', 'COVISHIELD']","Bengaluru, India"
+139761,1.41806e+18,day mckellinstitut research find use 4000 approv pharmaci vaccin get us 80,Positive,['pharmacies'],
+39151,1.37557e+18,covid19 vaccin moderna readi first jab second dose april 23 alicia trevino lopez senior onestop cent,Positive,"['COVID19', 'vaccine', 'Moderna']",GPS
+120263,1.40983e+18,truli excit moderna vaccin option india huge step toward bring 90 effect vaccin,Positive,['Moderna'],India
+46481,1.37814e+18,3 month mandatori condom use impos cowaxin phaseiii trial yet word caution modi,Negative,['Cowaxin'],India
+66011,1.38485e+18,icmrdelhi approv covaxin fight mutat covid19 viru urg everyon get vaccin,Positive,"['COVAXIN', 'Covid19']",
+112676,1.4084e+18,560078 age 18 4d1 24d2 slot covaxin 25062021 aster clinic covaxin1410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+49530,1.3799e+18,got second shot today moderna jolenevaccin,Neutral,"['moderna', 'JoleneVaccine']","Atlanta, GA"
+7894,1.36011e+18,got second shot sputnik v wait hallucin antibodi sputnikv,Neutral,['SputnikV'],"Smolensk, Russia"
+140646,1.41643e+18,pfizer moderna_tx moderna covid,Neutral,"['Moderna', 'COVID']",
+81941,1.39788e+18,vaccin china sinopharm success contain covid19 accord studi publish prestigi u,Positive,"['Sinopharm', 'Covid19']",India
+141830,1.41875e+18,560056 age 18 30d1 29d2 slot covaxin 29072021 vijaya hospit c11410r bbmp,Neutral,"['COVAXIN', 'BBMP']",
+120959,1.40917e+18,followup moderna vaccin shot 9 day still cant shake nausea first four day right shoulder,Positive,"['Moderna', 'Vaccine']","Wheatland, PA"
+10040,1.36224e+18,got second moderna vaccin today thank capitalhealthnj hopewel back januari one 2 pe,Positive,['Moderna'],
+80274,1.39709e+18,bharat biotech betray us covaxin bharatbiotech narendramodi internationaltraveldeb,Negative,"['Covaxin', 'internationaltraveldebate']","Surat, India"
+84103,1.3973e+18,therapi get second dose moderna today moderna mampms2021,Neutral,"['Moderna', 'm']","San Diego, CA"
+17455,1.36632e+18,leader one know way goe way show way modi sahab taken covaxin jab bharat bio,Neutral,,
+88956,1.39684e+18,russian develop announc fullscal product sputnikv summer sputnikv covidvaccin,Neutral,"['SputnikV', 'CovidVaccine']",New Delhi
+9842,1.36216e+18,south korea accus north korea attempt steal pfizerbiontech coronaviru vaccin inform pfizer,Negative,['Pfizer'],online
+20553,1.36713e+18,phase 3 result covaxin announc bharatbiotech demonstr interim clinic efficaci 81,Neutral,['COVAXIN'],
+67779,1.38332e+18,doubl thought vaccin read post share nidhi_nagori kumbhmela2021 vaccineforal,Positive,"['KumbhMela2021', 'VaccineForAll']",India
+141425,1.4188e+18,560011 age 18 100d1 50d2 slot covaxin 27072021 unit hospit jayanagar1410r bbmp,Positive,"['COVAXIN', 'BBMP']",
+101118,1.40564e+18,630ched pleas tell jlynny correct misinform spread moderna amp pfizer fda app,Neutral,"['misinformation', 'Moderna', 'pfizer']",
+48946,1.38028e+18,got first headi dose moderna vaccin vaccin,Neutral,"['moderna', 'Vaccinate']","Longmont, CO"
+123270,1.41044e+18,question tri defam covaxin say work variant concern ye ho na hi tha,Negative,['Covaxin'],Mars
+69087,1.38297e+18,minist kiuru finland start negoti obtain sputnikv vaccin finnish expert consid russian vaccin,Neutral,['SputnikV'],1996 BrExodus 2020

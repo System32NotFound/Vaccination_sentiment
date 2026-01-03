@@ -1,0 +1,801 @@
+,id,clean_text,category,hashtags,user_location
+240,1.3381e+18,interest watch cnn newday live coverag load pfizerbiontech vaccin pfizer plant,Positive,['PfizerBioNTech'],"Kuala Lumpur, Malaysia"
+274,1.33795e+18,your wrong malaysia alreadi preorder pfizerbiontech covid19vaccin expect 2021 plu part,Negative,"['PfizerBioNTech', 'COVID19Vaccine']","Kuala Lumpur, Malaysia"
+318,1.33903e+18,supplier fosun pharma make initi payment 125 mil yearend 50 million dose fmtnew,Neutral,['FMTNews'],Malaysia
+429,1.33878e+18,pfizerbiontech covid19vaccin vial contain 5 dose caught glimps one vial label,Neutral,"['PfizerBioNTech', 'COVID19Vaccine']","Kuala Lumpur, Malaysia"
+446,1.3387e+18,nstworld sandralindsay critic care nurs long island jewish medic center receiv,Positive,"['NSTworld', 'SandraLindsay']",Malaysia
+488,1.33937e+18,nstworld health worker alaska suffer seriou allerg reaction get pfizerbiontech covid19,Negative,"['NSTworld', 'Alaska', 'allergic', 'PfizerBioNTech', 'Covid19']",Malaysia
+509,1.33934e+18,determin still safe effect storag temperatur dip 80c fmtnew,Positive,['FMTNews'],Malaysia
+652,1.33976e+18,nstnation need hit panic button scatter report claim advers reaction covid19,Negative,"['NSTnation', 'Covid19']",Malaysia
+745,1.3395e+18,us set 24hour record 3700 covid death 250000 new case covid19,Neutral,['COVID19'],Malaysia
+782,1.33942e+18,bad tantrump administr accept pfizerbiontech extra covid19vaccin offer offer,Negative,"['TantrumP', 'PfizerBioNTech', 'COVID19Vaccine']","Kuala Lumpur, Malaysia"
+978,1.34105e+18,nstworld delight announc ema scientif committe met today recommend condit,Positive,"['NSTworld', 'EMA']",Malaysia
+982,1.34105e+18,nstworld singapor receiv asia first deliveri pfizerbiontech coronaviru vaccin monday,Neutral,"['NSTworld', 'Singapore', 'Asia', 'PfizerBioNTech', 'coronavirus', 'vaccine']",Malaysia
+986,1.34104e+18,lead medial expert said exist vaccin covid19 effect fight infect fr,Positive,,India/Malaysia
+994,1.34099e+18,nstnation nation pharmaceut regulatori agenc npra receiv applic regist,Neutral,"['NSTnation', 'NPRA']",Malaysia
+1287,1.34176e+18,excel read pfizerbiontech covidvaccin,Positive,"['PfizerBioNTech', 'CovidVaccination']","Kuala Lumpur, Malaysia"
+1310,1.34171e+18,nstnation govern would negoti pfizer increas vaccin suppli 128 million dose 2,Positive,"['NSTnation', 'Pfizer', 'vaccine']",Malaysia
+1312,1.3417e+18,nstnation term want announc must respect deal khairykj,Positive,['NSTnation'],Malaysia
+1314,1.3417e+18,nstnation khairykj said rm3 billion alloc approv govern purchas vaccin,Positive,"['NSTnation', 'vaccines']",Malaysia
+1386,1.34145e+18,mutat coronaviru strain known vui20201201 lineag b117 sent pharma compani back la,Negative,,India/Malaysia
+1458,1.34129e+18,nstnation scienc technolog innov minist seri tweet said would hold press confer,Positive,['NSTnation'],Malaysia
+1473,1.34123e+18,govrondesanti get vaccin everi last citizen florida get one vaccin pfizerbiontech,Neutral,"['Florida', 'vaccine', 'PfizerBioNTech']",Malaysia
+1493,1.34119e+18,noor hisham say take 90120 day malaysia vet pfizer vaccin peopl die malaysia slow ass,Negative,,Malaysia
+1646,1.34305e+18,nstnation nondisclosur agreement contract thu breach confidenti amount breach,Positive,['NSTnation'],Malaysia
+1650,1.34301e+18,nstworld 101yearold woman elderli care home becam first person germani inocul,Positive,"['NSTworld', 'Germany']",Malaysia
+1659,1.34416e+18,peopl age 70 get vaccin start februari mnownew covid19 singapor vaccin,Neutral,"['mnownews', 'covid19', 'singapore', 'vaccine']","Kuala Lumpur, Malaysia"
+1700,1.34346e+18,nstbusi pharmaniaga bhd readi effici distribut covid19 vaccin expect readi,Positive,"['NSTbusiness', 'Pharmaniaga', 'COVID19', 'vaccines']",Malaysia
+1885,1.34416e+18,singapor amongst first asian countri begin inocul covid19 today 46yearold nurs,Neutral,"['Singapore', 'Asian', 'Covid19']",Malaysia & Indonesia
+2036,1.34516e+18,us food drug administr say could make harder continu collect data effect,Neutral,,Malaysia
+2098,1.34487e+18,nstworld britain said thursday vaccin almost 950000 peopl surg coronaviru case,Neutral,"['NSTworld', 'Britain', 'coronavirus']",Malaysia
+2115,1.34484e+18,nstworld world health organis thursday grant emerg valid pfizerbiontech vaccin p,Negative,"['NSTworld', 'PfizerBioNTech', 'vaccine']",Malaysia
+2127,1.34478e+18,open way regul worldwid quickli approv import distribut fmtnew vaccin,Neutral,"['FMTNews', 'WHO', 'Vaccine']",Malaysia
+2343,1.34646e+18,nstworld german firm biontech warn tuesday data back safeti efficaci delay,Negative,"['NSTworld', 'BioNTech']",Malaysia
+2347,1.34645e+18,nstnation urban area like receiv pfizerbiontech vaccin meanwhil rural area,Neutral,"['NSTnation', 'PfizerBioNTech', 'vaccine']",Malaysia
+2357,1.3464e+18,nstnation malaysia covid19 vaccin purchas contract price reveal detail parliam,Neutral,"['NSTnation', 'Covid19', 'vaccine']",Malaysia
+2359,1.3464e+18,nstnation urban area like receiv pfizerbiontech vaccin meanwhil rural area,Neutral,"['NSTnation', 'PfizerBioNTech', 'vaccine']",Malaysia
+2369,1.34638e+18,nstnation public account committe satisfi clarif given govern repres,Positive,['NSTnation'],Malaysia
+2568,1.34704e+18,nstworld roughli one hundr thousand peopl receiv pfizerbiontech covid19 vaccin seve,Neutral,"['NSTworld', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+2693,1.34746e+18,nstnation khairykj said public must suffici brief covid19 vaccin immunis pro,Neutral,"['NSTnation', 'Covid19', 'vaccine']",Malaysia
+3250,1.34916e+18,someon point find latest data pfizerbiontech vaccin info scarc im,Neutral,['PfizerBioNTech'],"Kuala Lumpur, Malaysia"
+3327,1.34962e+18,mark histor shift direct countri fight covid19 mashablesea thephilippin,Negative,"['MashableSEA', 'ThePhilippines']",Malaysia
+3330,1.3496e+18,approv come countri hope inocul twothird popul year fmtnew,Positive,['FMTNews'],Malaysia
+3470,1.34992e+18,nstnation registr covid19 vaccin malaysian open soon health minist datuk seri dr,Neutral,"['NSTnation', 'Covid19', 'vaccination']",Malaysia
+3474,1.34991e+18,your rel healthi frontlin 60 youll wait mashablesea malaysia vaccin,Positive,"['MashableSEA', 'Malaysia', 'vaccine']",Malaysia
+3735,1.35066e+18,nstnation malaysian singapor begin receiv covid19 vaccin pfizerbiontech,Neutral,"['NSTnation', 'Malaysians', 'Singapore', 'Covid19', 'vaccine', 'PfizerBioNTech']",Malaysia
+3851,1.35117e+18,nstworld like new drug vaccin authoris protect covid19 come sa,Positive,"['NSTworld', 'vaccines', 'Covid19']",Malaysia
+4223,1.3524e+18,plan set start distribut vaccin poor middleincom nation next month fmtnew,Negative,['FMTNews'],Malaysia
+4437,1.35294e+18,pfizerbiontech shot like foil mutant new studi show covid19 pfizerbiontech vaccin tmrworld,Neutral,"['COVID19', 'PfizerBioNTech', 'vaccine', 'TMRWorld']",Malaysia
+4511,1.35334e+18,yeah pfizerbiontech keep product covid19vaccin star onlin agre buy,Positive,"['PfizerBioNTech', 'COVID19Vaccine']","Kuala Lumpur, Malaysia"
+4710,1.35471e+18,nstworld pfizer biontech believ flexibl biontech proprietari mrna vaccin platform well,Positive,['NSTworld'],Malaysia
+4821,1.35509e+18,pfizer vaccin link postjab death eu regul covid19 pfizerbiontech vaccin postvaccin,Neutral,"['COVID19', 'PfizerBioNTech', 'vaccine', 'postVaccination']",Malaysia
+5009,1.35617e+18,nstnation dr noor hisham said particip covid19 emerg manag technic committe,Negative,['NSTnation'],Malaysia
+5023,1.35594e+18,nstopinion sue lee grew kualalumpur live houston texa got first dose,Neutral,"['NSTopinion', 'KualaLumpur', 'Houston', 'Texas']",Malaysia
+5126,1.35725e+18,nstnation hope vaccin effect hope situat back normal,Positive,"['NSTnation', 'vaccine']",Malaysia
+5127,1.35724e+18,nstnation govern success procur covid19 first batch schedul arriv,Positive,"['NSTnation', 'Covid19']",Malaysia
+5244,1.35798e+18,keep mind pfizerbiontech covid19 vaccin 95 effect prevent covid19 viru malay,Positive,['PfizerBioNtech'],"Pulau Pinang, Malaysia"
+5457,1.35864e+18,nstregion accord phnom penh post prime minist hun sen describ donat import new step,Positive,['NSTregion'],Malaysia
+5636,1.35867e+18,putin oncescorn vaccin favorit pandem fight russia covid19 vaccin sputnikv,Positive,"['Russia', 'COVID19', 'vaccine', 'SputnikV']",Malaysia
+6171,1.35897e+18,home thousand commun forefront recent social mediadriven retail trade frenzi,Negative,,Malaysia
+6172,1.35897e+18,howev detail avail mani dose first shipment contain would ship,Negative,,Malaysia
+6351,1.35933e+18,author expect covid19 vaccin arriv countri endmarch fmtnew covid19 pfizerbiontech,Neutral,"['FMTNews', 'Covid19', 'PfizerBiontech']",Malaysia
+6493,1.35931e+18,drugmak say deliveri shot begin mid2021 fmtnew covid19 vaccin moderna,Neutral,"['FMTNews', 'Covid19', 'Vaccine', 'Moderna']",Malaysia
+6841,1.35911e+18,iran start covid19 vaccin campaign iran covid19 vaccin sputnikv tmrworld,Neutral,"['Iran', 'COVID19', 'vaccination', 'SputnikV', 'TMRWorld']",Malaysia
+7400,1.36008e+18,khairi jamaluddin minist charg nation covid19 immunis programm say vaccin,Neutral,,Malaysia
+8897,1.36151e+18,nstnation prime minist muhyiddinyassin today announc pfizerbiontech covid19 vaccin expect,Neutral,"['NSTnation', 'MuhyiddinYassin', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+8899,1.36149e+18,nstnation prime minist muhyiddinyassin today announc pfizerbiontech covid19 vaccin expect,Neutral,"['NSTnation', 'MuhyiddinYassin', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+9244,1.3616e+18,malaysia covid19 immun program pfizerbiontech astrazeneca sinovac cansinobio sputnikv,Neutral,"['Malaysia', 'Covid19', 'PfizerBioNTech', 'AstraZeneca', 'Sinovac', 'CanSinoBIO', 'SputnikV']","Kuala Lumpur, Malaysia"
+9940,1.36232e+18,ive even seen closest peopl around feel sceptic sinovac origin frm china particula,Negative,['Sinovac'],Malaysia
+10305,1.36275e+18,nstnation airbu a330300 nation carrier malaysia airlin fli 312390 dose,Neutral,"['NSTnation', 'Airbus']",Malaysia
+10416,1.3627e+18,howev regist nation pharmaceut regulatori agenc still pend approv,Positive,,Malaysia
+10831,1.36305e+18,nstnation tenaga_nasion berhad tnb made preliminari prepar ensur electr suppli vaccin,Positive,"['NSTnation', 'TNB']",Malaysia
+11235,1.36348e+18,ason alway commit connect peopl improv live expertis logist transportat,Positive,,Malaysia
+11236,1.36347e+18,proud opportun make differ connect peopl improv live deliv,Positive,,Malaysia
+11237,1.36347e+18,huge shoutout hero involv moment event let vaccin begin malaysia fir,Positive,,Malaysia
+11246,1.36342e+18,convoy vehicl transport first batch pfizerbiontech vaccin tightli control escort,Neutral,"['PfizerBioNTech', 'vaccines']",Malaysia
+11254,1.36333e+18,covidー19 pfizerbiontech,Neutral,"['COVIDー19', 'PfizerBioNTech']",Malaysia🇲🇾➰Singapore🇸🇬
+11255,1.36333e+18,1st batch pfizerbiontech vaccin success touch malaysia global distributor,Positive,,Malaysia
+11271,1.36314e+18,nstnation deputi chief minist datuk amar dougla uggah emba said registr done,Neutral,['NSTnation'],Malaysia
+11273,1.36312e+18,total 312390 dose covid19 pfizerbiontech vaccin arriv malaysia via kuala lumpur internati,Neutral,,Malaysia
+11274,1.36311e+18,jkjavmi nstnation govern given assur deliveri pfizerbiontech covid19 vaccin,Positive,"['NSTnation', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+11275,1.36311e+18,nstnation first batch pfizerbiontech covid19 vaccin expect arriv malaysia kuala lum,Neutral,"['NSTnation', 'PfizerBioNTech', 'Covid19']",Malaysia
+11536,1.36308e+18,aiim covaxin effect 912 month covid19 seriou sideeffect far,Positive,"['Covaxin', 'Covid19']",Bharat | Malaysia | Singapore
+11642,1.36377e+18,pfizerbiontech shot stop covid spread isra studi show pfizerbiontech covid19 vaccin tmrworld,Negative,"['PfizerBioNTech', 'COVID19', 'vaccine', 'TMRWorld']",Malaysia
+11651,1.36368e+18,nstnation vaccin would deliv dhl express appoint deliveri agent malaysia bayan,Neutral,['NSTnation'],Malaysia
+11711,1.36386e+18,first shipment sinovac covid19 vaccin arriv thailand wednesday thai pm prayut chanocha sa,Neutral,"['Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+11732,1.36377e+18,philippin clear sinovac shot health worker philippin sinovac tmrworld,Positive,"['Philippines', 'Sinovac', 'TMRWorld']",Malaysia
+12126,1.36412e+18,moment malaysian wait final arriv covid19 pfizerbiontech vaccin,Neutral,,Malaysia
+12128,1.36408e+18,nstnation success simul today health ministri say readi roll covid,Positive,['NSTnation'],Malaysia
+12131,1.36406e+18,nstnation malaysia receiv 180000 pfizerbiontech covid19 vaccin tomorrow said scienc techn,Neutral,"['NSTnation', 'Malaysia', 'PfizerBioNTech', 'Covid19']",Malaysia
+12194,1.36417e+18,receiv first 200000 sinovac biotech coronavac tomorrow fmtnew covid19 vaccin thailand,Neutral,"['FMTNews', 'Covid19', 'Vaccines', 'Thailand']",Malaysia
+12264,1.36414e+18,nstworld common side effect pfizerbiontech moderna covid19 vaccin includ pain swell,Negative,"['NSTworld', 'PfizerBioNTech', 'Moderna', 'vaccines']",Malaysia
+12582,1.36454e+18,malaysia prime minist tan sri muhyiddin yassin becam first person countri receiv covid19 v,Neutral,,"Sarawak, Malaysia"
+12591,1.3645e+18,mark begin malaysia nation inocul program mashablesea covid19 malaysia vaccin,Neutral,"['MashableSEA', 'COVID19', 'Malaysia', 'Vaccine']",Malaysia
+12592,1.36449e+18,nstnation medic group privat healthcar player laud govern kickstart nation c,Neutral,['NSTnation'],Malaysia
+12594,1.36449e+18,nstnation feel thing inject quickli feel like inject,Positive,['NSTnation'],Malaysia
+12595,1.36449e+18,nstnation wan rosdi said total 100 frontlin includ policemen schedul receiv first dose,Neutral,"['NSTnation', 'frontliners', 'policemen']",Malaysia
+12597,1.36448e+18,nstnation prime minist tan sri muhyiddinyassin receiv first dose pfizerbiontech covid19 vaccin,Neutral,"['NSTnation', 'PfizerBioNTech', 'Covid19']",Malaysia
+12599,1.36447e+18,nstnation first vaccin arriv taip hospit 1145am follow armi hospit 1215pm,Neutral,['NSTnation'],Malaysia
+12601,1.36447e+18,nstnation prime minist tan sri muhyiddin yassin receiv first dose pfizerbiontech covid19 vaccin,Neutral,['NSTnation'],Malaysia
+12602,1.36446e+18,nstnation prime minist tan sri muhyiddinyassin arriv presint 11 district health clinic,Neutral,"['NSTnation', 'MuhyiddinYassin']",Malaysia
+12604,1.36446e+18,nstnation first batch covid19 pfizerbiontech vaccin safe arriv state today transport l,Positive,"['NSTnation', 'Covid19', 'PfizerBioNTech']",Malaysia
+12610,1.36441e+18,nstnation centr set sever district includ pasir ma kota baru vaccin,Neutral,"['NSTnation', 'Vaccine']",Malaysia
+12612,1.36438e+18,data vaccin could dispel doubt covid19 vaccin pfizerbiontech tmrnew,Negative,"['COVID19', 'Vaccines', 'PfizerBioNTech', 'TMRNews']",Malaysia
+12721,1.36457e+18,first trip pfizer second trip might sinovac heard sinovac confirm differ time,Neutral,,"Sabah, Malaysia"
+12729,1.36455e+18,first shipment china sinovac covid19 vaccin malaysia readi set arriv saturday vaksin c,Positive,"['Sinovac', 'COVID19', 'Malaysia']",Kuala Lumpur Malaysia
+12753,1.36445e+18,thai prime minist prayut chanocha greet arriv 200000 dose china sinovac covid19 vaccin,Positive,"['Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+13193,1.36623e+18,mannysfo_ govindethiraj aiim delhi director took covaxin today india prime minist took covaxin jab,Neutral,"['Covaxin', 'Covaxin']",Bharat | Malaysia | Singapore
+13221,1.36623e+18,iambossr ikkmurugan modi taken covaxin chamcha wish,Positive,['Covaxin'],Bharat | Malaysia | Singapore
+13881,1.36475e+18,nstnation kelantan health director datuk dr zaini hussin said rest dose deliv state,Neutral,['NSTnation'],Malaysia
+13885,1.36474e+18,nstnation amount increas time time accord deliveri schedul previous announc,Positive,['NSTnation'],Malaysia
+13934,1.36483e+18,scheme use push firm buy shot govern worker vaccin fmtnew,Neutral,['FMTNews'],Malaysia
+14097,1.36471e+18,improv manufactur process could increas product much 1 billion dose year,Positive,,Malaysia
+14700,1.36494e+18,shot propos trader purportedli astrazeneca vaccin fmtnew pfizerbiontech,Neutral,"['FMTNews', 'PfizerBioNTech']",Malaysia
+14703,1.36493e+18,compani tri better understand immun respons new variant fmtnew pfizerbiontech,Positive,"['FMTNews', 'PfizerBiontech']",Malaysia
+14713,1.36489e+18,nstnation selangor receiv 78000 dose pfizerbiontech covid19 vaccin first phase n,Neutral,"['NSTnation', 'Selangor', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+14716,1.36488e+18,nstnation first batch 18720 pfizerbiontech covid19 vaccin arriv kelantan today coronaviru,Neutral,"['NSTnation', 'PfizerBioNTech', 'Covid19', 'Kelantan', 'coronavirus']",Malaysia
+14772,1.36496e+18,jab made cansino biolog unit sinopharm fmtnew covid19 vaccin china cansinobiolog,Neutral,"['FMTNews', 'Covid19', 'Vaccine', 'China', 'CanSinoBiologics']",Malaysia
+14847,1.36489e+18,nstnation malaysia set receiv china sinovac vaccin covid19 saturday second brand va,Neutral,"['NSTnation', 'Malaysia', 'China', 'Sinovac', 'vaccine', 'Covid19']",Malaysia
+15078,1.36492e+18,moderna africa variantspecif vaccin readi test compani moderna covid19 southafricanvari,Positive,"['Moderna', 'COVID19', 'southafricanvariant']",Malaysia
+15569,1.36562e+18,ye pleas mashablesea cultur israel vaccin freefood pfizerbiontech,Positive,"['MashableSEA', 'Culture', 'Israel', 'Vaccine', 'FreeFood', 'PfizerBioNTech']",Malaysia
+15574,1.36558e+18,comirnati covid19 vaccin pfizerbiontech pfizervaccin vaccin malaysiavaccin,Neutral,"['PfizerBioNTech', 'PfizerVaccine', 'vaccine', 'malaysiavaccination']","Kuala Lumpur, Malaysia"
+15655,1.36561e+18,sinovac vaccin arriv import mileston pharmaniaga malaysia theedgemalaysia vaccin covid19,Positive,"['vaccine', 'covid19']","Selangor, Malaysia"
+15659,1.3656e+18,china ambassador malaysia ouyang yuje said data result prove sinovac vaccin safe eff,Positive,,"Selangor, Malaysia"
+15661,1.36559e+18,sarawak continu use pfizer biontech covid19 vaccin throughout vaccin programm china sinovac,Neutral,"['Sarawak', 'Pfizer', 'BioNTech', 'COVID19', 'vaccine', 'China', 'Sinovac']","Kuching, Sarawak, Malaysia"
+15662,1.36559e+18,sinovac vaccin manufactur process evalu first approv theedgemalaysia vaccin covid19,Positive,"['Sinovac', 'vaccine', 'covid19']","Selangor, Malaysia"
+15665,1.36558e+18,yb khairykj first take next vaccin approv 501awani vaccin covid19 sinovac,Positive,"['vaccine', 'covid19', 'sinovac']","Selangor, Malaysia"
+15667,1.36557e+18,malaysia take deliveri sinovac covid19 vaccin theedgemalaysia vaccin covid19 sinovac,Neutral,"['vaccine', 'covid19', 'sinovac']","Selangor, Malaysia"
+15669,1.36556e+18,nstnation sinovac covonavac covid19 vaccin flown malaysia today transport pharmaniaga,Neutral,"['NSTnation', 'Sinovac']",Malaysia
+15685,1.3655e+18,khairi said nation pharmaceut regulatori agenc npra process evalu sinov,Neutral,,Malaysia
+15686,1.3655e+18,malaysia acquir sinovac part jkjavmi vaccin portfolio testament strong tie malay,Positive,['Sinovac'],Malaysia
+15688,1.36549e+18,sinovac arriv malaysia sm ismailsabri60 khairykj weekasiongmp prc ambassador ouyang,Neutral,['Sinovac'],Malaysia
+15689,1.36549e+18,arriv sinovac import mileston pharmaniaga sinovac pharmaniaga tmrnew,Positive,"['Sinovac', 'Pharmaniaga', 'TMRNews']",Malaysia
+15690,1.36549e+18,here reason sinovac vaccin procur despit still wait approv npra essentia,Positive,['Sinovac'],Malaysia
+15695,1.36547e+18,sinovac vaccin hand malaysia senior minist defenc ismail sabri yaakob chines amba,Positive,"['Sinovac', 'Malaysia']",Kuala Lumpur Malaysia
+15697,1.36547e+18,mascargo plane carri first shipment china sinovac covid19 vaccin touch klia,Neutral,"['Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+15698,1.36547e+18,nstnation tight secur sinovac vaccin arriv today,Positive,"['NSTnation', 'Sinovac']",Malaysia
+15701,1.36546e+18,sinovac vaccin arriv hour way klia receiv,Neutral,['Sinovac'],Malaysia
+15710,1.36531e+18,nstnation sinovac covid19 vaccin set arriv tomorrow yet approv nation ph,Positive,"['NSTnation', 'Sinovac', 'Covid19', 'vaccine']",Malaysia
+15711,1.3653e+18,nstnation sinovac covid19 vaccin set arriv tomorrow yet approv nation ph,Positive,"['NSTnation', 'Sinovac', 'Covid19', 'vaccine']",Malaysia
+16231,1.36594e+18,past week china covid19 vaccin develop sinovac deliv southeast asia,Neutral,"['COVID19', 'Sinovac']",Kuala Lumpur Malaysia
+16247,1.36591e+18,first 200000 dose coronavac distribut 13 highrisk provinc fmtnew china thailand,Neutral,"['FMTNews', 'China', 'Thailand']",Malaysia
+16266,1.36586e+18,thailand kick vaccin sinovac covid19 vaccin,Neutral,"['Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+16282,1.36567e+18,there huge differ purchas china base product purchas medicin product well,Positive,,Malaysia
+16641,1.36567e+18,viral vector shot use harmless modifi virus vehicl carri genet inform ward infect,Positive,,Malaysia
+16656,1.36631e+18,nstnation menteri besar datuk hasni mohammad said total 41034 frontlin identifi,Neutral,"['NSTnation', 'frontliners']",Malaysia
+16657,1.3663e+18,nstnation felt noth didnt feel jab there noth afraid,Neutral,['NSTnation'],Malaysia
+17888,1.36669e+18,nstnation far list 27000 offic staff five state qualifi inocul,Neutral,['NSTnation'],Malaysia
+17889,1.36668e+18,someon hx anaphylact shock took calcul leap faith convinc everyon safe,Positive,,"Kelantan, Malaysia"
+17892,1.36665e+18,nstnation hous local govern minist datuk zuraida kamaruddin said vaccin exercis would ca,Neutral,['NSTnation'],Malaysia
+18025,1.36673e+18,nstnation drug control author grant condit approv three covid19 vaccin use,Positive,"['NSTnation', 'Covid19']",Malaysia
+18995,1.36672e+18,nstnation npra still evalu two vaccin includ russianmad sputnikv vaccin covid19,Neutral,"['NSTnation', 'SputnikV', 'Vaccines', 'Covid19']",Malaysia
+19724,1.36733e+18,got vaccin defeat viru reli herd immun wont abl achiev,Negative,,Malaysia
+20392,1.36718e+18,kiranshaw covaxin work weaken viru support bodi develop immun covid mechan,Positive,"['Covaxin', 'covid']",Bangalore Malaysia Netherlands
+20577,1.36712e+18,india today bharat biotech releas phase 3 result covaxin say show 81 interim clinic efficaci,Neutral,,"Kuala Lumpur, Malaysia"
+21027,1.36776e+18,nstnation imag pfizerbiontech covid19 vaccin sold rm60 per vial shope conf,Neutral,['NSTnation'],Malaysia
+21107,1.36742e+18,malaysia receiv sinovac vaccin get approv wait sinovac effect rate malaysia far,Positive,,Malaysia
+21574,1.36768e+18,zimbabw first africa ok india covidvaccin covaxin,Positive,"['CovidVaccine', 'Covaxin']",Bharat | Malaysia | Singapore
+22037,1.36743e+18,ema start review process russia sputnik v covid vaccin ema sputnikv covid19 vaccin,Neutral,"['EMA', 'SputnikV', 'COVID19', 'Vaccine']",Malaysia
+22101,1.36815e+18,appear mysejahtera 1 your schedul appoint 2 receiv 1st dose,Neutral,,우리 함께라면 사막도 바다가 돼 ∞ ♡Malaysia 
+22904,1.36849e+18,nstnation get first dose pfizerbiontech covid19 vaccin today former prime minist tun,Neutral,"['NSTnation', 'PfizerBioNTech', 'vaccine']",Malaysia
+22906,1.36843e+18,arriv covid19 vaccin promis return normal life creat market worth ten,Positive,"['Covid19', 'normal']","Penang, Malaysia"
+23276,1.36843e+18,sameeryasir amp nytim editori board disappoint india home grown vaccin covaxin safe,Negative,['Covaxin'],Bharat | Malaysia | Singapore
+23397,1.36882e+18,nstnation govern expect finalis discuss obtain suppli 32 million dose pfizerbi,Neutral,['NSTnation'],Malaysia
+23421,1.36887e+18,nstnation scienc technolog innov minist mosti khairi jamaluddin first person co,Positive,['NSTnation'],Malaysia
+23433,1.36881e+18,malaysia start inocul sinovac covid19 vaccin march start scienc technolog innova,Neutral,"['Malaysia', 'Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+24413,1.36925e+18,nstworld italianswiss pharmaceut compani agre produc russia sputnikv vaccin itali,Positive,"['NSTworld', 'Italian', 'Swiss', 'SputnikV']",Malaysia
+24538,1.37207e+18,sinovac vaccin rollout march 18,Neutral,['Sinovac'],Malaysia
+24549,1.37204e+18,pharmaniaga lifesci sdn bhd pl whollyown subsidiari pharmaniaga enter local manufactur,Positive,,"Selangor, Malaysia"
+24635,1.37141e+18,start vaccin exercis use sinovac vaccin rembau hospit first person,Neutral,,Malaysia
+24646,1.37133e+18,malaysia monitor qualiti safeti vaccin enter countri khairykj covid19 vaccin pfizer,Positive,"['COVID19', 'vaccine', 'Pfizer']","Kuala Lumpur, Malaysia"
+24647,1.37133e+18,malaysia receiv 83070 pfizerbiontech 100000 sinovac vaccin today anoth 124020 pfizerbiontech,Neutral,,"Kuala Lumpur, Malaysia"
+24648,1.37133e+18,14 million mysejahtera user regist vaccin without fill health assess address khairykj,Neutral,,"Kuala Lumpur, Malaysia"
+24649,1.37133e+18,sinovac vaccin rollout begin march 18 rembau hospit khairykj covid19 sinovac vaccin,Neutral,"['COVID19', 'Sinovac', 'vaccine']","Kuala Lumpur, Malaysia"
+24676,1.37103e+18,halal info sinovac vaccin safe halal chines ambassador read,Positive,,Malaysia
+25433,1.36968e+18,nstnation malaysia return total 585 damag vial pfizerbiontech covid19 vaccin manuf,Negative,"['NSTnation', 'Malaysia', 'PfizerBioNTech']",Malaysia
+25436,1.36966e+18,nstworld switzerland said tuesday bought addit three million dose pfizerbiontech covid,Neutral,"['NSTworld', 'Switzerland', 'PfizerBioNTech']",Malaysia
+25448,1.36961e+18,nstnation sabah deputi chief minist datuk seri bung moktar radin receiv covid19 pfizerbiontech vaccin,Neutral,"['NSTnation', 'Sabah', 'Covid19', 'PfizerBioNTech']",Malaysia
+26112,1.37003e+18,nstworld pfizerbiontech coronaviru vaccin offer protect earlier thought effect,Neutral,"['NSTworld', 'PfizerBioNTech', 'coronavirus', 'vaccine']",Malaysia
+26233,1.37281e+18,nstworld 6monthold accident inocul china sinovac vaccin sinovac vaccin,Negative,"['NSTworld', 'Sinovac', 'vaccine']",Malaysia
+26241,1.37277e+18,investig matter underway although babi shown neg reaction far mnow,Negative,['MNow'],"Kuala Lumpur, Malaysia "
+26246,1.37273e+18,first individu receiv inject sinovactyp covid19 vaccin malaysia,Neutral,"['Sinovac', 'COVID19', 'Malaysia']","Kuala Lumpur, Malaysia "
+26262,1.37253e+18,assaaaaa speak mandarin take sinovac vaccin need studi wait turn saw ig,Negative,,Malaysia
+26270,1.37251e+18,scienc technolog innov minist khairi jamaluddin announc mandarin today sinovac covid19,Positive,,Malaysia
+26271,1.37251e+18,priceless malaysian minist khairykj receiv china sinovac vaccin stand start spea,Neutral,"['Malaysian', 'China', 'Sinovac']",Malaysia & Indonesia
+26283,1.37246e+18,khairi receiv sinovac vaccin first malaysia covid19 vaccin sinovac,Neutral,"['COVID19', 'vaccination', 'Sinovac']",Malaysia
+26284,1.37246e+18,nstnation scienc technolog innov minist khairykj becam first recipi sinovac,Positive,"['NSTnation', 'Sinovac']",Malaysia
+26286,1.37245e+18,malaysia minist scienc technolog innov khairykj got chines improv receiv,Positive,,Kuala Lumpur Malaysia
+26288,1.37245e+18,nstnation scienc technolog innov minist khairykj becam first recipi sinovac,Positive,"['NSTnation', 'Sinovac']",Malaysia
+26289,1.37244e+18,malaysia minist scienc technolog innov khairykj becam first receiv sinovac covid19,Positive,"['Malaysia', 'Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+26302,1.37237e+18,chile vaccin programm reach frozen shore antarctica wednesday bring relief one,Positive,,"Selangor, Malaysia"
+27846,1.37064e+18,nstworld eastern bloc countri particularli hard hit viru find torn,Negative,['NSTworld'],Malaysia
+27932,1.37091e+18,nstnation fulfil duti healthcar volunt student nur hidayah md feruz receiv,Neutral,['NSTnation'],Malaysia
+28289,1.37143e+18,nstnation health minist datuk seri dr adham baba said mark 21 day sinc phase 1 nation covid19,Neutral,['NSTnation'],Malaysia
+28299,1.37135e+18,nstnation malaysia receiv 183000 dose pfizerbiontech sinovac covid19 vaccin,Neutral,"['NSTnation', 'Malaysia', 'PfizerBioNTech', 'Sinovac', 'vaccines']",Malaysia
+29686,1.37207e+18,nstnation selangor record highest number vaccin 41913 peopl follow perak 39404 sab,Positive,['NSTnation'],Malaysia
+29688,1.37207e+18,nstnation health directorgener tan sri dr noor hisham abdullah statement today said delay get,Negative,['NSTnation'],Malaysia
+29695,1.37198e+18,antibodi detect women given dose pfizerbiontech vaccin pegnanc newb,Neutral,,"Kuala Lumpur, Malaysia "
+30011,1.37198e+18,children gener spare worst diseas under18 account roughli fifth us popul,Negative,,"Kuala Lumpur, Malaysia "
+30332,1.37182e+18,nstworld us manufactur moderna start covid19 vaccin trial children age 6 month 12,Neutral,['NSTworld'],Malaysia
+30336,1.37182e+18,phase 23 studi involv children age six month 12 year old read mnow moderna,Neutral,"['MNow', 'Moderna']","Kuala Lumpur, Malaysia "
+30345,1.37181e+18,health author say fewer children sick covid19 still infect fmtnew,Negative,['FMTNews'],Malaysia
+31024,1.37183e+18,moscow say categor pressur competit vaccin fmtnew kremlin,Negative,"['FMTNews', 'Kremlin']",Malaysia
+31829,1.37276e+18,bintulu malaysia pfizerbiontech vaccin distribut continu malaysia bintulu dhl dhlexpress,Neutral,"['malaysia', 'bintulu', 'dhl', 'dhlexpress']",Malaysia
+32599,1.37271e+18,ellacookwrit faisal_iil joerwallen telegraphworld samaanlateef got covaxin develop bharath biotec,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+32815,1.37257e+18,phoney vaccin hidden among soft drink can airport fmtnew sputnikv,Neutral,"['FMTNews', 'SputnikV']",Malaysia
+32862,1.3725e+18,decis allow commerci import vaccin exempt upper price cap spark critic,Negative,,Malaysia
+33651,1.37288e+18,asinharoy amithpr countri prime minist health minist director india best hospit aiim took,Positive,,Bharat | Malaysia | Singapore
+34096,1.37347e+18,coronavac vaccin sinovac question answer scienc medicin covid19,Neutral,"['CoronaVac', 'Vaccine', 'Sinovac', 'Science', 'Medicine', 'COVID19']",Malaysia
+34695,1.37351e+18,nstnation sabah yang dipertua tun juhar mahiruddin today receiv pfizerbiontech covid19 vaccin injecti,Neutral,"['NSTnation', 'Sabah', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+34774,1.37389e+18,pharmaniaga suppli distribut 200000 sinovac vaccin dose pharmaniaga sinovac tmrnew,Neutral,"['Pharmaniaga', 'Sinovac', 'TMRNews']",Malaysia
+36217,1.3747e+18,nstnation total 1235 peopl sabah receiv second dose pfizerbiontech vaccin cov,Neutral,"['NSTnation', 'Sabah', 'PfizerBioNTech']",Malaysia
+36227,1.37464e+18,nstworld hongkong macau suspend use pfizerbiontech coronaviru vaccin wednesday bein,Negative,"['NSTworld', 'HongKong', 'Macau', 'PfizerBioNTech', 'coronavirus', 'vaccine']",Malaysia
+36228,1.37463e+18,hong kong macau suspend pfizerbiontech vaccin packag flaw hongkong macau pfizerbiontech,Negative,"['HongKong', 'Macau', 'PfizerBioNTech']",Malaysia
+36353,1.37461e+18,sabah receiv first shipment sinovac covid19 vaccin 9040 dose today,Neutral,,"Selangor, Malaysia"
+38640,1.37565e+18,agreement remov threat ban pfizerbiontech export uk fmtnew britain pfizerbiontech,Negative,"['FMTNews', 'Britain', 'PfizerBioNTech']",Malaysia
+38733,1.37602e+18,rememb fight covid19 far pleas take necessari step protect,Positive,,"Selangor, Malaysia"
+38734,1.37602e+18,sinovac covid19 vaccin success deliv sabah sarawak vaccin distribut cont,Positive,,"Selangor, Malaysia"
+38735,1.37602e+18,14 million dose vaccin activ ingredi set make way shore final fil,Positive,,"Selangor, Malaysia"
+38761,1.37565e+18,around 15 million dose sinovac vaccin touch phnom penh intern airport friday morn,Neutral,,"Selangor, Malaysia"
+39422,1.376e+18,siddharthmohin germanrlopez answer look read patienc covaxin,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+39979,1.37635e+18,nstworld unitedarabemir china sunday announc ventur produc sinopharm coronaviru va,Neutral,"['NSTworld', 'UnitedArabEmirates', 'China', 'Sinopharm']",Malaysia
+40041,1.37682e+18,uruguayan presid lui lacal pou monday got first dose coronavac vaccin develop chines pha,Neutral,,"Selangor, Malaysia"
+40045,1.3768e+18,9 sinovac covid19 vaccin success deliv hospit rembau negeri sembilan sinovac,Positive,['sinovac'],"Selangor, Malaysia"
+40047,1.37679e+18,coordin among global regul pharmaceut firm investor must strengthen acceler develop,Positive,,"Selangor, Malaysia"
+40065,1.37673e+18,3 sinovac covid19 vaccin success deliv hospit kunak sabah sinovac vaksin vaksin,Positive,"['sinovac', 'vaksin', 'vaksin']","Selangor, Malaysia"
+40090,1.37653e+18,vaccinearriv thread 1 sinovac covid19 vaccin success deliv klinik kesihatan tongod sab,Positive,['VaccineArrival'],"Selangor, Malaysia"
+40261,1.37674e+18,mrna sequenc basic set instruct tell bodi moderna,Neutral,['Moderna'],Malaysia
+41083,1.37605e+18,radzzzzster gsurya redhu_nitika gauravsabni scientist india question process amp talk,Negative,,Bharat | Malaysia | Singapore
+41084,1.37605e+18,radzzzzster gsurya redhu_nitika gauravsabni publish journal isnt guarante side effect bharat,Positive,,Bharat | Malaysia | Singapore
+41275,1.37647e+18,chines firm make 60 million dose russia sputnik vaccin china russia sputnikv,Neutral,"['China', 'Russia', 'SputnikV']",Malaysia
+41446,1.37711e+18,done 1st jab covidvaccin sinovac,Neutral,"['CovidVaccine', 'Sinovac']","Sarawak, Malaysia"
+42107,1.37695e+18,pdt_nacion anvisa deni certif american pfizer indian covaxin curiou ever de,Negative,['Covaxin'],Bharat | Malaysia | Singapore
+42108,1.37695e+18,kveersen narendramodi next gener revolut mrna discov 1961 amp never got approv 60,Negative,['mRNA'],Bharat | Malaysia | Singapore
+42117,1.37692e+18,bhiku_07 oh vaccin side effect happen covaxin bash pr,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+42118,1.37692e+18,ferchamorroh believ lancet world reput medic journal endors safeti efficaci,Positive,,Bharat | Malaysia | Singapore
+42120,1.37692e+18,frutosp72 ferchamorroh covaxin base centuryold inactiv viru technolog platform safe eff,Positive,['Covaxin'],Bharat | Malaysia | Singapore
+42133,1.3769e+18,sirfyou anonnadutt 6 day old news report clearli mention govt commun 68 week gap,Positive,,Bharat | Malaysia | Singapore
+42135,1.37689e+18,adrianosbr pattrodriguez guy suggest world respect medic journal lancet publishi,Positive,,Bharat | Malaysia | Singapore
+42389,1.37755e+18,pfizerbiontech covid19 vaccin demonstr 100 efficaci amp robust antibodi respons phase 3 trial,Positive,['COVID19'],"Kuala Lumpur, Malaysia"
+42399,1.37745e+18,theyv recent begun trial vaccin efficaci children six month 11 year mashablesea,Neutral,['MashableSEA'],Malaysia
+43838,1.37798e+18,nstnation total 25770 case 35 per cent 706404 covid19 vaccin recipi found mi,Neutral,"['NSTnation', 'Covid19', 'vaccine']",Malaysia
+43999,1.37791e+18,nstworld palestinian author receiv 100000 dose chines sinopharm jab monday largest sin,Negative,"['NSTworld', 'Sinopharm']",Malaysia
+44043,1.37898e+18,middleeastey ask china sinovac sinopharm covid19vaccin,Neutral,"['Sinovac', 'Sinopharm', 'COVID19Vaccine']","Kuala Lumpur, Malaysia"
+44046,1.37896e+18,manila mayor francisco isko moreno domagoso sunday got vaccin coronavac sinovac biotech covid19 v,Neutral,,"Selangor, Malaysia"
+44151,1.37788e+18,china vaccin maker sinovac say doubl product capac coronavac sinovac covid19 vaccin,Neutral,"['CoronaVac', 'Sinovac', 'COVID19', 'Vaccine']",Malaysia
+44158,1.37783e+18,abl roll two billion dose annual fmtnew covid19vaccin sinovac,Neutral,"['FMTNews', 'Covid19Vaccine', 'Sinovac']",Malaysia
+44175,1.37764e+18,almost one million dose sinovac vaccin china expect admist end april say,Neutral,,"Selangor, Malaysia"
+44332,1.37974e+18,moderna covid19 vaccin roll uk first time uk covid19 vaccin moderna,Neutral,"['UK', 'COVID19', 'Vaccine', 'Moderna']",Malaysia
+44424,1.37971e+18,nstworld britain wednesday began roll third coronaviru vaccin us compani moderna questio,Neutral,['NSTworld'],Malaysia
+46283,1.37869e+18,my_helpinghand tamal_guha bhavikc11 sudhirmehtapun kushal_mehra phase 3 interim data covaxin submitt,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+46519,1.37798e+18,journojayesh sukumarmehta1 mntrivedi nope 2 dosag covaxin given 28 day apart 3rd,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+46831,1.37864e+18,number dose arriv sputnikv vaccin reach 101250 anticoronaviru base ministri,Positive,['SputnikV'],"Kuala Lumpur, Malaysia "
+47580,1.37965e+18,covid19 riskmanag still best approach avoid sinovac best bet,Positive,"['Covid19', 'riskmanagement', 'SinoVac']","Some where, Malaysia"
+51023,1.38075e+18,nstworld pfizerbiontech ask authoris use covid19 vaccin 12 15yearold unit,Neutral,"['NSTworld', 'PfizerBioNTech', 'Covid19', 'vaccine']",Malaysia
+51132,1.38071e+18,stateown sinopharm last month form joint ventur abudhabi make uae first countri outsid c,Neutral,"['Sinopharm', 'AbuDhabi', 'UAE']","Kuala Lumpur, Malaysia "
+51225,1.38117e+18,chines vaccin dont high protect rate said director china center diseas contr,Neutral,,Malaysia
+51319,1.3805e+18,here throwback yb kj updat everyon condit receiv first sinovac covid19,Neutral,"['throwback', 'Sinovac', 'covid19']","Selangor, Malaysia"
+51403,1.37999e+18,funfact day know sinovac covid19 vaccin store refriger temperatur betw,Neutral,['Funfact'],"Selangor, Malaysia"
+52231,1.38211e+18,drop might due emerg new variant suscept antibodi fmtnew,Negative,['FMTNews'],Malaysia
+54657,1.38018e+18,cvkrishnan harryistweetin bb scale product goi must ropein exist pharma major like zydu,Positive,,Bharat | Malaysia | Singapore
+55326,1.38e+18,taipei persuad india provid vaccin paraguay counter chines pressur mnow taipei paraguay china,Negative,"['MNow', 'Taipei', 'Paraguay', 'China']","Kuala Lumpur, Malaysia "
+55927,1.38056e+18,third batch covid vaccin arriv mitiga airport 100k dose sputnikv second batch 57600,Neutral,['SputnikV'],"Kuala Lumpur, Malaysia "
+55983,1.38051e+18,nstbusi ucrest ink deal russian sovereign wealth fund massproduc sputnikv,Positive,"['NSTbusiness', 'UCrest', 'Russian', 'SputnikV']",Malaysia
+56261,1.38179e+18,least half academ staff dept fam med covidvaccin pfizerbiontech orredi well done,Positive,"['CovidVaccine', 'PfizerBIONtech']",Perdana University Malaysia
+56413,1.38157e+18,low efficaci chines shot fuel concern global rollout covid19 vaccin efficaci sinovac,Negative,"['COVID19', 'Vaccine', 'Efficacy', 'Sinovac']",Malaysia
+56428,1.38155e+18,senior citizen age 60 given sinovac vaccin phase two nation covid19 immuni,Neutral,,"Selangor, Malaysia"
+56435,1.38152e+18,khairi said special committe covid19 vaccin suppli jkjav review data sinovac vacc,Positive,,Malaysia
+56443,1.3815e+18,nstnation senior citizen administ sinovac vaccin phase 2 nation covid19 im,Neutral,"['NSTnation', 'Sinovac', 'vaccine']",Malaysia
+56453,1.38149e+18,minist khairykj say jab consid safe effect 837 efficaci rate moder case,Positive,,"Kuala Lumpur, Malaysia "
+56505,1.38141e+18,chines shot current wide administ vaccin countri fmtnew sinovac,Neutral,"['FMTNews', 'Sinovac']",Malaysia
+58572,1.38155e+18,great news sputnikv approv emerg use drreddi avail public mani dose,Positive,['SputnikV'],Malaysia
+58684,1.38213e+18,nstsport total 93 ablebodi athlet 35 para athlet receiv first dose pfizerbiontech,Neutral,"['NSTsports', 'PfizerBioNTech']",Malaysia
+58685,1.38213e+18,nstsport bam work close nation sport council nsc secur leeziijia new date next wee,Positive,"['NSTsports', 'BAM', 'LeeZiiJia']",Malaysia
+58769,1.38216e+18,turkey announc sinovac biotech covid19 vaccin significantli effect analyz result f,Positive,,"Selangor, Malaysia"
+58771,1.38215e+18,phase 2 nip set kick less week time senior citizen given sinovac,Neutral,"['NIP', 'Sinovac']",Malaysia
+58776,1.38214e+18,chines compani sinovac biotech donat 50000 dose covid19 vaccin south american footbal co,Neutral,,"Selangor, Malaysia"
+59609,1.38304e+18,good news day live india increas covaxin product 100m dose per month sept,Positive,['Covaxin'],Bharat | Malaysia | Singapore
+59874,1.38269e+18,exsecular narendramodi covaxin product must amplifi 10 time asap current capac,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+60093,1.38217e+18,smahashur sudhirmehtapun profession chestbeat call influenc consid vaccin cure hal,Neutral,,Bharat | Malaysia | Singapore
+60386,1.38213e+18,rolandbakeriii sputnikvaccin sinovacvaccin there great writeup sputnikv vaccin infograph,Positive,"['SputnikV', 'vaccine']",Malaysia
+60388,1.38213e+18,rolandbakeriii sputnikvaccin sinovacvaccin know read background sputnikv vaccin wa,Neutral,"['SputnikV', 'vaccine']",Malaysia
+61107,1.38519e+18,miri sarawak 2nd batch vaccin deliveri continu malaysia sarawak logist vaccin,Neutral,"['malaysia', 'sarawak', 'logistics', 'vaccine']",Malaysia
+61224,1.38285e+18,nstsport world 8 receiv first dose pfizerbiontech vaccin yesterday miss schedul,Negative,"['NSTsports', 'PfizerBionTech', 'vaccine']",Malaysia
+61225,1.38284e+18,albert bourla also believ annual vaccin may well requir fmtnew pfizerbiontech thirddos covid19,Positive,"['FMTNews', 'PfizerBioNTech', 'ThirdDose', 'Covid19']",Malaysia
+61514,1.38481e+18,world chines sinovac suppli 260 million vaccin dose global,Neutral,['Sinovac'],"Kuala Lumpur, Malaysia"
+61573,1.38441e+18,would like remind havent regist covid19 vaccin pleas,Positive,,"Selangor, Malaysia"
+61610,1.38407e+18,nstnation need inocul pfizerbiontech sinovac vaccin clinic trial,Neutral,"['NSTnation', 'Pfizer', 'Sinovac']",Malaysia
+61658,1.38362e+18,opinion dont write china vaccin world need sinovac vaccin covid19vaccin,Neutral,"['Opinion', 'Sinovac', 'Vaccines', 'COVID19Vaccine']",Malaysia
+61748,1.3829e+18,sinovac alreadi export approxim 120 million dose 19 differ countri mnow china sinovac,Neutral,"['MNow', 'China', 'Sinovac']","Kuala Lumpur, Malaysia "
+61785,1.38256e+18,present malaysia suppli chines vaccin enough 20 popul fmtnew sinovac,Neutral,"['FMTNews', 'Sinovac']",Malaysia
+61885,1.38518e+18,laurentlanglai moderna_tx moderna 39year old healthi singl mom die four day second moderna dose,Positive,['Moderna'],"Kuala Lumpur, Malaysia"
+64518,1.3832e+18,come previous advis take vaccin fmtnew uk pregnantwoman vaccin,Neutral,"['FMTNews', 'UK', 'PregnantWoman', 'Vaccine']",Malaysia
+65186,1.38513e+18,aranganathan72 possibl seruminstindia recalibr facil start produc,Neutral,,Bharat | Malaysia | Singapore
+66134,1.38483e+18,pm address nation weekli basi updat peopl step taken govt control 2nd wave avoid panic covaxin covishield,Negative,"['Covaxin', 'Covishield']",Malaysia
+67154,1.38437e+18,syaahkaar bharathkaputr said get pfizer amp moderna becuz bharat biotech fail standard amp cite brazil,Negative,,Bharat | Malaysia | Singapore
+67338,1.38412e+18,cbtuozo shambhukumaran bharatbiotech fdaphilippin teddyboylocsin dohgovph small batch might start soon w,Neutral,,Bharat | Malaysia | Singapore
+67340,1.38411e+18,rishabsingh4 aranganathan72 philippin becom 9th countri give emerg use authoritarian eua,Negative,,Bharat | Malaysia | Singapore
+67473,1.38392e+18,hildabast covaxin product rampup affect due us govt block raw materi though govt india,Negative,['Covaxin'],Bharat | Malaysia | Singapore
+67475,1.38391e+18,hildabast covaxin develop bharat biotech collabor icmr niv ip belong bharat bio,Neutral,['Covaxin'],Bharat | Malaysia | Singapore
+67738,1.38336e+18,rishabsingh4 aranganathan72 mexico zimbabw nepal iran mauritiu also given emerg use,Negative,,Bharat | Malaysia | Singapore
+67948,1.3852e+18,nstworld germani negoti 3 x 10 million dose june juli august prerequisit swi,Neutral,['NSTworld'],Malaysia
+69120,1.38292e+18,announc come russia ramp product suppli abroad fmtnew sputnikv southkorea vaccin,Neutral,"['FMTNews', 'SputnikV', 'SouthKorea', 'Vaccine']",Malaysia
+69775,1.39482e+18,nstworld singapor authoris use pfizerbiontech covid vaccin teenag age 12 15 offici,Neutral,"['NSTworld', 'Singapore', 'PfizerBioNTech', 'Covid', 'vaccine']",Malaysia
+69802,1.39445e+18,nstworld eu drug agenc approv storag pfizerbiontech coronaviru vaccin fridg,Positive,"['NSTworld', 'PfizerBioNTech', 'coronavirus', 'vaccine']",Malaysia
+70384,1.39561e+18,someth fishi go penang yongcheekong sinovac scam sabah china hongkong vaccin,Negative,"['Penang', 'YongCheeKong', 'Sinovac', 'Scam', 'Sabah', 'China', 'HongKong', 'Vaccine']",Malaysia
+70427,1.39531e+18,man claim sabah businessman offer donat two million sinovac vaccin dose penang insist,Neutral,"['Sabah', 'Sinovac']",Ipoh Malaysia
+70441,1.39528e+18,say health ministri state anyth bogu donor reject offer two million,Negative,,Malaysia
+70451,1.39524e+18,vaccin econom cost 1 dose sinovac covid19 vaccin malaysia reportedli rm 190 person need 2,Neutral,"['Sinovac', 'COVID19', 'Malaysia']",Malaysia
+70482,1.395e+18,nstnation come fire controversi offer allegedli bogu privat compani donat two,Negative,['NSTnation'],Malaysia
+70492,1.39494e+18,chief minist abang johari openg say 500000 dose bought first phase rest follow,Neutral,,"Kuala Lumpur, Malaysia "
+70494,1.39494e+18,sinovac vaccin offer penang scam khairi citf tmrnew,Negative,"['Sinovac', 'Penang', 'CITF', 'TMRNews']",Malaysia
+70495,1.39493e+18,vaccin minist say vaccin rate rise selangor wait order sinovac,Neutral,,Malaysia
+70505,1.39492e+18,nstnation offer donat two million dose sinovac covid19 vaccin privat compani penang,Neutral,"['NSTnation', 'Sinovac', 'Covid19', 'vaccine', 'Penang']",Malaysia
+70507,1.39491e+18,malaysia one would think fill finish form technolog transfer that fanci term,Neutral,,Malaysia
+70539,1.39463e+18,typo poster di ata ni yg betul 500 pax rm 150person less 500 pax rm170person nak ingatkan mi,Neutral,,Malaysia
+70570,1.39448e+18,bukit mertajam mp steven sim question sarawak receiv approv procur vaccin penang,Positive,,Malaysia
+70606,1.39419e+18,nstnation govern set ramp covid19 nation immunis programm arriv,Neutral,"['NSTnation', 'Covid19']",Malaysia
+70612,1.39417e+18,flight carri fourth batch sinovac covid19 vaccin cambodia purchas chines biophar,Neutral,,"Selangor, Malaysia"
+70617,1.39413e+18,sarawak receiv 500000 dose sinovac vaccin week read sarawak covid19 vaccin sinovac,Neutral,"['Sarawak', 'COVID19', 'vaccines', 'Sinovac']",Malaysia
+70646,1.3938e+18,studi 128000 jakarta health worker releas wednesday found sinovac vaccin also known coronavac,Neutral,,"Selangor, Malaysia"
+70653,1.39374e+18,sarawak receiv 500000 dose sinovac vaccin week vaccin tmrnew,Neutral,"['Sarawak', 'Sinovac', 'Vaccines', 'TMRNews']",Malaysia
+70663,1.39346e+18,icymi pharmaniaga bhd begun distribut first batch fill finish sinovac covid19 vaccin,Neutral,"['ICYMI', 'Pharmaniaga', 'Sinovac', 'Covid19', 'vaccines']",Malaysia
+70665,1.39345e+18,someon give explan putrajaya highest peopl vaccin selangor kuala lumpu,Neutral,,Malaysia
+70671,1.39342e+18,icymi china sinovac shot seen highli effect real world studi covid19 vaccin sinovac,Positive,"['ICYMI', 'COVID19', 'Vaccine', 'Sinovac']",Malaysia
+70672,1.39339e+18,life serrana small town locat southeast state sao paulo brazil return normal thank,Positive,,"Selangor, Malaysia"
+70686,1.39314e+18,batch produc valid process good manufactur practic unit nation pha,Positive,,Malaysia
+71405,1.39485e+18,bewar sheep fulli vaccin singapor still infect pfizervaccin pfizer modernavaccin moderna,Negative,"['PfizerVaccine', 'Pfizer', 'modernavaccine', 'Moderna']",Malaysia
+71696,1.39456e+18,dont worri mashablesea scienc pfizer moderna vaccin b1617,Positive,"['MashableSEA', 'Science', 'Pfizer', 'Moderna', 'Vaccines', 'B1617']",Malaysia
+71766,1.39446e+18,labbas studi found vaccin antibodi weaker variant protect abi,Negative,,"Kuala Lumpur, Malaysia "
+76147,1.39555e+18,compani page today duopharma execut deal sputnikv sukuk yield movement cor,Neutral,"['Companies', 'Duopharma', 'SputnikV', 'Sukuk']",Malaysia
+76149,1.39555e+18,group work close rdif gamaleya institut respons npra review co,Neutral,,Malaysia
+77845,1.39311e+18,sputnikv offici india see improv largestvaccinedr sputnikvaccin,Positive,"['SputnikV', 'LargestVaccineDrive']",Malaysia
+78327,1.39672e+18,dhlexpress ramp covid19 vaccin deliveri worldwid 200 million dose transport,Neutral,,Malaysia
+78380,1.39606e+18,taiwan impli china blame earlier fail deal biontech fmtnew taiwan fosun,Negative,"['FMTNews', 'Taiwan', 'Fosun']",Malaysia
+78528,1.39681e+18,nstnation vaccin requir show syring fill prescrib quantiti covid19,Neutral,"['NSTnation', 'Covid19']",Malaysia
+78535,1.39679e+18,nstnation penang polic rule possibl record chief minist chow kon yeow statement,Neutral,"['NSTnation', 'Penang']",Malaysia
+78547,1.39677e+18,makteh geng antivac mana pleas come havent take part get vaccin caus line waitin,Positive,,"Kedah, Malaysia"
+78556,1.39675e+18,first dose done dad arriv earli would need wait outsid bring small chair,Neutral,,Malaysia
+78603,1.39667e+18,pharmaniaga aim doubl vaccin output august tmrnew pl covid19 sinovac,Positive,"['Pharmaniaga', 'vaccine', 'TMRnews', 'PLS', 'COVID19', 'Sinovac']",Malaysia
+78607,1.39665e+18,like parent prefer sinovac astrazeneca peopl said choos,Positive,"['Sinovac', 'AstraZeneca']","Penang, Malaysia"
+78652,1.39652e+18,got vaccin day ago didnt tweet vaccin work sinovac vaccin sinopharm,Neutral,"['Sinovac', 'vaccinated', 'sinopharm']",Pakistan-Malaysia
+78696,1.39648e+18,sinovac mother pfizer father alhamdulillah,Neutral,"['Sinovac', 'Pfizer', 'Alhamdulillah']",Malaysia
+78703,1.39647e+18,pharmaniaga lifesci sdn bhd seek increas product capabl suppli four,Positive,,"Selangor, Malaysia"
+78771,1.39643e+18,say issu suppli shortag pharmaniaga assist exist plant mnow,Negative,['MNow'],"Kuala Lumpur, Malaysia "
+78789,1.39642e+18,nstnation govern acquir total 82 million dose sinovac vaccin end june w,Neutral,"['NSTnation', 'Sinovac', 'vaccine']",Malaysia
+78812,1.39639e+18,pharmaniaga berhad suppli 38 million sinovac vaccin dose facil end next month,Neutral,,"Selangor, Malaysia"
+78893,1.39604e+18,stay updat global covid19 index find covid19 covid coronaviru,Neutral,"['COVID19', 'covid', 'coronavirus']","Kuala Lumpur, Malaysia"
+79261,1.39663e+18,case appear mild clear link establish moment mnow covid19 heartissu vaccin,Positive,"['MNow', 'Covid19', 'HeartIssues', 'Vaccine']","Kuala Lumpur, Malaysia "
+79594,1.39636e+18,askmani covid19 vaccin size shot astrazeneca pfizerbiomtech sinovac sputnik v moderna joh,Neutral,['askmani'],"Kuala Lumpur, Malaysia"
+79604,1.39634e+18,raishussin precis also includ bad press given astrazeneca british vs moderna vs pfizerbiontech,Negative,"['AstraZeneca', 'Moderna', 'PfizerBioNTech']",Malaysia
+81094,1.39672e+18,vaccin way move troubl mumbai receiv four propos sputnikv hope bmc sp,Positive,['SputnikV'],"Johore, Malaysia"
+81097,1.39671e+18,sputnikv regist russia 11th august havent start product till obviou b,Neutral,['SputnikV'],"Johore, Malaysia"
+81475,1.39786e+18,nstnation vaccin rate expect increas 150000 inject day june nip vaccin,Positive,"['NSTnation', 'NIP', 'Vaccination']",Malaysia
+81485,1.39778e+18,86 year young mama second dose pfizerbiontech comirnati vaccin digit vaccin cert,Negative,"['PfizerBioNTech', 'Comirnaty']",Malaysia
+81489,1.39773e+18,malaysian love care elder good children filial pfizervaccinemi pfizerbiontech,Positive,"['pfizervaccinemy', 'PfizerBioNTech']",Malaysia
+81511,1.39742e+18,promis mashablesea scienc studi pfizerbiontech astrazeneca,Positive,"['MashableSEA', 'Science', 'Study', 'PfizerBioNTech', 'AstraZeneca']",Malaysia
+81838,1.39824e+18,china sinopharm publish await covid vaccin studi detail tmrworld covid19,Negative,"['Sinopharm', 'Vaccine', 'TMRworld', 'COVID19']",Malaysia
+81930,1.39791e+18,kanger intern appoint sole distributor chinamad vaccin subject approv nation pharma,Positive,,Malaysia
+82149,1.39965e+18,sinovac shot control covid19 brazil town 75 cover tmrworld serrana vaccin,Neutral,"['Sinovac', 'COVID19', 'Brazil', 'TMRworld', 'Serrana', 'Vaccinated']",Malaysia
+82171,1.39956e+18,vaccin develop sinovac biotech effect control covid19 massinocul studi sma,Positive,,"Selangor, Malaysia"
+82172,1.39956e+18,dont choic unfortun mashablesea cultur pfizer sinovac philippin vaccin,Positive,"['MashableSEA', 'Culture', 'Pfizer', 'Sinovac', 'Philippines', 'Vaccine']",Malaysia
+82206,1.39934e+18,med prescrib prochlorperazin maleat sister specialist medic doctor said need ambil sebab,Negative,,Malaysia
+82208,1.39934e+18,lepastu dok panic pulak stress takut kena cucuk teru bp pun sama naik meroket anyway here photo,Negative,,Malaysia
+82211,1.39934e+18,kena cucuk vaksin sinovac 2nd dose next month side effect postvac well mom sh,Positive,['Sinovac'],Malaysia
+82212,1.39934e+18,sugar blood read makin naik doc kkm staff decid send emerg,Negative,,Malaysia
+82214,1.39934e+18,right took jab said head spin gag amp end doc fulli bodi c,Neutral,,Malaysia
+82215,1.39934e+18,mom took jab first fine huge scene made specialist,Positive,,Malaysia
+82216,1.39933e+18,appoint take vacc stadium indera mulia ipoh around 3330pm everyth goin smooth,Neutral,,Malaysia
+82234,1.39928e+18,nstnation senior citizen high spirit receiv vaccin malaysia intern tra,Neutral,['NSTnation'],Malaysia
+82255,1.39923e+18,nstnation malaysia intern trade amp exhibit centr mitec expand transform mega,Neutral,"['NSTnation', 'Mitec']",Malaysia
+82256,1.39923e+18,covid19 relat death among uruguayan adult age 1870 fulli vaccin chines compani sinov,Neutral,,"Selangor, Malaysia"
+82262,1.39921e+18,pharmaniaga forese better perform sinovac suppli tmrnew tmrphoto malaysia vaccin,Positive,"['Pharmaniaga', 'Sinovac', 'TMRnews', 'TMRphoto', 'Malaysia', 'Vaccine']",Malaysia
+82288,1.39901e+18,pharmaniaga_bhd plan import 10 million dose sinovac covid19 finish vaccin china,Neutral,,Malaysia
+82312,1.39893e+18,nstnation govern discuss saudiarabia allow malaysian receiv sinovac vaccin,Positive,"['NSTnation', 'government', 'SaudiArabia', 'Sinovac']",Malaysia
+82314,1.39892e+18,vaccin minist khairi jamaluddin said give peopl option could slow process prioriti,Positive,,Malaysia
+82332,1.39883e+18,public support nation vaccin programm help achiev herd immun soonest fmtnew,Positive,['FMTNews'],Malaysia
+82359,1.3986e+18,parent sinovac shot,Neutral,['Sinovac'],Malaysia
+82370,1.39857e+18,serum neutralis activ sarscov2 variant elicit coronavac sinovac,Neutral,['Sinovac'],Malaysia
+82389,1.3985e+18,icymi pharmaniaga sinovac suppli state privat firm june tmrnew malaysia vaccin,Neutral,"['ICYMI', 'Pharmaniaga', 'Sinovac', 'TMRNews', 'Malaysia', 'Vaccine']",Malaysia
+82427,1.39822e+18,receiv first dose covid19 vaccin today updat time time covid19vaccin sinovac,Neutral,"['COVID19Vaccination', 'Sinovac']","Sarawak, Malaysia"
+82433,1.3982e+18,nstnation pharmaniaga bhd expect suppli sinovac vaccin privat sector state govern,Neutral,"['NSTnation', 'Pharmaniaga', 'Sinovac', 'vaccine']",Malaysia
+82441,1.39818e+18,pharmaniaga sinovac suppli state privat firm june tmrnew malaysia covid19 vaccin,Neutral,"['Pharmaniaga', 'Sinovac', 'TMRNews', 'Malaysia', 'COVID19', 'Vaccine']",Malaysia
+82442,1.39817e+18,least receiv good news today tok 83yo abah 69yo mom 68yo amp pakcik 60 alreadi done w fi,Positive,,"Kedah, Malaysia"
+82475,1.39793e+18,sinovac biotech ltd confirm pharmaniaga berhad sole distributor covid19 vaccin malay,Neutral,,"Selangor, Malaysia"
+82477,1.39791e+18,nstnation amidst claim muslim recipi given pfizer vaccin nonmuslim,Neutral,['NSTnation'],Malaysia
+82491,1.39788e+18,12 million dose sinovac 22 million dose pfizerbiontech 12 million dose astrazeneca,Neutral,,Malaysia
+82523,1.39774e+18,pharmaniaga import 10m dose sinovac vaccin tmrnew tmrphoto,Neutral,"['Pharmaniaga', 'Sinovac', 'TMRNews', 'TMRPhoto']",Malaysia
+82528,1.39772e+18,pharmaniaga berhad confid suppli around 86 million dose sinovac covid19 vaccin,Positive,,"Selangor, Malaysia"
+82529,1.39772e+18,pharmaniaga wholli own subsidiari pharmaniaga lifesci sdn bhd pl readi ramp product,Positive,,"Selangor, Malaysia"
+82557,1.39754e+18,pharmaniaga berhad today said receiv lot interest state govern privat parti procu,Positive,,"Selangor, Malaysia"
+82572,1.39748e+18,worri fact sinovac vaccin come tong drum china bottl pharmaniagap,Negative,,Malaysia
+82635,1.39712e+18,suspect took 1000 dose made china sinovac prison quota offer buyer,Negative,,"Kuala Lumpur, Malaysia "
+82637,1.39711e+18,nstnation apart pass multipl test khairi said data report need submit npra befo,Neutral,['NSTnation'],Malaysia
+82639,1.39711e+18,kelantan receiv 40000 dose sinovac vaccin thursday said kelantan health depart director dat,Neutral,,"Selangor, Malaysia"
+82642,1.39711e+18,alleg sinovac covid19 vaccin bottl malaysia inferior one produc china,Negative,,"Selangor, Malaysia"
+82672,1.39705e+18,dap veteran say khairi jamaluddin approv offer yong chee kong make good claim,Positive,,"Kuala Lumpur, Malaysia "
+84290,1.39721e+18,nstworld american biotech firm moderna said trial shown covid19 vaccin highli effect,Positive,"['NSTworld', 'Moderna', 'Covid19', 'vaccine']",Malaysia
+84326,1.3972e+18,moderna inc said phase 23 studi covid19 vaccin mrna1273 found safe effect,Positive,,India/Malaysia
+87792,1.39963e+18,nstnation reportedli one three vaccin world efficaci rate 90 per cent,Neutral,['NSTnation'],Malaysia
+87810,1.39962e+18,duopharma confirm 64 mil dose suppli sputnikv vaccin tmrnew,Neutral,"['Duopharma', 'SputnikV', 'vaccine', 'TMRNews']",Malaysia
+88455,1.3979e+18,jkjavmi news sputnik v vaccin malaysia get covid19vaccin sputnikv,Neutral,"['COVID19Vaccination', 'SputnikV']","Kuala Lumpur, Malaysia"
+88461,1.39789e+18,namast sputnikv welcom india,Positive,['SputnikV'],Malaysia
+88885,1.39696e+18,studi confirm immun develop given shot neutralis strain even first dose,Negative,,Malaysia
+88964,1.40077e+18,father 70 taken first dose pfizerbiontech today thank jkjavmi,Positive,['PfizerBioNTech'],Malaysia
+88984,1.40067e+18,drewlim8 edwinwkf siriuslycold taken astrazeneca worri part pfizerbiontech,Negative,['PfizerBioNTech'],Malaysia
+89062,1.40068e+18,move make third covid shot endors countri fmtnew covid19 vietnam sinopharm,Positive,"['FMTNews', 'Covid19', 'Vietnam', 'Sinopharm']",Malaysia
+89290,1.4007e+18,pharmaniaga berhad alreadi produc 25 million fill finish sinovac covid19 vaccin dose may 31,Neutral,,"Selangor, Malaysia"
+89300,1.40069e+18,5he effect mass vaccin get registet sinovac pfizer astrazeneca khairykj jkjavmi,Neutral,"['vaccination', 'sinovac', 'pfizer', 'astrazeneca']",Malaysia
+89305,1.40067e+18,alhmadullilah mum final receiv first vaccin dose long anxiou wait jkjavmi khairykj,Negative,,"Kuala Lumpur, Malaysia"
+89374,1.4004e+18,im done first sinovac vaccin covid19vaccin sinovac,Neutral,"['COVID19Vaccine', 'sinovac']",Malaysia
+89417,1.40031e+18,alhamdulillah dah siap vaksin bah today birthday happi birthday anyway thank abg ijam,Positive,,"Kuala Lumpur Federal Territory, Malaysia"
+89419,1.40031e+18,belov parent 70 high risk dah vacc last monday whole thread med prescrib,Positive,,Malaysia
+89429,1.40029e+18,one step closer first dose sinovac,Neutral,['Sinovac'],Malaysia
+89604,1.40002e+18,one covid19 patient critic condit dr geraldo cesar rei clinic serrana citi almo,Negative,,"Selangor, Malaysia"
+89614,1.40001e+18,china sinovac shot clear wider global use tmrworld covid19 vaccin,Positive,"['Sinovac', 'WHO', 'TMRworld', 'COVID19', 'Vaccine']",Malaysia
+89661,1.39998e+18,receiv 1st dose vaccin today sinovac,Neutral,['Sinovac'],Malaysia
+89667,1.39997e+18,approv emerg use cgtnoffici sinovac,Positive,['Sinovac'],"Kuala Lumpur, Malaysia"
+89727,1.39992e+18,nstbusi pharmaniaga bhd latest contract suppli seven million dose sinovac covid19 vaccin gover,Neutral,"['NSTbusiness', 'Pharmaniaga', 'Sinovac', 'Covid19']",Malaysia
+89752,1.3999e+18,well good news right sinovac vaccin,Positive,"['Sinovac', 'Vaccine']",Perlis Malaysia 
+89755,1.3999e+18,pharmaniaga suppli 7m dose sinovac state govt glc privat sector tmrnew tmrphoto vaccin,Neutral,"['Pharmaniaga', 'Sinovac', 'TMRNews', 'TMRPhoto', 'Vaccine']",Malaysia
+89757,1.3999e+18,world health organ approv china sinovac covid19 vaccin emerg use,Positive,,"Selangor, Malaysia"
+89763,1.39989e+18,dad first jab vaccin sinovac kitajagakita firstdos 1june covidvaccin,Neutral,"['Sinovac', 'KitaJagaKita', 'firstdose', '1june', 'CovidVaccine']",Malaysia
+89908,1.39976e+18,who list open door jab enter covax global vaccineshar scheme aim provid e,Neutral,,"Kuala Lumpur, Malaysia "
+89994,1.39974e+18,valid china sinovac covid19 vaccin emerg use,Negative,"['Sinovac', 'COVID19']",Kuala Lumpur Malaysia
+90012,1.39974e+18,dr adham baba say help countri achiev herd immun quickli dradhambaba mnow vaccin,Positive,"['MNow', 'Vaccine']","Kuala Lumpur, Malaysia "
+90021,1.39972e+18,pharmaniaga berhad suppli sinovac covid19 vaccin state govern governmentlink compani glc,Neutral,,"Selangor, Malaysia"
+90025,1.39971e+18,involv three million dose state four million dose privat sector glc say minist,Neutral,,Malaysia
+90028,1.39969e+18,pharmaniaga berhad receiv request total seven million coronavac covid19 vaccin dose pri,Neutral,,"Selangor, Malaysia"
+90088,1.40063e+18,16yearold boy given moderna jab instead pfizerbiontech vaccin approv age group,Positive,,"Kuala Lumpur, Malaysia "
+90316,1.40032e+18,khairi jamaluddin say may negoti drug maker long vaccin approv regula,Positive,,Malaysia
+93463,1.4012e+18,miss news earlier cant wait announc hope go us home b,Positive,,"Kuala Lumpur, Malaysia"
+93475,1.40108e+18,nstworld britain medicin regul said pfizerbiontech vaccin safe adolesc age 12 15,Positive,"['NSTworld', 'Britain', 'PfizerBioNTech', 'vaccine', 'adolescents']",Malaysia
+93476,1.40106e+18,nstnation govern expect announc wednesday decis administr,Neutral,['NSTnation'],Malaysia
+93477,1.40104e+18,effect get pfizer dose though mashablesea scienc covid19 astrazeneca,Negative,"['MashableSEA', 'Science', 'COVID19', 'AstraZeneca']",Malaysia
+93654,1.40109e+18,nstworld china author emerg use sinovac biotech ltd coronaviru vaccin children becom,Negative,"['NSTworld', 'China', 'Sinovac']",Malaysia
+93693,1.40103e+18,china approv emerg use sinovac biotech covid19 vaccin peopl age three 17 cha,Positive,,"Selangor, Malaysia"
+94703,1.40261e+18,ayush peopl want credibl attack medicin practition start mad,Negative,,"Malacca, Malaysia"
+94934,1.40107e+18,npra approv russianmad vaccin certain data avail data could collect,Positive,,Malaysia
+95028,1.40335e+18,receiv first vaccin dose today cant wait second dose juli 2 via drivethru hope media friend,Positive,,Malaysia
+95038,1.40321e+18,nstworld unit state buy 500 million dose pfizerbiontech vaccin includ 200 million set,Positive,"['NSTworld', 'PfizerBioNTech', 'vaccine']",Malaysia
+95335,1.40218e+18,add 15 million vaccin dose expect come week fmtnew philippin pfizer,Neutral,"['FMTNews', 'Philippines', 'Pfizer']",Malaysia
+95496,1.40332e+18,learn fill finish sinovac covid19 vaccin pharmaniaga lifesci sdn bhd watch virtual tour,Neutral,['Sinovac'],"Selangor, Malaysia"
+95523,1.40325e+18,antivax keep say coronaviru vaccin secretli implant microchip peopl like sinovac,Positive,['Sinovac'],"Kuala Lumpur, Malaysia"
+95534,1.40323e+18,384000 dose sinovac covid19 vaccin part nation covid19 immunis programm rece,Neutral,,"Selangor, Malaysia"
+95593,1.40297e+18,malaysiakini fyi sinovac,Positive,['Sinovac'],"Kuala Lumpur, Malaysia"
+95615,1.40291e+18,well compil articl kohjl regard sinovacvaccin sinovac vaccin efficaci p,Positive,"['Sinovac', 'vaccine']",Malaysia
+95620,1.40289e+18,chief editor dragon success receiv sinovac vaccin 1st dose yesterday kuala lumpur convent,Positive,,"Kuala Lumpur, Malaysia"
+95634,1.40284e+18,hwabeng malaysiakini right dato excel compil koh jun lin malaysiakini det,Positive,,Malaysia
+95670,1.4026e+18,sarawak today receiv anoth batch covid19 vaccin compris 384000 dose sinovac vaccin kuchi,Neutral,,"Selangor, Malaysia"
+95697,1.40249e+18,post withregram greghoh complet 2nd dose let part achiev herd immun,Neutral,,Malaysia
+95764,1.40212e+18,took mil vaccin sinovac msumedicalcentr 40 min well organis must say,Positive,"['Sinovac', 'msumedicalcentre']",Malaysia
+95776,1.40209e+18,sarawak receiv 380000 dose sinovac vaccin wednesday enabl state speed covid19 imm,Neutral,,"Selangor, Malaysia"
+95795,1.40196e+18,cluck kfc_malaysia today got 1st jab sinovac vaccin dewansuara kota semarahan,Neutral,"['Sinovac', 'DewanSuara']","Kota Samarahan, Sarawak, East Malaysia"
+97858,1.40374e+18,saliltripathi peeleraja d_s_thakur bb partner us ocugen seriou sell covaxin us covid19 v,Negative,['Covaxin'],Bharat | Malaysia | Singapore
+98721,1.40339e+18,essenti covaxin bharatbiotech ramp approv global essenti vaccin feel safe amp also fo,Positive,['Covaxin'],"Bangalore, Singapore, Malaysia"
+99381,1.40324e+18,ajay43 veerend24117852 want covaxin free take govern hospit want cu,Positive,['Covaxin'],Bharat | Malaysia | Singapore
+100577,1.4019e+18,nstworld slovakia monday becam second eu member hungari start use russia sputnikv vaccin,Neutral,"['NSTworld', 'Slovakia', 'EU', 'Hungary', 'SputnikV']",Malaysia
+100939,1.40469e+18,proud dad complet 2 dose vaccin dad cute cap sinovac,Positive,['sinovac'],Malaysia
+100967,1.40438e+18,thank saysdotcom writeup thing jinnyboy get peopl vaccin jkjavmi,Positive,,"Kuala Lumpur, Malaysia"
+100978,1.40433e+18,happi note proudli say famili includ inlaw got vaccin cant wait,Positive,,"Kuala Lumpur Federal Territory, Malaysia"
+101016,1.40407e+18,alhamdulillah mommi also done 1st dose vaccin syukuralhamdulillah mommi sinovac vaccin vaksin,Neutral,"['SyukurAlhamdulillah', 'Mommy', 'Sinovac', 'Vaccine', 'Vaksin']",Malaysia
+101032,1.40394e+18,mashablesea cultur philippin covid19 vaccin pfizer sinovac,Neutral,"['MashableSEA', 'Culture', 'Philippines', 'COVID19', 'Vaccine', 'Pfizer', 'Sinovac']",Malaysia
+101093,1.40353e+18,nstnation health expert countri health regulatori bodi studi use sinovac covid19,Neutral,"['NSTnation', 'Sinovac']",Malaysia
+101105,1.40337e+18,alhamdulillah done 1st dose vaccin daddi next mommi turn syukuralhamdulillah daddi sinovac,Neutral,"['SyukurAlhamdulillah', 'Daddy', 'Sinovac']",Malaysia
+103300,1.40575e+18,bore wait turn get stab vaccin shot go first dose vaccin today,Negative,,"Sarawak, Malaysia"
+105105,1.4055e+18,nstnation student sit major examin given prioriti covid19 vaccin,Neutral,"['NSTnation', 'Students', 'examinations', 'Covid19']",Malaysia
+105120,1.40519e+18,nstnation malaysia monitor close mixandmatch vaccin approach astrazeneca first do,Neutral,"['NSTnation', 'Malaysia', 'vaccines', 'AstraZeneca']",Malaysia
+105316,1.40545e+18,hundr indonesian healthcar worker contract covid19 despit sinovac vaccin dozen hospitalis,Neutral,['Sinovac'],Bharat | Malaysia | Singapore
+105317,1.40544e+18,nstnation sabah deputi chief minist datuk seri bungmoktar radin ask feder govern send,Neutral,"['NSTnation', 'Sabah', 'BungMoktar']",Malaysia
+105329,1.40543e+18,staronlin khairykj realli say malaysia enough vaccin cover second,Neutral,,Malaysia
+105337,1.4054e+18,pharmaniaga berhad share bursa malaysia climb earli session today follow report group,Positive,,"Selangor, Malaysia"
+105338,1.4054e+18,offici part 5gang chip one shot one go sinovac vaccin,Neutral,"['Sinovac', 'vaccinated']",Malaysia
+105355,1.40537e+18,pharmaniaga pledg 12m sinovac vaccin suppli juli covid19 tmrnew,Neutral,"['Pharmaniaga', 'Sinovac', 'vaccines', 'Covid19', 'TMRNews']",Malaysia
+105416,1.4051e+18,nstnation chines govern contribut 500000 dose sinovac coronavac vaccin malaysia,Neutral,"['NSTnation', 'Sinovac', 'vaccines']",Malaysia
+105422,1.40509e+18,china agre mean contribut request sinovac,Positive,['Sinovac'],Ipoh Malaysia
+105437,1.40506e+18,pharmaniaga berhad share price rose high rm554 midday wednesday news embark init,Positive,,"Selangor, Malaysia"
+105450,1.40501e+18,suara rakyat sayabelumdivaksin mani regist long time ago appoint yet peopl want get vak,Negative,['SayaBelumDivaksin'],"Selangor, Malaysia"
+105482,1.40471e+18,bravo belov mama vaccin 1stdosecovid19vaccin sinovac getvaccin,Positive,"['vaccinated', '1stdosecovid19vaccine', 'sinovac', 'GetVaccinated']",Malaysia
+105778,1.40501e+18,think sinopharm moderna npra evalu brand govern wan bring malaysia,Neutral,"['Sinopharm', 'Moderna', 'Malaysia']","Melaka, Malaysia "
+109385,1.40681e+18,nstnation vaccin best shield student especi candid sit examin,Positive,"['NSTnation', 'Vaccination', 'students']",Malaysia
+109424,1.40595e+18,nstworld israel receiv return dose pfizer send palestinianauthor,Neutral,"['NSTworld', 'Israel', 'Pfizer', 'PalestinianAuthority']",Malaysia
+109429,1.40581e+18,nstnation parent express relief govern decis inocul student sit,Positive,"['NSTnation', 'Parents', 'students']",Malaysia
+109435,1.40569e+18,govern look possibl use astrazeneca first dose pfizer second,Neutral,,Malaysia
+109506,1.40677e+18,vaccin use chines citizen vietnam vietnames plan work studi china p,Neutral,,"Kuala Lumpur, Malaysia "
+109651,1.40719e+18,got first dose covid vaccin today bukit jalil nation stadium smooth process help friendli,Positive,,Malaysia
+109685,1.407e+18,see surg last two week almost vertic growth well done malaysian well done frontlin well,Positive,,Kuala Lumpur / Ipoh . Malaysia
+109687,1.40698e+18,worri covid19 sinovac vaccin efficaci main purpos vaccin prevent us hospit,Negative,"['COVID19', 'Sinovac', 'vaccine']",Malaysia
+109688,1.40698e+18,post vaccin feel covidvaccin sinovac,Neutral,"['COVIDVaccination', 'Sinovac']",Malaysia
+109690,1.40698e+18,350 indonesian doctor contract covid19 despit vaccin sinovac dozen b,Neutral,"['COVID19', 'Sinovac']","Kuala Lumpur, Malaysia"
+109712,1.40692e+18,alhamdullillah done 1st dose sinovac vaccin kozi squar vaccin far good,Positive,,"Kuching, Sarawak, Malaysia"
+109717,1.40691e+18,first dose sinovac vaccin ppv bukit jalil cucukmyvac sinovac kitamestimenang,Neutral,"['CucukMyVac', 'Sinovac', 'KitaMestiMenang']","Petaling Jaya, Malaysia"
+109718,1.4069e+18,smooth sinovac vaccin experi ppv stadium nasion bukit jalil today kudo jkjavmi khairykj,Positive,,Malaysia
+109749,1.40685e+18,nstnation yong siew yin cheong chee teik 101 look calm assur receiv jab,Positive,['NSTnation'],Malaysia
+109760,1.40681e+18,grandmoth got 1st dose vaccin today let protect love one vaccinationdon,Positive,['vaccinationdone'],"Kuala Lumpur, Malaysia"
+109770,1.40679e+18,grandmoth got vaccin sinovac covid19 covidvaccin,Neutral,"['sinovac', 'COVID19', 'COVIDVaccination']","Kuala Lumpur, Malaysia"
+109780,1.40667e+18,new norm mix vaccin cominarti 2nd dose given sinovac 3 week earlier happen ppv sabah malacca,Neutral,"['vaccination', 'Cominarty', 'Sinovac']",Malaysia
+109817,1.40656e+18,done first dose sinovac,Neutral,['Sinovac'],"Sarawak, Malaysia"
+109888,1.4062e+18,got jab today3 week next jabthen activ 5g microchip sinovac covidvaccin,Neutral,"['Sinovac', 'COVIDVaccination']","Shah Alam, Malaysia"
+109891,1.40619e+18,nstnation estim 600 peopl administ sinovac vaccin vaccin centr ppv,Neutral,"['NSTnation', 'Sinovac']",Malaysia
+109895,1.40619e+18,1st dose sinovac texa instrument ulu klang,Neutral,['sinovac'],"Kuala Lumpur, Malaysia"
+109923,1.40612e+18,done got sinovac never care long got vaccin wait next session fulli vaccin,Negative,,Malaysia
+109940,1.40605e+18,privat clinic select administ govern stock sinovac covid19 vaccin inund call,Neutral,,"Selangor, Malaysia"
+109957,1.40597e+18,jkenney hi jason respect your tri visavi get albertan vaccin mythreeson live amp wor,Positive,['MyThreeSons'],"Kota Samarahan, Sarawak, East Malaysia"
+109991,1.40585e+18,dad got sinovac vaccin day ada naik bengkak dekat muka anybodi els parent experienc,Neutral,['Sinovac'],Malaysia
+110041,1.40574e+18,momma got vaccin today jkjavmi thank arrang thing well organ covidvaccin,Positive,['COVIDVaccination'],Malaysia 
+110078,1.40564e+18,my_sejahtera 1sti got sinovac pleas get pfizer,Positive,"['Sinovac', 'Pfizer']","Kota Samarahan, Sarawak, East Malaysia"
+110092,1.40557e+18,first dose vaccin complet alhamdulillah covid_19 ᴠᴀᴄᴄɪɴᴇᴅᴀʏ 1dosesinovac sinovac,Neutral,"['covid_19', 'ᴠᴀᴄᴄɪɴᴇᴅᴀʏ', '1dosesinovac', 'sinovac']",Malaysia
+110952,1.40653e+18,nstworld number covid19 jab administ china pass 1000000000 mark,Positive,"['NSTworld', 'Covid19', 'China']",Malaysia
+111050,1.40631e+18,booster 3rd shot sinopharm vaccin messag bahrain covid moderna pfizer,Neutral,"['Sinopharm', 'covid', 'moderna', 'pfizer']","Kuala Lumpur, Malaysia"
+111501,1.40557e+18,nstworld eu state must use vaccin option avail fight coronaviru pandem,Negative,"['NSTworld', 'EU', 'vaccine', 'coronavirus']",Malaysia
+114952,1.4073e+18,abudhabi offer pfizer sinopharm covid vaccin tourist tmrworld,Neutral,"['AbuDhabi', 'Pfizer', 'Sinopharm', 'Tourists', 'TMRWorld']",Malaysia
+114990,1.40763e+18,nstnation doctor fine rm5000 session court today default five month jail publishin,Neutral,['NSTnation'],Malaysia
+115002,1.40761e+18,6 hour vaccin symptom sinovac need indoor garden,Neutral,['Sinovac'],"Selangor, Malaysia"
+115023,1.40759e+18,1st dose done firstdosedon 1stdosedon ᴠᴀᴄᴄɪɴᴇᴅᴀʏ vaccinationdon sunnyday hotday feelgood,Neutral,"['firstdosedone', '1stdosedone', 'ᴠᴀᴄᴄɪɴᴇᴅᴀʏ', 'vaccinationdone', 'sunnyday', 'hotday', 'feelgood']",Malaysia
+115037,1.40756e+18,got 1st dose sinovac yesterday side effect balik tu lapar gila pastu sleepi af sampai,Negative,['SinoVac'],"Sarawak, Malaysia"
+115055,1.40753e+18,long wait vaccin phase 3 nation immun program pick final ive ju,Neutral,,"Kuala Lumpur,Malaysia"
+115084,1.40741e+18,funniest best interpret way covidvaccin work astrazeneca sinovac pfizer,Positive,"['CovidVaccine', 'AstraZeneca', 'Sinovac', 'Pfizer']",Malaysia
+115102,1.40733e+18,fatigu one post vaccin side effect sinovac,Negative,['Sinovac'],Malaysia
+115126,1.40726e+18,bruh got first dose sinovac amp feel kinda lit,Positive,['Sinovac'],"Sarawak, Malaysia"
+115129,1.40725e+18,yeayi done 1st dose sinovac,Neutral,['Sinovac'],Malaysia
+117752,1.4105e+18,vaccin coordin minist khairi jamaluddin say decis reach yesterday follow meet,Positive,,Malaysia
+117770,1.41015e+18,vaccin minist khairi jamaluddin said administ astrazeneca given vaccin th,Neutral,,Malaysia
+117782,1.40965e+18,jkjavmi khairykj reason behind disallow us choos poison put bodi mani w,Negative,,Malaysia
+117811,1.40871e+18,nstnation pregnant women gestat period 14 33 week given prioriti receiv,Neutral,"['NSTnation', 'Pregnant']",Malaysia
+118174,1.41059e+18,done 1st dose sinovac ppv bukit jalil superfast servic superfun vaccin ms zana n team thank u,Positive,['sinovac'],"Kuala Lumpur, Malaysia"
+118175,1.41059e+18,got 1st dose vaccin sinovac ppv stadium bukit jalil today sekian lama tunggu alhamdulillah smooth,Neutral,['sinovac'],Malaysian
+118190,1.41051e+18,journey begin see ill abl speak mandarin im vaccinationday sinovac,Negative,"['vaccinationday', 'sinovac']",Malaysia
+118204,1.41047e+18,thank god parent sudah di vaksin sinovaccin sinovac,Positive,"['SINOVACcinated', 'Sinovac']","Kuching, Sarawak. Malaysia"
+118264,1.41018e+18,slept cardboard box wait line mashablesea cultur singapor sinovac,Neutral,"['MashableSEA', 'Culture', 'Singapore', 'Sinovac']",Malaysia
+118285,1.41015e+18,full two dose coronavac covid19 vaccin produc chines compani sinovac produc strong antibo,Positive,,"Selangor, Malaysia"
+118368,1.40986e+18,meanwhil 1400 litr bulk sinovac covid19 vaccin arriv safe today yet reg,Positive,,"Selangor, Malaysia"
+118381,1.40983e+18,anoth shipment covid19 vaccin sinovac deliv success kul via cathay pacif cx725,Positive,,"Sepang, Malaysia"
+118425,1.40974e+18,khairykj care elabor vaccin malaysia astrazeneca pfizervaccin sinovac,Positive,"['vaccination', 'Malaysia', 'AstraZeneca', 'PfizerVaccine', 'Sinovac']","Kuala Lumpur, Malaysia"
+118433,1.4097e+18,newsbfm indonesia statu 12 million jabsday 700k help variou sector includ,Positive,,Kuala Lumpur / Ipoh . Malaysia
+118488,1.40948e+18,appa got 2nd shot sinovac,Neutral,['Sinovac'],"Malaysia, 🇲🇾"
+118499,1.40946e+18,ada bodyguard harinih uoll thank mommi teman gi vac harinih love syukuralhamdulillah,Positive,['SyukurAlhamdulillah'],Malaysia
+118505,1.40945e+18,vacfluenc lolmi vaccin adventur thank selangkah selcaremi selcar,Positive,"['selcaremy', 'selcare']",Malaysia
+118506,1.40945e+18,sirim bhd conduct variou level test valid process ensur safe efficaci fin,Positive,,"Selangor, Malaysia"
+118516,1.40943e+18,hi uollssss mco duduk rumah jerawat daki cantik flawless beauti amp magic 1 tub,Positive,,Malaysia
+118524,1.40941e+18,indonesia food drug monitor agenc bpom recommend covid19 jab children young 12,Positive,,"Selangor, Malaysia"
+118542,1.40938e+18,done first jab best friend kudo frontlin patienc toler,Positive,,Malaysia
+118585,1.40909e+18,done first dose sinovac repost,Neutral,"['sinovac', 'Repost']",Malaysia
+118608,1.40902e+18,first dose sinovac bismillah,Neutral,['Sinovac'],"Sarawak, Malaysia"
+118620,1.40899e+18,sinovac covid19 vaccin success deliv ppv bukit jawi golf resort pulau pinang 2162021,Positive,,"Selangor, Malaysia"
+118626,1.40897e+18,peopl vaccin still ok want jog la workout la cycl laafter sinovac yesterday,Positive,['sinovac'],Malaysia
+118631,1.40895e+18,13 hour postsinovac bukit jalil ppv im hungri timee sinovac bukitjalil vaccin,Neutral,"['sinovac', 'bukitjalil', 'vaccine']",Malaysia
+118663,1.40873e+18,ppvaa post withregram apyatul 26 june 2021 done 1st dose covid19malaysia pkp3 sinovac,Neutral,"['PPVAA', 'covid19malaysia', 'pkp3', 'sinovac']",Malaysia
+118680,1.40869e+18,nstworld dozen fulli vaccin doctor die covid19 indonesia medic associ said,Negative,"['NSTworld', 'vaccinated', 'Covid19', 'Indonesia']",Malaysia
+118681,1.40869e+18,thank god 1st dose sinovac vaccin kitajagakita sinovac covidfight,Positive,"['KitaJagaKita', 'Sinovac', 'covidfighter']","Kuching, Sarawak. Malaysia"
+118692,1.40866e+18,nstnation total 109607 pregnantwomen nationwid regist covid19 nation immunis program,Neutral,"['NSTnation', 'pregnantwomen', 'Covid19']",Malaysia
+118726,1.4086e+18,astrazeneca sinovac covid19 vaccin deem suitabl health ministri administ,Neutral,,"Selangor, Malaysia"
+118747,1.40844e+18,jkjav say studi shown pfizer astrazeneca sinovac vaccin suitabl group,Neutral,,Malaysia
+118777,1.40835e+18,final got first vaccin dose today vaccinationdon sinovac,Neutral,"['vaccinationdone', 'sinovac']","Sibu, Sarawak Malaysia"
+118778,1.40835e+18,final got first vaccin dose today vaccinationdon sinovac,Neutral,"['vaccinationdone', 'sinovac']","Sibu, Sarawak Malaysia"
+118803,1.40829e+18,4 day sinovac first dose still cant gain full momentum feel much better aliv,Positive,,"Petaling Jaya, Malaysia"
+118807,1.40828e+18,see someon without smile give one smile sunnah im done mummi alhamdulillah,Positive,['Alhamdulillah'],"Kuala Lumpur Federal Territory, Malaysia"
+118809,1.40828e+18,308 health worker vaccin sinovac coronavac vaccin kudu central java district recen,Neutral,,"Selangor, Malaysia"
+118852,1.40805e+18,im 1st dose vaccin sinovac,Neutral,['Sinovac'],"Selangor, Malaysia"
+118862,1.40802e+18,sinovac im vaccin 2nd dose 3 week vaccin sinovac mysejahtera,Neutral,"['Vaccinated', 'sinovac', 'mysejahtera']",Malaysia
+118873,1.408e+18,took first dose sinovac ppv_stadiumnasion yesterday done less 30 min effici,Positive,"['Sinovac', 'ppv_stadiumnasional']","Kuala Lumpur, Malaysia "
+118876,1.40799e+18,got 1st dose vaccin pleas get dose vaccin earliest getvaccin sinovac,Positive,"['GetVaccinated', 'SINOVAC']","Kuala Lumpur, Malaysia"
+118914,1.40789e+18,malaysia egypt collabor promot sustain post covid19 pandem recoveri specif,Positive,,Malaysia
+118966,1.4077e+18,look like your wait either pfizerbiontech sinovac vaccin didnt take opportun regist,Positive,"['PfizerBiontech', 'Sinovac']","Kuala Lumpur, Malaysia"
+118971,1.40769e+18,man run clinic charg spread fals news via video post facebook fmtnew,Negative,['FMTNews'],Malaysia
+118975,1.40769e+18,im done 1st dose vaccin 2nd dose 14th juli sinovac malaysiavaccin,Neutral,"['Sinovac', 'MalaysiaVaccine']","Kuala Lumpur , Malaysia"
+119075,1.41059e+18,european medicin agenc say four vaccin approv european union pfizer moderna,Positive,"['vaccines', 'Pfizer', 'Moderna']","Kuala Lumpur, Malaysia "
+119215,1.4104e+18,nstworld germani curevac said final trial result show coronaviru vaccin efficaci rate,Neutral,"['NSTworld', 'Germany', 'CureVac', 'coronavirus', 'vaccine']",Malaysia
+119562,1.41009e+18,13 year old boy die 3 day covid19 vaccin video diarilockdown myocard,Neutral,"['COVID19', 'Vaccine', 'DiariLockdown', 'Myocarditis']",Malaysia
+119922,1.4099e+18,nstworld moderna shot fourth vaccin approv new delhi,Positive,"['NSTworld', 'Moderna', 'vaccine']",Malaysia
+120012,1.40987e+18,shot fourth authoris covishield covaxin sputnik v fmtnew india moderna vaccin,Neutral,"['FMTNews', 'India', 'Moderna', 'Vaccine']",Malaysia
+125209,1.40988e+18,jab previous found almost 92 effect origin strain covid19 fmtnew sputnikv,Positive,"['FMTNews', 'SputnikV']",Malaysia
+125683,1.4086e+18,sputnik v sinovac vaccin roll review process ema step prior,Neutral,,"Kuala Lumpur, Malaysia "
+125819,1.40805e+18,first batch sputnikv vaccin deliv egypt,Neutral,"['SputnikV', 'Egypt']","Kuala Lumpur, Malaysia"
+125893,1.40771e+18,who inspect identifi issu traceabl identif vaccin batch rais concern,Neutral,,"Kuala Lumpur, Malaysia "
+125968,1.4156e+18,dekat mata negara luar proud malaysia read sinovac pfizer dont choos get,Positive,"['Sinovac', 'pfizer']",Malaysia
+125970,1.41515e+18,late parti thank still sinovac dah boleh pasang lagu raya,Positive,['Sinovac'],"Kuala Lumpur, Malaysia"
+126638,1.4152e+18,choos vaccin covidvaccin malaysia covaxin kkm awaninew,Neutral,"['CovidVaccine', 'Malaysia', 'Covaxin', 'KKM', 'AWANInews']",Malaysia
+128106,1.41409e+18,askmani vaccin pfizerbiontech 1stdose vaccin covid_19 covid19 vaccin safe get vaccin,Positive,"['askmani', 'PfizerBioNTech', '1stdose', 'vaccine', 'COVID_19']","Kuala Lumpur, Malaysia"
+128168,1.41332e+18,great job team dhlexpress new zealand common fight coronaviru live spirit co,Positive,,Malaysia
+128169,1.41331e+18,addit dose push antibodi level five 10 time higher fmtnew vaccin pfizerbiontech,Neutral,"['FMTNews', 'Vaccine', 'PfizerBiontech']",Malaysia
+128172,1.4133e+18,compani also develop deltaspecif vaccin clinic studi expect begin august,Neutral,"['Delta', 'vaccine']","Kuala Lumpur, Malaysia "
+128173,1.41329e+18,nstworld pfizerbiontech announc would seek regulatori authoris third dose covid19,Neutral,"['NSTworld', 'PfizerBioNTech', 'Covid19']",Malaysia
+128303,1.41626e+18,done 1st dose sinovac,Neutral,['Sinovac'],"Sabah, Malaysia"
+132455,1.41524e+18,shot shot 2nd dose done fullyvaccin pfizerbiontech vaccin,Neutral,"['fullyvaccinated', 'pfizerbiontech', 'vaccinated']",Malaysia
+132677,1.41454e+18,gavi say covax expect abl distribut two billion dose earli 2022 includ 18 billion,Neutral,['Covax'],"Kuala Lumpur, Malaysia "
+132696,1.41442e+18,nstregion vaccin price full dose china made sinopharm covid19 vaccin set 879140 rupia,Neutral,"['NSTregion', 'Sinopharm']",Malaysia
+132702,1.41627e+18,retweet sinovacteam sinovac let see,Neutral,"['SinovacTeam', 'Sinovac']","Penang,Malaysia"
+132727,1.41579e+18,12 hour post vaccin headach feel like want puke peopl say sinovac strong,Negative,['sinovac'],Malaysia
+132736,1.41571e+18,khairi sinovac vaccin remov nation immunis rollout,Neutral,['Sinovac'],"Kuala Lumpur, Malaysia"
+132738,1.41569e+18,true one good thing come explos daili infect number break vacci,Positive,,"Kuala Lumpur, Malaysia"
+132757,1.41568e+18,hi guy need help pleas check peopl around us need especi untuk golongan oku jom bantu seb,Positive,,Malaysia
+132761,1.41568e+18,total cumul vaccin dose administ date 14th juli 2021 covid19 vaccin staysaf,Neutral,"['COVID19', 'Vaccination', 'StaySafe']",Malaysia
+132783,1.41563e+18,kelantan govern said use chines made sinovac covid19 vaccin coronaviru,Neutral,,Malaysia
+132802,1.41561e+18,1st dose sinovac lindungdirilindungsemua,Neutral,"['Sinovac', 'LindungDiriLindungSemua']",Malaysia
+132812,1.41559e+18,first jab sinovac 5g kinilebihlaju covax,Neutral,"['Sinovac', '5G', 'kinilebihlaju', 'COVAX']","Selangor, Malaysia"
+132817,1.41559e+18,side effect sinovac,Negative,['sinovac'],Malaysia
+132832,1.41556e+18,done 1st jab sinovac,Neutral,['Sinovac'],Malaysia
+132836,1.41555e+18,finish take 1st dose sinovac vaccin mahsaunivcol 12 oclock afternoon appoint,Neutral,['sinovac'],Malaysia
+132840,1.41554e+18,keep memori 15th juli 2021 1stdost sinovac covic19 pkpfasa3 vacsin,Neutral,"['1stdost', 'sinovac', 'covic19', 'pkpfasa3', 'vacsin']","Kedah, Malaysia"
+132843,1.41553e+18,final ive first vaccin jab one step go vaccinationdon ᴠᴀᴄᴄɪɴᴇᴅᴀʏ sayasudahdivakasin,Neutral,"['vaccinationdone', 'ᴠᴀᴄᴄɪɴᴇᴅᴀʏ', 'sayasudahdivakasin']","Malacca, Malaysia"
+132860,1.41549e+18,normal still appetit sinovac,Neutral,['Sinovac'],Malaysia
+132876,1.41534e+18,settl 2nd dose today sinovac jkjavmi hosp naluri,Neutral,['Sinovac'],"Kuala Lumpur, Malaysia"
+132881,1.41532e+18,done 1st dose vaccin sinovac,Neutral,['sinovac'],"Penang, Malaysia"
+132906,1.41526e+18,first dose sinovac,Neutral,['Sinovac'],"Selangor, Malaysia"
+132907,1.41526e+18,first dose check vaksin vaksìncovid19 cucukmysinovac sinovac sccc cucuklah vaccin setia citi conventi,Neutral,"['vaksin', 'vaksìncovid19', 'cucukmysinovac', 'sinovac', 'sccc', 'cucuklah', 'vaccine']","Shah Alam, Malaysia"
+132913,1.41525e+18,done 1st dose plu world cup travel soon thank malaysia airlin surpris delic,Positive,,"Pahang, Malaysia"
+132917,1.41525e+18,2nd dose complet need 3rd dose 2nddosedon 2nddose 2nddosecomplet sinovac sinovac,Neutral,"['2nddosedone', '2nddose', '2nddosecompleted', 'sinovac', 'sinovac']",Malaysia
+132926,1.41523e+18,final vaccin sinovac prefer choic cant choosi given bulk vaccin suppli,Neutral,['Sinovac'],Malaysia
+132929,1.41522e+18,nstbusi pharmaniaga bhd 500000 dose shi deliv contract 12 million dose sinovac,Negative,"['NSTbusiness', 'Pharmaniaga', 'Sinovac']",Malaysia
+132937,1.41521e+18,done 1st jab sinovac,Neutral,['Sinovac'],Malaysia
+132938,1.41521e+18,done first jab sinovac,Neutral,['Sinovac'],Malaysia
+132976,1.41514e+18,yeay done 1st dose sinovac,Neutral,['Sinovac'],Malaysia
+132977,1.41514e+18,done first dose sinovac,Neutral,['sinovac'],"Kuala Lumpur, Malaysia"
+132996,1.4151e+18,sinovac 2nd dose today shall fulli vaccin look notchet vaccin 1030am onward,Neutral,['Sinovac'],"Selangor, Malaysia"
+133041,1.41492e+18,chines vaccin sinovac reject thailand bangkok set administ astrazeneca second jab instead,Negative,"['Chinese', 'SinoVac', 'Thailand', 'Bangkok', 'AstraZeneca']",Malaysia
+133057,1.41489e+18,chriskc_le obvious sinovac,Neutral,['sinovac'],"Kuala Lumpur, Malaysia"
+133064,1.41488e+18,author say mix first dose chinesemad sinovac jab second dose astrazeneca,Neutral,"['Sinovac', 'AstraZeneca']","Kuala Lumpur, Malaysia "
+133074,1.41487e+18,final complet 2nd dose sinovac,Neutral,['sinovac'],Malaysia
+133079,1.41485e+18,complet second dose vaccin offici sinovac clan lol thank ppv uitm super smooth fast,Positive,,"Kuala Lumpur, Malaysia"
+133080,1.41485e+18,first dose done lindungdirilindungsemua sinovac vaccin covidvaccin getvaccin kitajagakita,Neutral,"['LindungDiriLindungSemua', 'Sinovac', 'vaccinated', 'CovidVaccine', 'GetVaccinated', 'KitaJagaKita']","Kuala Lumpur, Malaysia"
+133081,1.41485e+18,yay 1st dose vaccin today klcc convent centr thank god sinc 930am til belum ada side effect 2nd,Positive,,"Kuching, Malaysia"
+133084,1.41485e+18,got first dose vaccin super fast process enter around 230 done 330 friendli frontlin,Positive,,"Kuala Lumpur, Malaysia"
+133108,1.41482e+18,muslim get sinovac amp sinopharm vaccin pleas watch video there good news,Positive,"['Sinovac', 'Sinopharm']",Malaysia
+133120,1.41481e+18,malaysiakini khairykj sinovac vaccin 398 vaccin 204 infect wow effect hahaha,Positive,['sinovac'],"Kuala Lumpur, Malaysia"
+133122,1.41481e+18,newsbfm 88 vaccin 388 vaccin 204 infect sinovac joke,Negative,['SINOVAC'],"Kuala Lumpur, Malaysia"
+133136,1.41479e+18,allahuakhbar get well soon guy idcc cucukmyaz cucukmyaz2 sinovac,Positive,"['IDCC', 'cucukMyAZ', 'cucukMyAZ2', 'Sinovac']","Selangor, Malaysia"
+133142,1.41478e+18,nstnation saudi arabian govern includ sinovac list recognis vaccin gain entri,Positive,"['NSTnation', 'Sinovac']",Malaysia
+133184,1.41462e+18,1st dose done vaccinet 1stdose sinovac,Neutral,"['vaccineted', '1stDose', 'Sinovac']","Selangor, Malaysia"
+133187,1.41461e+18,allow million muslim administ chines vaccin perform haj umra,Positive,['Muslims'],"Kuala Lumpur, Malaysia "
+133191,1.41461e+18,one 1st dose done vaccin sinovac,Neutral,"['vaccination', 'sinovac']","Negri Sembilan, Malaysia"
+133200,1.4146e+18,alhamdulillah well left hand pleas nice tomorrow far fine 2nd dose vaccin,Positive,,"Kuala Lumpur, Malaysia"
+133201,1.4146e+18,go sinovac vaksin myvaksincovid19,Neutral,"['sinovac', 'vaksin', 'MyVaksinCOVID19']","Kuala Lumpur Federal Territory, Malaysia"
+133210,1.41459e+18,yay 1st dose done sinovac vaccinationdon ᴠᴀᴄᴄɪɴᴇᴅᴀʏ vacin vaccinatedandhappi life mylif staysaf,Positive,"['sinovac', 'vaccinationdone', 'ᴠᴀᴄᴄɪɴᴇᴅᴀʏ', 'vacine', 'vaccinatedandhappy', 'life', 'mylife', 'staysafe']",Malaysia & Japan
+133213,1.41459e+18,diari 1st dose sinovac lindungdirilindungsemua,Neutral,"['Sinovac', 'LindungDiriLindungSemua']",Malaysia
+133218,1.41458e+18,vaccin updat today got jab afternoon sinovac 2130 feel sleepi tire sinc around,Negative,,"North Borneo, Malaysia. Earth."
+133222,1.41457e+18,1st dose complet 2nd dose appoint august 2 2021 3 week lindungdirilindungsemua sinovac,Neutral,"['LindungDiriLindungSemua', 'Sinovac']","Kedah, Malaysia"
+133242,1.41456e+18,nstworld two chines vaccin maker sinovac sinopharm agre immedi begin make,Positive,"['NSTworld', 'Chinese', 'vaccine', 'Sinovac', 'Sinopharm']",Malaysia
+133254,1.41455e+18,雪兰莪 sinovac firstdos miecc 11 juli 2021,Neutral,"['雪兰莪', 'Sinovac', 'firstdose', 'miecc']","Selangor, Malaysia"
+133262,1.41455e+18,sinovac 1st dose side effect sore arm feel famish 2 day sinovac 2nd dose side effect sore arm,Negative,,Malaysia
+133269,1.41454e+18,covax receiv 110 million chines covid vaccin dose gavi tmrworld covax sinovac sinopharm,Neutral,"['TMRWorld', 'Covax', 'Sinovac', 'Sinopharm']",Malaysia
+133336,1.41448e+18,good 15minut drive home get 1st sinovac dose stop 99speedmart enjoy ju,Positive,"['Sinovac', '99speedmart']",Malaysia
+133337,1.41447e+18,done first dose vaccin sinovac vaccin,Neutral,"['Sinovac', 'vaccinated']","Selangor, Malaysia"
+133368,1.41442e+18,second dose vaccin grandmoth complet fullyvaccin sinovac lindungdirilindungsemua,Neutral,"['FullyVaccinated', 'Sinovac', 'LindungDiriLindungSemua']","Kuala Lumpur, Malaysia"
+133371,1.41442e+18,fulli vaccin sinovac fullyvaccin,Neutral,"['Sinovac', 'FullyVaccinated']","Sarawak, Malaysia"
+133380,1.41441e+18,im hear coronavac sinovac probabl strong enough handl delta variant got sinova,Negative,,"Damansara, Malaysia"
+133381,1.41441e+18,grandmoth second dose vaccin done vaccin sinovac kitajagakita,Neutral,"['vaccinated', 'Sinovac', 'KitaJagaKita']","Kuala Lumpur, Malaysia"
+138026,1.41493e+18,nstworld develop russia sputnikv coronaviru vaccin said tuesday deal struck,Negative,"['NSTworld', 'Russia', 'SputnikV', 'vaccine']",Malaysia
+138324,1.41464e+18,nationwid launch sputnikv vaccin india,Neutral,['SputnikV'],Malaysia | India
+138454,1.41832e+18,azlina_ox dramarmoh carri thought delta variant encourag result compar,Positive,,Malaysia
+138455,1.41832e+18,rolandbakeriii seen lot real data pfizerbiontech amp astrazeneca wonder one,Neutral,"['PfizerBioNTech', 'AstraZeneca']",Malaysia
+138467,1.41814e+18,two dose pfizerbiontech astrazeneca covid19 vaccin highli effect coronaviru new del,Positive,,Malaysia
+138522,1.41713e+18,go stori behind pfizerbiontech mrna vaccin congratul kkariko,Positive,['PfizerBioNTech'],"Kuala Lumpur, Malaysia"
+138524,1.41709e+18,alhamdulillah final today turn got first dose vaccin process smooth thank,Positive,,Malaysia
+138555,1.41651e+18,result signific trend declin santibodi level seen chadox1 amp bnt162b2 vaccin,Positive,['vaccines'],Malaysia
+138556,1.4165e+18,bernicewrit yoongkhean tckgari detail dissect santibodi level sampl group,Neutral,,Malaysia
+138557,1.41649e+18,bernicewrit yoongkhean tckgari look result signific trend declin santibodi,Positive,,Malaysia
+138589,1.4159e+18,rob23527077 alfahrosli dytiaaurinh yup reorder sinovac coz earlier order p,Neutral,,Malaysia
+138669,1.41781e+18,bfmradio sinopharm jkjavmi headlin mislead antibodi mount covid anti fen,Negative,['sinopharm'],Malaysia
+138693,1.4177e+18,duopharma chines vaccin get dca approv tmrnew tmrgraphic sinopharm,Positive,"['Duopharma', 'vaccine', 'DCA', 'TMRNews', 'TMRGraphic', 'Sinopharm']",Malaysia
+138788,1.41702e+18,kanger purchas five million dose sinopharm vaccin uae tmrnew,Neutral,"['Kanger', 'Sinopharm', 'UAE', 'TMRNews']",Malaysia
+138797,1.41694e+18,nstbusi investor spotlight expect train duopharma biotech bhd kanger intern bhd foll,Neutral,"['NSTbusiness', 'Duopharma', 'Kanger']",Malaysia
+138900,1.416e+18,un covax buy sinopharm chines covid vaccin prove disastr stope pandem china,Negative,"['UN', 'Sinopharm', 'Chinese', 'China']",Malaysia
+138913,1.41594e+18,nstnation drug control author dca approv condit registr covid19 vaccin sinop,Positive,['NSTnation'],Malaysia
+138916,1.41592e+18,malaysia give condit approv china sinopharm tmrnew,Positive,"['Malaysia', 'Sinopharm', 'TMRNews']",Malaysia
+138918,1.41591e+18,sinopharm covid19 vaccin receiv condit approv malaysia,Positive,['Sinopharm'],"Kuala Lumpur, Malaysia"
+138923,1.41589e+18,nstnation drug control author dca approv condit registr covid19 vaccin,Positive,['NSTnation'],Malaysia
+138925,1.41588e+18,total six vaccin approv use malaysia fmtnew sinopharm jnj vaccin covid19,Positive,"['FMTNews', 'Sinopharm', 'JnJ', 'Vaccine', 'Covid19']",Malaysia
+138930,1.41587e+18,malaysian regul grant condit approv covid19 vaccin manufactur sinopharm third ch,Positive,"['COVID19', 'Sinopharm']",Kuala Lumpur Malaysia
+138935,1.41844e+18,let get vaccin togeth fight pandem sinovac covid19vaccin,Negative,"['Sinovac', 'covid19vaccines']","Selangor, Malaysia"
+138949,1.4182e+18,im done vaccin sinovac,Neutral,['sinovac'],Malaysia
+138961,1.41816e+18,2nd dose sinovac vaccin done im fulli vaccin time parti herd immun folk pray,Positive,,"Kuala Lumpur, Malaysia"
+138971,1.41814e+18,done vaccin 1st dose hubbi zizan_zam_zam roadtoherdimmun vaccin sinovac kitajagakita,Neutral,"['roadtoherdimmunity', 'vaccination', 'Sinovac', 'kitajagakita']",Somewhere in Malaysia 
+138972,1.41813e+18,glad final got fulli vaccin today process super smooth amp fast fear needl,Negative,,Malaysia
+138974,1.41813e+18,got first jab vaccin sinovac,Neutral,"['vaccinated', 'Sinovac']","Selangor, Malaysia"
+138982,1.41809e+18,sinovac pfizer malaysian still debat vaccin effect health dg,Positive,"['Sinovac', 'Pfizer', 'Malaysians']",Malaysia
+138989,1.41806e+18,fmtoday yet thought stop sinovac order reason amp may know still allow saleord,Negative,['Sinovac'],Malaysia
+138990,1.41806e+18,14 million dose pharmaniaga sinovac covid19 vaccin come privat market,Neutral,"['Pharmaniaga', 'Sinovac']","Kuala Lumpur, Malaysia"
+138991,1.41805e+18,side effect peopl face get vaccin cucukmyaz cucukmyaz2 pfizer,Neutral,"['cucukmyAz', 'cucukMyAZ2', 'Pfizer']","Kuala Lumpur, Malaysia"
+138992,1.41805e+18,sinovac sold interest state privat compani tmrnew tmrphoto,Positive,"['Sinovac', 'TMRNews', 'TMRPhoto']",Malaysia
+138994,1.41805e+18,done 1st dose vaccin vaccinationdon malaysia sinovac,Neutral,"['vaccinationdone', 'Malaysia', 'sinovac']","Perak, Malaysia"
+138999,1.41803e+18,nstletter sinovac found reduc infect 659 per cent reduc hospitalis 875 per cent redu,Neutral,"['NSTletters', 'Sinovac', 'hospitalisation']",Malaysia
+139002,1.41799e+18,compani page today dnex grow silterra global player sinovac sold interest st,Positive,"['Companies', 'DNeX', 'SilTerra', 'Sinovac']",Malaysia
+139010,1.41789e+18,post vaccin caffeinfix covid19immunis covid19vaccin sinovac sinovac1stdos exx,Neutral,"['caffeinfix', 'covid19immunisation', 'covid19vaccination', 'sinovac', 'sinovac1stdose']","Melaka, Malaysia"
+139012,1.41788e+18,nstletter sinovac found reduc infect 659 per cent reduc hospitalis 875 per cent redu,Neutral,"['NSTletters', 'Sinovac', 'hospitalisation']",Malaysia
+139020,1.41784e+18,fact empti syring vaccin jkjavmi chairman head ring sell vaccin dark,Negative,,Malaysia
+139024,1.41782e+18,state privat compani interest purchas sinovac vaccin start place order th,Positive,,"Selangor, Malaysia"
+139029,1.41781e+18,nstnation state privat compani interest purchas sinovac vaccin start place,Positive,"['NSTnation', 'Sinovac', 'vaccines']",Malaysia
+139032,1.4178e+18,got first vaccin dose amp tanganku lenguh sinovac,Neutral,['sinovac'],"Selangor, Malaysia"
+139039,1.41777e+18,vaccin 1st dose done togeth let fight covid19 stay safe get vaccin asap,Positive,['COVID19'],Malaysia
+139049,1.41773e+18,land free jampj german pfizer british astrazeneca tongsan sinovac like sexual vaccin,Positive,,Malaysia
+139066,1.41768e+18,vaccin heard cucuk becom magneto sinovac sinovac1stdos sinovaccin mitec,Neutral,"['Sinovac', 'sinovac1stdose', 'sinovaccinated']",Malaysia
+139072,1.41766e+18,tajuddinkamil nakyie77 jkjavmi khairykj dghisham antibodi sinovac vaccin shown drop b,Negative,['sinovac'],Malaysia
+139092,1.41751e+18,2nd dose done fullyvaccin sinovac,Neutral,"['FullyVaccinated', 'Sinovac']","Sarawak, Malaysia"
+139096,1.41749e+18,level antibodi good indic well patient fight cov2 infect sinovac,Negative,['Sinovac'],Malaysia
+139097,1.41749e+18,think dg right effect prevent hospitalznsever diseas pfizer better,Positive,['Pfizer'],Malaysia
+139109,1.41742e+18,medic data vaccin use show sinovac pfizer vaccin equal effect covid19,Positive,,"Selangor, Malaysia"
+139110,1.41742e+18,nstnation medic data vaccin use show sinovac pfizer vaccin equal effect agai,Positive,"['NSTnation', 'vaccine', 'Sinovac', 'Pfizer']",Malaysia
+139119,1.41739e+18,sinovac covid19 vaccin start use among child popul china read,Neutral,,"Selangor, Malaysia"
+139128,1.41734e+18,dr noor hisham abdullah say vaccin effect prevent sever diseas hospitalis fmtnew,Positive,['FMTNews'],Malaysia
+139144,1.41728e+18,concern rais chinamad drug efficaci say better vaccin,Positive,,Malaysia
+139186,1.41707e+18,havent updat peopl actual got pretti bad slow side effect vaccin sinovac,Negative,['Sinovac'],🇲🇾 Malaysia
+139210,1.41701e+18,criosli keep remind short period discomfort whole lot better visit icu,Positive,,Malaysia
+139215,1.417e+18,second dose done bothvaccin sinovac vaksinselamat,Neutral,"['bothvaccinated', 'sinovac', 'vaksinselamat']","Kedah, Malaysia"
+139218,1.41699e+18,opinion vaccin progress far malaysia covidvaccin vaccin vaccin,Positive,"['CovidVaccine', 'vaccination', 'vaccinated']","Kuala Lumpur, Malaysia"
+139240,1.41693e+18,sinovac vaccin procur need tmrnew tmrphoto ncip pick,Neutral,"['Sinovac', 'TMRNews', 'TMRPhoto', 'NCIP', 'PICK']",Malaysia
+139242,1.41692e+18,kena vaksin hari2 boleh tak stuff realli put deep sleep sinovac vaccin kitajagakita,Neutral,"['Sinovac', 'vaccinated', 'KitaJagaKita']",North II South Malaysia
+139252,1.41681e+18,diarilockdown sinovac say booster shot covid19 would increas antibodi respons 10x fold within 1 week,Positive,"['DiariLockdown', 'Sinovac']",Malaysia
+139259,1.41677e+18,know learn someth new everyday malaysia vaccin pfizer astrazeneca sinovac,Neutral,"['malaysia', 'vaccine', 'pfizer', 'AstraZeneca', 'Sinovac']",Malaysia
+139262,1.41675e+18,okay sinovac peopl gonna limit edit,Neutral,['sinovac'],Malaysia
+139263,1.41675e+18,2nd dose vaccin done 15 juli 2021 fullyvaccin covidvaccin covidvaccin,Neutral,"['FullyVaccinated', 'COVIDVaccination', 'CovidVaccine']",Malaysia
+139265,1.41674e+18,got vaccin today sinovac,Neutral,['Sinovac'],Malaysia
+139270,1.41674e+18,1st done sinovacclan sinovac vaccin,Neutral,"['sinovacclan', 'Sinovac', 'vaccination']","Pinang, Malaysia"
+139274,1.41671e+18,done vaccin today sinovac,Neutral,['sinovac'],"Kedah, Malaysia"
+139278,1.4167e+18,done instal sinovac version 10origin version bukan trial sayasudahdivakasin sinovac rakyatjagarakyat,Neutral,"['sayasudahdivakasin', 'sinovac', 'rakyatjagarakyat']","Selangor, Malaysia"
+139281,1.41668e+18,success vaccin 1st dose team sinovac yay one step closer let spread love amp prevent covid_19,Positive,['covid_19'],Malaysia 🇲🇾
+139282,1.41667e+18,sebelum aku dicucuk haritu vaksin aku dah ada dlm syring dah siap2 withdraw bottl see liquid,Neutral,,Malaysia
+139294,1.41662e+18,girl got first dose sinovac,Neutral,['Sinovac'],"Malaysia, 🇲🇾"
+139296,1.41661e+18,lim guan eng say unclear statement affect confid peopl nation immunis programm,Positive,,Malaysia
+139301,1.41659e+18,first dose done sinovac,Neutral,['sinovac'],"Perak, Malaysia"
+139317,1.41641e+18,first dose done hope time ever experi someth like kudo crew today everyt,Positive,,Kuala Lumpur Malaysia
+139318,1.4164e+18,vaccin done firstdos vaccin sinovac,Neutral,"['firstdose', 'vaccine', 'Sinovac']","Sarawak, Malaysia"
+139320,1.41639e+18,48 hour post vaccin bodi temperatur risen 24 hour sweat lot 48 hour,Neutral,,Malaysia
+139334,1.41634e+18,need get check realli adhd scare go get my2nd sinovac dose e,Negative,['Sinovac'],Malaysia
+139357,1.41629e+18,icymi pharmaniaga say met 12 million sinovac dose order tmrnew tmrphoto,Neutral,"['ICYMI', 'Pharmaniaga', 'Sinovac', 'TMRNews', 'TMRPhoto']",Malaysia
+139360,1.41628e+18,stay healthi hydrat wear doubl mask amp look one anoth rainocar rainoscrub,Positive,"['rainocares', 'rainoscrubs']",Malaysia 
+139362,1.41628e+18,ppv ctrm batu berendamat last got 1st dose sinovac melaka malaysia hoteli tourismmalaysia,Neutral,"['ppv', 'Sinovac', 'Melaka', 'Malaysia', 'Hotelier', 'TourismMalaysia']",Malaysia
+139397,1.41624e+18,earlier tweet remind convers overheard today run ladi phone got pfizer,Neutral,,Malaysia
+139431,1.41606e+18,exhealth minist say could give greater confid vaccin sinovac fmtnew sinovac,Positive,"['FMTNews', 'Sinovac']",Malaysia
+139437,1.41605e+18,khairykj explain decis stop use sinovac pick assur plan b thailand restrict,Negative,"['Sinovac', 'PICK', 'Thailand']","Kuala Lumpur, Malaysia "
+139441,1.41605e+18,pfizer sinovac kinda annoy,Negative,"['pfizer', 'sinovac']",Malaysia
+139453,1.41603e+18,nstnation moment still plan heterolog booster sinovac recipi receiv,Neutral,"['NSTnation', 'boosters', 'Sinovac']",Malaysia
+139454,1.41603e+18,nstnation malaysia nevertheless plan b ensur smooth run nip purchas,Positive,['NSTnation'],Malaysia
+139457,1.41602e+18,anoth moment like lifetim hope 1 1 go coronavac,Positive,['CoronaVac'],"Selangor, Malaysia"
+139459,1.41602e+18,alhamdulillah im vaccin bawak tripod sendiri safeti purpos uol snap ur photo,Positive,,"Selangor, Malaysia"
+139468,1.41601e+18,biontech shot produc 10 time antibodi sinovac studi find tmrworld,Neutral,"['BioNTech', 'Antibodies', 'Sinovac', 'TMRWorld']",Malaysia
+139482,1.416e+18,minist also address complaint migrant worker turn away ppv say get shot,Negative,,Malaysia
+139493,1.41597e+18,pharmaniaga share price slip discontinu sinovac vaccin sinovac china malaysia busi,Positive,"['Pharmaniaga', 'Sinovac', 'China', 'Malaysia', 'Business']",Malaysia
+139505,1.41595e+18,nstbusi pharmaniaga suppli contract govern suppli 12 million dose covid19,Neutral,"['NSTbusiness', 'Pharmaniaga', 'Covid19']",Malaysia
+139506,1.41595e+18,pharmaniaga say met 12 million sinovac dose order tmrnew tmrphoto,Neutral,"['Pharmaniaga', 'Sinovac', 'TMRNews', 'TMRPhoto']",Malaysia
+139515,1.41593e+18,nstnation peopl receiv biontech coronaviru vaccin ten time amount antibodi,Neutral,"['NSTnation', 'BioNTech', 'coronavirus', 'vaccine']",Malaysia
+139520,1.41593e+18,alhamdulillahim vaccin 2nd dose covid19vacccin sinovac 2nddosedon kjmc,Neutral,"['covid19vacccine', 'sinovac', '2nddosedone', 'kjmc']","Selangor, Malaysia"
+139529,1.41592e+18,thousand see downsid take chinamad vaccin fmtnew singapor sinovac vaccin,Negative,"['FMTNews', 'Singapore', 'Sinovac', 'Vaccine']",Malaysia
+139531,1.41592e+18,research say peopl still get vaccin sinovac option prote,Negative,['Sinovac'],"Kuala Lumpur, Malaysia "
+139541,1.41591e+18,gilo2sumo nisa_kay sinovac buy gold disc purpl disc dvdr cong mai kung tiek p,Neutral,,between Japan and Malaysia
+139542,1.41591e+18,nstbusi pharmaniaga bhd one activ trade stock morn saw share price slip fo,Positive,"['NSTbusiness', 'Pharmaniaga']",Malaysia
+139554,1.41589e+18,long wait im final get vaccin vaccin vaccin get side effect,Neutral,,Malaysia
+139560,1.41588e+18,dah mala nak fikir get certain vaccin get reject enter europ grate could get wh,Positive,"['vaccines', 'Europe']",Malaysia
+139565,1.41587e+18,done 1st dose sinovac,Neutral,['Sinovac'],"Selangor, Malaysia"
+140561,1.41659e+18,canada recommend mix match astrazeneca pfizer moderna covid19 vaccin,Positive,,"Johor Bahru, Malaysia"
+144106,1.41785e+18,nstworld russia announc batch sputnikv coronaviru vaccin produc first time,Neutral,"['NSTworld', 'Russia', 'SputnikV', 'coronavirus', 'vaccine']",Malaysia
+144131,1.41778e+18,vietnam make test batch russia sputnikv jab tmrworld,Neutral,"['Vietnam', 'SputnikV', 'TMRWorld']",Malaysia
+144307,1.41861e+18,first do vaccin ppv vaccin pfizerbiontech,Neutral,"['PPV', 'vaccination', 'PfizerBiontech']",Malaysia
+144357,1.41848e+18,kanger medic intern sdn bhd enter deal sparmak medic equip trade llc purcha,Neutral,,Malaysia
+144428,1.41878e+18,pharmaniaga bhd clarifi total 14 million dose sinovac vaccin sale interest state privat,Positive,,"Selangor, Malaysia"
+144429,1.41878e+18,pharmaniaga berhad reiter main busi model focu produc distribut sinova,Neutral,,"Selangor, Malaysia"
+144438,1.41875e+18,icymi sinovac sold interest state privat compani tmrnew tmrphoto,Positive,"['ICYMI', 'Sinovac', 'TMRNews', 'TMRPhoto']",Malaysia
+144464,1.41855e+18,sinovac sale expedit vaccin program nationwid pharmaniaga,Neutral,"['Sinovac', 'Pharmaniaga']",Malaysia
+144465,1.41855e+18,second dose vaccin alway hungri sinovac,Neutral,['sinovac'],"Penang, Malaysia"
+144472,1.41853e+18,pharmaniaga berhad allow sell sinovac vaccin open market fulfil commit,Positive,,"Selangor, Malaysia"
+144477,1.41852e+18,total cumul vaccin dose administ date 22nd juli 2021 covid19 vaccin staysaf,Neutral,"['COVID19', 'Vaccination', 'StaySafe']",Malaysia
+144493,1.41848e+18,nstnation govern previous agre allow privat sector sell covid19 vaccin fede,Positive,['NSTnation'],Malaysia
+144506,1.41845e+18,therefor much differ sinovac pfizer vaccin actual practic use,Neutral,,"Selangor, Malaysia"
+144511,1.41843e+18,nstnation sinovac biotech ltd develop coronavac covid19 vaccin defend efficaci twod,Neutral,['NSTnation'],Malaysia
+144513,1.41843e+18,sinovac say vaccin effect delta variant covid19vaccin vaccin,Positive,"['COVID19Vaccine', 'vaccine']","Kuala Lumpur, Malaysia"
+144514,1.41843e+18,say studi proven vaccin efficaci countri brazil indonesia chile turkey whe,Neutral,"['Brazil', 'Indonesia', 'Chile', 'Turkey']","Kuala Lumpur, Malaysia "
+144516,1.41843e+18,sinovac biotech ltd develop coronavac covid19 vaccin defend efficaci twodos vaccin,Neutral,,"Selangor, Malaysia"
+144520,1.41842e+18,mani covid19 case report yesterday malaysia covid19 malaysia vaccin astrazeneca pfizer sinovac,Neutral,"['covid19', 'malaysia', 'vaccination', 'AstraZeneca', 'Pfizer', 'Sinovac']","Kuala Lumpur, Malaysia"
+144728,1.41859e+18,vaccin given two inject four week apart mnow eu moderna children covid19,Neutral,"['vaccine', 'MNow', 'EU', 'Moderna', 'Children', 'Covid19']","Kuala Lumpur, Malaysia "
+145969,1.42052e+18,khairyjamaluddin explain reason pfizerbiontech gave prefer singapor follow myshort,Neutral,"['KhairyJamaluddin', 'PfizerBioNTech', 'MyShorts']",Malaysia
+145993,1.4202e+18,final thank allah kpmc 1stdose alhamdulliah vaccin corminatyvaccin pfizerbiontech,Positive,"['kpmc', '1stdose', 'Alhamdulliah', 'vaccinated', 'corminatyvaccine', 'pfizerbiontech']","Selangor, Malaysia"
+146007,1.41994e+18,im vaccin pfizerbiontech covid19 covidvaccin covidvaccin,Neutral,"['PfizerBiontech', 'COVID19', 'CovidVaccine', 'COVIDVaccination']",Malaysia
+146199,1.42026e+18,sinopharm janssen avail sale tmrnew,Neutral,"['Sinopharm', 'Janssen', 'TMRNews']",Malaysia
+146360,1.42176e+18,2nd dose done today im vaccin ppvklccconventioncent sinovac vaccinationdon,Neutral,"['ppvklccconventioncenter', 'sinovac', 'vaccinationdone']","Kuala Lumpur, Malaysia"
+146374,1.42175e+18,alhamdulillah done 2nd dose offici vaccin sinovac mewahclub,Neutral,"['sinovac', 'mewahclub']","Selangor, Malaysia"
+146405,1.42172e+18,1st dose vaksinasicovid19 sinovac,Neutral,"['VaksinasiCovid19', 'Sinovac']","Johore, Malaysia"
+146409,1.4217e+18,done 2nd dose sinovac want share dont take vid ladi kena tegur ada ca,Positive,['Sinovac'],Malaysia
+146410,1.4217e+18,post vaccin side effect covid_19 vaccinationdon avang incrediblehulk universalstudio,Neutral,"['covid_19', 'vaccinationdone', 'avangers', 'incrediblehulk', 'universalstudios']","Kuala Lumpur, Malaysia"
+146412,1.42169e+18,alhamdulillah mama got 2nd dose vaccin today fulli vaccin everyth went well smoot,Positive,,Malaysia
+146431,1.42164e+18,2nd dose today sinovac simpl kaftan hari ni,Neutral,['Sinovac'],Malaysia
+146450,1.42149e+18,final got vaccinationdon covid19malaysia covid_19 sinovac happymod staysafeeveryon stay resili amp,Neutral,"['vaccinationdone', 'covid19malaysia', 'covid_19', 'sinovac', 'happymode', 'staysafeeveryone']",Malaysia
+146453,1.42147e+18,one twitter done 1st dose vaccin sinovac,Neutral,['Sinovac'],Malaysia
+146462,1.42143e+18,2nd dose im done alhamdulillah sinovac lindungdiri lindungsemua,Neutral,"['sinovac', 'LindungDiri', 'lindungsemua']",Malaysia
+146469,1.42141e+18,yeahhhh im done 2nd dose sinovac,Neutral,['sinovac'],"Kuala Lumpur,Malaysia"
+146529,1.42111e+18,alhamdulillah brother got 1st dose vaccin today terima kasih staff volunt ppv h,Neutral,,Malaysia
+146533,1.42109e+18,owhhhh yeah await 2nd dose sinovac lindungdirilindungsemua imvaccin staysaf,Positive,"['Sinovac', 'LindungDiriLindungSemua', 'imvaccinated', 'staysafe']","Penang, Malaysia"
+146548,1.42104e+18,birthday present year done 2nd dose vaccin selcar selangkah vaccinationdon,Neutral,"['selcare', 'selangkah', 'vaccinationdone']","Kuala Lumpur, Malaysia"
+146550,1.42103e+18,2nd inject 2nd dose sinovac vaccin tq frontlin make journey 2nd dose go well sinovac,Positive,['sinovac'],Malaysia
+146552,1.42103e+18,alhamdulillah complet 2nd dose sinovac im fulli vaccin sinovac fullyvaccin bcckkuch,Neutral,"['sinovac', 'fullyvaccinated', 'bcckkuching']",Malaysia
+146568,1.42099e+18,get vaccin cant wait day final get meet irl keepcalmandgetvaccin,Neutral,['KeepCalmAndGetVaccinated'],Malaysia & Singapore
+146585,1.42094e+18,done 1st dose sinovac,Neutral,['sinovac'],"Selangor, Malaysia"
+146615,1.42073e+18,unless give loyalti point dont care pfizer astrazenaca sinovac care,Negative,"['loyalty', 'points', 'Pfizer', 'Astrazenaca', 'Sinovac']","Selangor, Malaysia"
+146618,1.42072e+18,got 1st shot covidisnotov sinovac lindungdirilindungsemua,Neutral,"['CovidIsNotOver', 'Sinovac', 'LindungDiriLindungSemua']",Malaysia
+146623,1.42071e+18,alhamdulillah complet 2nd dose sinovac iamvaccin,Neutral,"['Sinovac', 'IAmVaccinated']",Malaysia
+146641,1.42065e+18,vaccin 1st dose sinovac 29july2021,Neutral,"['Sinovac', '29July2021']",Perak/Malaysia
+146667,1.42057e+18,region malaysia achiev herd immun 80 adult popul fulli vaccin vaccin,Neutral,['vaccine'],"Kuala Lumpur, Malaysia"
+146698,1.42036e+18,hi kkmputrajaya jkjavmi base news that come light us got sinovac vaccin,Neutral,['Sinovac'],"KL, Malaysia"
+146718,1.42031e+18,done 2nd dose harap2 tak kena 3rd dose sinovac,Neutral,['Sinovac'],Malaysia
+146725,1.42029e+18,pharmaniaga_bhd talk sinovac export sinovac vaccin countri includ indonesia p,Neutral,,Malaysia
+146730,1.42028e+18,realli sinovac,Neutral,['Sinovac'],Malaysia
+146744,1.42024e+18,complet 2nddose sinovac sinovac vaksìncovid19 bpgroup bp healthcar group,Neutral,"['completed', '2nddose', 'sinovac', 'sinovac', 'vaksìncovid19', 'bpgroup', 'my']",Malaysia
+146752,1.42023e+18,done first dose sinovac,Neutral,['sinovac'],Malaysia
